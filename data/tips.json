@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:52:08.894741+00:00",
+  "generated_at": "2026-12-16T23:51:30.545247+00:00",
   "tip_count": 33,
   "tips": [
     {
@@ -9,74 +9,74 @@
       "top_tip": {
         "selection": "Washington Wizards",
         "point": null,
-        "best_odds": 5.8,
-        "average_odds": 5.01,
-        "implied_probability_pct": 20.0,
-        "num_bookmakers": 20
+        "best_odds": 5.1,
+        "average_odds": 4.5,
+        "implied_probability_pct": 22.2,
+        "num_bookmakers": 19
       },
       "markets": {
         "h2h": [
           {
             "selection": "Washington Wizards",
             "point": null,
-            "best_odds": 5.8,
-            "average_odds": 5.01,
-            "implied_probability_pct": 20.0,
-            "num_bookmakers": 20
+            "best_odds": 5.1,
+            "average_odds": 4.5,
+            "implied_probability_pct": 22.2,
+            "num_bookmakers": 19
           },
           {
             "selection": "Boston Celtics",
             "point": null,
-            "best_odds": 1.2,
-            "average_odds": 1.17,
-            "implied_probability_pct": 85.2,
-            "num_bookmakers": 20
+            "best_odds": 1.24,
+            "average_odds": 1.21,
+            "implied_probability_pct": 82.7,
+            "num_bookmakers": 19
           }
         ],
         "totals": [
           {
+            "selection": "Over 217.5",
+            "point": 217.5,
+            "best_odds": 2.0,
+            "average_odds": 1.92,
+            "implied_probability_pct": 52.0,
+            "num_bookmakers": 7
+          },
+          {
+            "selection": "Under 217.5",
+            "point": 217.5,
+            "best_odds": 1.93,
+            "average_odds": 1.86,
+            "implied_probability_pct": 53.6,
+            "num_bookmakers": 7
+          },
+          {
             "selection": "Over 216.5",
             "point": 216.5,
-            "best_odds": 1.95,
-            "average_odds": 1.9,
-            "implied_probability_pct": 52.7,
-            "num_bookmakers": 9
+            "best_odds": 1.91,
+            "average_odds": 1.87,
+            "implied_probability_pct": 53.4,
+            "num_bookmakers": 3
           },
           {
             "selection": "Under 216.5",
             "point": 216.5,
-            "best_odds": 1.94,
-            "average_odds": 1.9,
-            "implied_probability_pct": 52.7,
-            "num_bookmakers": 9
+            "best_odds": 1.91,
+            "average_odds": 1.88,
+            "implied_probability_pct": 53.1,
+            "num_bookmakers": 3
           },
           {
-            "selection": "Over 215.5",
-            "point": 215.5,
-            "best_odds": 1.83,
-            "average_odds": 1.83,
-            "implied_probability_pct": 54.6,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Under 215.5",
-            "point": 215.5,
-            "best_odds": 1.85,
-            "average_odds": 1.85,
-            "implied_probability_pct": 54.1,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Over 206.5",
-            "point": 206.5,
+            "selection": "Over 207.5",
+            "point": 207.5,
             "best_odds": 1.36,
             "average_odds": 1.36,
             "implied_probability_pct": 73.5,
             "num_bookmakers": 2
           },
           {
-            "selection": "Under 206.5",
-            "point": 206.5,
+            "selection": "Under 207.5",
+            "point": 207.5,
             "best_odds": 3.0,
             "average_odds": 3.0,
             "implied_probability_pct": 33.3,
@@ -85,52 +85,36 @@
         ],
         "spreads": [
           {
-            "selection": "Boston Celtics -11.5",
-            "point": -11.5,
-            "best_odds": 1.91,
-            "average_odds": 1.85,
-            "implied_probability_pct": 53.9,
-            "num_bookmakers": 4
-          },
-          {
-            "selection": "Washington Wizards 11.5",
-            "point": 11.5,
-            "best_odds": 1.91,
+            "selection": "Boston Celtics -10.5",
+            "point": -10.5,
+            "best_odds": 2.02,
             "average_odds": 1.9,
-            "implied_probability_pct": 52.8,
-            "num_bookmakers": 4
+            "implied_probability_pct": 52.5,
+            "num_bookmakers": 5
           },
           {
-            "selection": "Boston Celtics -1.5",
-            "point": -1.5,
-            "best_odds": 1.18,
-            "average_odds": 1.18,
-            "implied_probability_pct": 84.7,
+            "selection": "Washington Wizards 10.5",
+            "point": 10.5,
+            "best_odds": 1.95,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.7,
+            "num_bookmakers": 5
+          },
+          {
+            "selection": "Boston Celtics -0.5",
+            "point": -0.5,
+            "best_odds": 1.2,
+            "average_odds": 1.2,
+            "implied_probability_pct": 83.3,
             "num_bookmakers": 2
           },
           {
-            "selection": "Washington Wizards 1.5",
-            "point": 1.5,
+            "selection": "Washington Wizards 0.5",
+            "point": 0.5,
             "best_odds": 4.5,
             "average_odds": 4.5,
             "implied_probability_pct": 22.2,
             "num_bookmakers": 2
-          },
-          {
-            "selection": "Boston Celtics -12.0",
-            "point": -12.0,
-            "best_odds": 2.0,
-            "average_odds": 2.0,
-            "implied_probability_pct": 50.0,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Washington Wizards 12.0",
-            "point": 12.0,
-            "best_odds": 1.91,
-            "average_odds": 1.91,
-            "implied_probability_pct": 52.4,
-            "num_bookmakers": 1
           }
         ]
       }
@@ -142,74 +126,58 @@
       "top_tip": {
         "selection": "Los Angeles Clippers",
         "point": null,
-        "best_odds": 2.44,
-        "average_odds": 2.29,
-        "implied_probability_pct": 43.7,
-        "num_bookmakers": 20
+        "best_odds": 2.58,
+        "average_odds": 2.41,
+        "implied_probability_pct": 41.4,
+        "num_bookmakers": 19
       },
       "markets": {
         "h2h": [
           {
             "selection": "Los Angeles Clippers",
             "point": null,
-            "best_odds": 2.44,
-            "average_odds": 2.29,
-            "implied_probability_pct": 43.7,
-            "num_bookmakers": 20
+            "best_odds": 2.58,
+            "average_odds": 2.41,
+            "implied_probability_pct": 41.4,
+            "num_bookmakers": 19
           },
           {
             "selection": "Charlotte Hornets",
             "point": null,
-            "best_odds": 1.68,
-            "average_odds": 1.62,
-            "implied_probability_pct": 61.7,
-            "num_bookmakers": 20
+            "best_odds": 1.62,
+            "average_odds": 1.58,
+            "implied_probability_pct": 63.4,
+            "num_bookmakers": 19
           }
         ],
         "totals": [
           {
-            "selection": "Over 212.5",
-            "point": 212.5,
-            "best_odds": 1.98,
+            "selection": "Over 210.5",
+            "point": 210.5,
+            "best_odds": 2.02,
             "average_odds": 1.9,
             "implied_probability_pct": 52.6,
-            "num_bookmakers": 6
+            "num_bookmakers": 10
           },
           {
-            "selection": "Under 212.5",
-            "point": 212.5,
-            "best_odds": 1.94,
-            "average_odds": 1.9,
-            "implied_probability_pct": 52.7,
-            "num_bookmakers": 6
-          },
-          {
-            "selection": "Over 213.5",
-            "point": 213.5,
-            "best_odds": 1.94,
-            "average_odds": 1.92,
-            "implied_probability_pct": 52.2,
-            "num_bookmakers": 4
-          },
-          {
-            "selection": "Under 213.5",
-            "point": 213.5,
-            "best_odds": 1.87,
-            "average_odds": 1.86,
-            "implied_probability_pct": 53.8,
-            "num_bookmakers": 4
-          },
-          {
-            "selection": "Over 222.5",
-            "point": 222.5,
-            "best_odds": 3.0,
-            "average_odds": 3.0,
-            "implied_probability_pct": 33.3,
+            "selection": "Under 200.5",
+            "point": 200.5,
+            "best_odds": 3.1,
+            "average_odds": 3.05,
+            "implied_probability_pct": 32.8,
             "num_bookmakers": 2
           },
           {
-            "selection": "Under 222.5",
-            "point": 222.5,
+            "selection": "Under 210.5",
+            "point": 210.5,
+            "best_odds": 1.91,
+            "average_odds": 1.87,
+            "implied_probability_pct": 53.4,
+            "num_bookmakers": 10
+          },
+          {
+            "selection": "Over 200.5",
+            "point": 200.5,
             "best_odds": 1.36,
             "average_odds": 1.36,
             "implied_probability_pct": 73.5,
@@ -218,36 +186,52 @@
         ],
         "spreads": [
           {
-            "selection": "Los Angeles Clippers 3.5",
-            "point": 3.5,
+            "selection": "Los Angeles Clippers 4.5",
+            "point": 4.5,
+            "best_odds": 1.95,
+            "average_odds": 1.87,
+            "implied_probability_pct": 53.4,
+            "num_bookmakers": 4
+          },
+          {
+            "selection": "Charlotte Hornets -4.5",
+            "point": -4.5,
             "best_odds": 1.99,
-            "average_odds": 1.89,
-            "implied_probability_pct": 53.0,
-            "num_bookmakers": 5
+            "average_odds": 1.93,
+            "implied_probability_pct": 51.9,
+            "num_bookmakers": 4
+          },
+          {
+            "selection": "Charlotte Hornets -9.5",
+            "point": -9.5,
+            "best_odds": 3.2,
+            "average_odds": 3.15,
+            "implied_probability_pct": 31.7,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Los Angeles Clippers 9.5",
+            "point": 9.5,
+            "best_odds": 1.36,
+            "average_odds": 1.35,
+            "implied_probability_pct": 73.8,
+            "num_bookmakers": 2
           },
           {
             "selection": "Charlotte Hornets -3.5",
             "point": -3.5,
-            "best_odds": 1.95,
-            "average_odds": 1.89,
-            "implied_probability_pct": 52.9,
-            "num_bookmakers": 5
+            "best_odds": 1.91,
+            "average_odds": 1.91,
+            "implied_probability_pct": 52.4,
+            "num_bookmakers": 1
           },
           {
-            "selection": "Charlotte Hornets -13.5",
-            "point": -13.5,
-            "best_odds": 5.0,
-            "average_odds": 5.0,
-            "implied_probability_pct": 20.0,
-            "num_bookmakers": 2
-          },
-          {
-            "selection": "Los Angeles Clippers 13.5",
-            "point": 13.5,
-            "best_odds": 1.17,
-            "average_odds": 1.17,
-            "implied_probability_pct": 85.5,
-            "num_bookmakers": 2
+            "selection": "Los Angeles Clippers 3.5",
+            "point": 3.5,
+            "best_odds": 1.91,
+            "average_odds": 1.91,
+            "implied_probability_pct": 52.4,
+            "num_bookmakers": 1
           }
         ]
       }
@@ -259,124 +243,108 @@
       "top_tip": {
         "selection": "Cleveland Cavaliers",
         "point": null,
-        "best_odds": 2.56,
-        "average_odds": 2.41,
-        "implied_probability_pct": 41.5,
-        "num_bookmakers": 20
+        "best_odds": 2.2,
+        "average_odds": 2.11,
+        "implied_probability_pct": 47.3,
+        "num_bookmakers": 19
       },
       "markets": {
         "h2h": [
           {
             "selection": "Cleveland Cavaliers",
             "point": null,
-            "best_odds": 2.56,
-            "average_odds": 2.41,
-            "implied_probability_pct": 41.5,
-            "num_bookmakers": 20
+            "best_odds": 2.2,
+            "average_odds": 2.11,
+            "implied_probability_pct": 47.3,
+            "num_bookmakers": 19
           },
           {
             "selection": "Orlando Magic",
             "point": null,
-            "best_odds": 1.64,
-            "average_odds": 1.57,
-            "implied_probability_pct": 63.9,
-            "num_bookmakers": 20
+            "best_odds": 1.84,
+            "average_odds": 1.75,
+            "implied_probability_pct": 57.2,
+            "num_bookmakers": 19
           }
         ],
         "totals": [
           {
-            "selection": "Over 216.5",
-            "point": 216.5,
-            "best_odds": 1.96,
-            "average_odds": 1.89,
-            "implied_probability_pct": 52.8,
-            "num_bookmakers": 7
-          },
-          {
-            "selection": "Under 216.5",
-            "point": 216.5,
-            "best_odds": 1.94,
+            "selection": "Over 219.5",
+            "point": 219.5,
+            "best_odds": 2.02,
             "average_odds": 1.9,
             "implied_probability_pct": 52.6,
             "num_bookmakers": 7
           },
           {
-            "selection": "Over 217.5",
-            "point": 217.5,
+            "selection": "Under 219.5",
+            "point": 219.5,
+            "best_odds": 1.92,
+            "average_odds": 1.88,
+            "implied_probability_pct": 53.3,
+            "num_bookmakers": 7
+          },
+          {
+            "selection": "Under 220.5",
+            "point": 220.5,
+            "best_odds": 1.85,
+            "average_odds": 1.82,
+            "implied_probability_pct": 55.0,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Over 220.5",
+            "point": 220.5,
             "best_odds": 1.95,
-            "average_odds": 1.92,
-            "implied_probability_pct": 52.2,
+            "average_odds": 1.94,
+            "implied_probability_pct": 51.6,
             "num_bookmakers": 3
           },
           {
-            "selection": "Under 217.5",
-            "point": 217.5,
-            "best_odds": 1.8,
-            "average_odds": 1.8,
-            "implied_probability_pct": 55.6,
-            "num_bookmakers": 3
-          },
-          {
-            "selection": "Over 206.5",
-            "point": 206.5,
-            "best_odds": 1.36,
-            "average_odds": 1.36,
-            "implied_probability_pct": 73.5,
+            "selection": "Over 229.5",
+            "point": 229.5,
+            "best_odds": 2.9,
+            "average_odds": 2.9,
+            "implied_probability_pct": 34.5,
             "num_bookmakers": 2
           },
           {
-            "selection": "Under 206.5",
-            "point": 206.5,
-            "best_odds": 3.1,
-            "average_odds": 3.1,
-            "implied_probability_pct": 32.3,
+            "selection": "Under 229.5",
+            "point": 229.5,
+            "best_odds": 1.4,
+            "average_odds": 1.4,
+            "implied_probability_pct": 71.4,
             "num_bookmakers": 2
           }
         ],
         "spreads": [
           {
-            "selection": "Cleveland Cavaliers 4.5",
-            "point": 4.5,
-            "best_odds": 1.91,
-            "average_odds": 1.85,
-            "implied_probability_pct": 53.9,
-            "num_bookmakers": 4
-          },
-          {
-            "selection": "Orlando Magic -4.5",
-            "point": -4.5,
-            "best_odds": 1.91,
-            "average_odds": 1.88,
-            "implied_probability_pct": 53.2,
-            "num_bookmakers": 4
-          },
-          {
-            "selection": "Cleveland Cavaliers 4.0",
-            "point": 4.0,
+            "selection": "Orlando Magic -2.5",
+            "point": -2.5,
             "best_odds": 2.0,
-            "average_odds": 2.0,
-            "implied_probability_pct": 50.0,
-            "num_bookmakers": 1
+            "average_odds": 1.92,
+            "implied_probability_pct": 52.2,
+            "num_bookmakers": 5
           },
           {
-            "selection": "Orlando Magic -4.0",
-            "point": -4.0,
-            "best_odds": 1.93,
-            "average_odds": 1.93,
-            "implied_probability_pct": 51.8,
-            "num_bookmakers": 1
+            "selection": "Cleveland Cavaliers 2.5",
+            "point": 2.5,
+            "best_odds": 1.96,
+            "average_odds": 1.89,
+            "implied_probability_pct": 53.0,
+            "num_bookmakers": 5
           },
           {
-            "selection": "Cleveland Cavaliers -5.5",
-            "point": -5.5,
+            "selection": "Cleveland Cavaliers -7.5",
+            "point": -7.5,
             "best_odds": 3.6,
             "average_odds": 3.6,
             "implied_probability_pct": 27.8,
             "num_bookmakers": 2
           },
           {
-            "selection": "Orlando Magic 5.5",
-            "point": 5.5,
+            "selection": "Orlando Magic 7.5",
+            "point": 7.5,
             "best_odds": 1.28,
             "average_odds": 1.28,
             "implied_probability_pct": 78.1,
@@ -392,96 +360,144 @@
       "top_tip": {
         "selection": "Phoenix Suns",
         "point": null,
-        "best_odds": 2.76,
-        "average_odds": 2.63,
-        "implied_probability_pct": 38.1,
-        "num_bookmakers": 20
+        "best_odds": 2.75,
+        "average_odds": 2.65,
+        "implied_probability_pct": 37.8,
+        "num_bookmakers": 19
       },
       "markets": {
         "h2h": [
           {
             "selection": "Phoenix Suns",
             "point": null,
-            "best_odds": 2.76,
-            "average_odds": 2.63,
-            "implied_probability_pct": 38.1,
-            "num_bookmakers": 20
+            "best_odds": 2.75,
+            "average_odds": 2.65,
+            "implied_probability_pct": 37.8,
+            "num_bookmakers": 19
           },
           {
             "selection": "Detroit Pistons",
             "point": null,
-            "best_odds": 1.55,
+            "best_odds": 1.58,
             "average_odds": 1.49,
-            "implied_probability_pct": 67.2,
-            "num_bookmakers": 20
+            "implied_probability_pct": 67.1,
+            "num_bookmakers": 19
           }
         ],
         "totals": [
           {
-            "selection": "Over 215.5",
-            "point": 215.5,
-            "best_odds": 1.98,
-            "average_odds": 1.91,
-            "implied_probability_pct": 52.2,
-            "num_bookmakers": 10
+            "selection": "Over 214.5",
+            "point": 214.5,
+            "best_odds": 2.0,
+            "average_odds": 1.94,
+            "implied_probability_pct": 51.5,
+            "num_bookmakers": 5
           },
           {
-            "selection": "Under 215.5",
-            "point": 215.5,
-            "best_odds": 1.93,
+            "selection": "Over 213.5",
+            "point": 213.5,
+            "best_odds": 1.91,
             "average_odds": 1.86,
-            "implied_probability_pct": 53.8,
-            "num_bookmakers": 10
+            "implied_probability_pct": 53.6,
+            "num_bookmakers": 5
           },
           {
-            "selection": "Over 204.5",
-            "point": 204.5,
+            "selection": "Under 214.5",
+            "point": 214.5,
+            "best_odds": 1.92,
+            "average_odds": 1.88,
+            "implied_probability_pct": 53.1,
+            "num_bookmakers": 5
+          },
+          {
+            "selection": "Under 213.5",
+            "point": 213.5,
+            "best_odds": 1.91,
+            "average_odds": 1.89,
+            "implied_probability_pct": 52.9,
+            "num_bookmakers": 5
+          },
+          {
+            "selection": "Over 203.5",
+            "point": 203.5,
             "best_odds": 1.35,
             "average_odds": 1.35,
             "implied_probability_pct": 74.1,
-            "num_bookmakers": 2
+            "num_bookmakers": 1
           },
           {
-            "selection": "Under 204.5",
-            "point": 204.5,
+            "selection": "Under 203.5",
+            "point": 203.5,
             "best_odds": 3.1,
             "average_odds": 3.1,
             "implied_probability_pct": 32.3,
-            "num_bookmakers": 2
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Over 222.5",
+            "point": 222.5,
+            "best_odds": 2.75,
+            "average_odds": 2.75,
+            "implied_probability_pct": 36.4,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Under 222.5",
+            "point": 222.5,
+            "best_odds": 1.44,
+            "average_odds": 1.44,
+            "implied_probability_pct": 69.4,
+            "num_bookmakers": 1
           }
         ],
         "spreads": [
           {
             "selection": "Phoenix Suns 5.5",
             "point": 5.5,
-            "best_odds": 1.94,
-            "average_odds": 1.82,
-            "implied_probability_pct": 55.1,
-            "num_bookmakers": 5
+            "best_odds": 1.91,
+            "average_odds": 1.87,
+            "implied_probability_pct": 53.5,
+            "num_bookmakers": 4
           },
           {
             "selection": "Detroit Pistons -5.5",
             "point": -5.5,
-            "best_odds": 2.0,
-            "average_odds": 1.93,
-            "implied_probability_pct": 51.8,
-            "num_bookmakers": 5
+            "best_odds": 1.91,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.8,
+            "num_bookmakers": 4
           },
           {
-            "selection": "Detroit Pistons 4.5",
-            "point": 4.5,
-            "best_odds": 1.28,
-            "average_odds": 1.28,
-            "implied_probability_pct": 78.1,
+            "selection": "Detroit Pistons -15.5",
+            "point": -15.5,
+            "best_odds": 4.8,
+            "average_odds": 4.8,
+            "implied_probability_pct": 20.8,
             "num_bookmakers": 2
           },
           {
-            "selection": "Phoenix Suns -4.5",
-            "point": -4.5,
-            "best_odds": 3.6,
-            "average_odds": 3.6,
-            "implied_probability_pct": 27.8,
+            "selection": "Phoenix Suns 15.5",
+            "point": 15.5,
+            "best_odds": 1.18,
+            "average_odds": 1.18,
+            "implied_probability_pct": 84.7,
             "num_bookmakers": 2
+          },
+          {
+            "selection": "Detroit Pistons -5.0",
+            "point": -5.0,
+            "best_odds": 2.02,
+            "average_odds": 2.02,
+            "implied_probability_pct": 49.5,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Phoenix Suns 5.0",
+            "point": 5.0,
+            "best_odds": 1.98,
+            "average_odds": 1.98,
+            "implied_probability_pct": 50.5,
+            "num_bookmakers": 1
           }
         ]
       }
@@ -493,74 +509,74 @@
       "top_tip": {
         "selection": "Golden State Warriors",
         "point": null,
-        "best_odds": 2.48,
-        "average_odds": 2.34,
-        "implied_probability_pct": 42.7,
-        "num_bookmakers": 20
+        "best_odds": 3.25,
+        "average_odds": 3.03,
+        "implied_probability_pct": 33.0,
+        "num_bookmakers": 19
       },
       "markets": {
         "h2h": [
           {
             "selection": "Golden State Warriors",
             "point": null,
-            "best_odds": 2.48,
-            "average_odds": 2.34,
-            "implied_probability_pct": 42.7,
-            "num_bookmakers": 20
+            "best_odds": 3.25,
+            "average_odds": 3.03,
+            "implied_probability_pct": 33.0,
+            "num_bookmakers": 19
           },
           {
             "selection": "Indiana Pacers",
             "point": null,
-            "best_odds": 1.66,
-            "average_odds": 1.59,
-            "implied_probability_pct": 62.8,
-            "num_bookmakers": 20
+            "best_odds": 1.43,
+            "average_odds": 1.39,
+            "implied_probability_pct": 72.2,
+            "num_bookmakers": 19
           }
         ],
         "totals": [
           {
-            "selection": "Under 230.5",
-            "point": 230.5,
-            "best_odds": 1.89,
-            "average_odds": 1.83,
-            "implied_probability_pct": 54.6,
-            "num_bookmakers": 3
-          },
-          {
-            "selection": "Over 230.5",
-            "point": 230.5,
-            "best_odds": 1.99,
-            "average_odds": 1.96,
-            "implied_probability_pct": 50.9,
-            "num_bookmakers": 3
-          },
-          {
-            "selection": "Under 229.5",
-            "point": 229.5,
-            "best_odds": 1.93,
-            "average_odds": 1.9,
-            "implied_probability_pct": 52.7,
+            "selection": "Over 226.5",
+            "point": 226.5,
+            "best_odds": 2.06,
+            "average_odds": 1.92,
+            "implied_probability_pct": 52.2,
             "num_bookmakers": 7
           },
           {
-            "selection": "Over 229.5",
-            "point": 229.5,
-            "best_odds": 1.9,
+            "selection": "Under 226.5",
+            "point": 226.5,
+            "best_odds": 1.91,
             "average_odds": 1.87,
             "implied_probability_pct": 53.5,
             "num_bookmakers": 7
           },
           {
-            "selection": "Over 219.5",
-            "point": 219.5,
+            "selection": "Over 225.5",
+            "point": 225.5,
+            "best_odds": 1.9,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.7,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Under 225.5",
+            "point": 225.5,
+            "best_odds": 1.9,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.7,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Over 215.5",
+            "point": 215.5,
             "best_odds": 1.36,
             "average_odds": 1.36,
             "implied_probability_pct": 73.5,
             "num_bookmakers": 2
           },
           {
-            "selection": "Under 219.5",
-            "point": 219.5,
+            "selection": "Under 215.5",
+            "point": 215.5,
             "best_odds": 3.0,
             "average_odds": 3.0,
             "implied_probability_pct": 33.3,
@@ -569,67 +585,51 @@
         ],
         "spreads": [
           {
-            "selection": "Indiana Pacers -3.5",
-            "point": -3.5,
+            "selection": "Indiana Pacers -6.5",
+            "point": -6.5,
             "best_odds": 1.91,
             "average_odds": 1.86,
             "implied_probability_pct": 53.7,
             "num_bookmakers": 3
           },
           {
-            "selection": "Golden State Warriors 3.5",
-            "point": 3.5,
+            "selection": "Indiana Pacers -7.5",
+            "point": -7.5,
+            "best_odds": 2.0,
+            "average_odds": 1.96,
+            "implied_probability_pct": 51.2,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Golden State Warriors 6.5",
+            "point": 6.5,
             "best_odds": 1.91,
             "average_odds": 1.89,
             "implied_probability_pct": 52.9,
             "num_bookmakers": 3
           },
           {
-            "selection": "Golden State Warriors 4.5",
-            "point": 4.5,
-            "best_odds": 1.8,
-            "average_odds": 1.8,
-            "implied_probability_pct": 55.6,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Indiana Pacers -4.5",
-            "point": -4.5,
-            "best_odds": 1.85,
-            "average_odds": 1.85,
-            "implied_probability_pct": 54.1,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Golden State Warriors 4.0",
-            "point": 4.0,
-            "best_odds": 1.97,
-            "average_odds": 1.97,
-            "implied_probability_pct": 50.8,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Indiana Pacers -4.0",
-            "point": -4.0,
-            "best_odds": 1.95,
-            "average_odds": 1.95,
-            "implied_probability_pct": 51.3,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Golden State Warriors 13.5",
-            "point": 13.5,
-            "best_odds": 1.18,
-            "average_odds": 1.18,
-            "implied_probability_pct": 84.7,
+            "selection": "Golden State Warriors 7.5",
+            "point": 7.5,
+            "best_odds": 1.9,
+            "average_odds": 1.88,
+            "implied_probability_pct": 53.3,
             "num_bookmakers": 2
           },
           {
-            "selection": "Indiana Pacers -13.5",
-            "point": -13.5,
-            "best_odds": 4.6,
-            "average_odds": 4.6,
-            "implied_probability_pct": 21.7,
+            "selection": "Golden State Warriors 17.5",
+            "point": 17.5,
+            "best_odds": 1.2,
+            "average_odds": 1.2,
+            "implied_probability_pct": 83.3,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Indiana Pacers -17.5",
+            "point": -17.5,
+            "best_odds": 4.5,
+            "average_odds": 4.5,
+            "implied_probability_pct": 22.2,
             "num_bookmakers": 2
           }
         ]
@@ -642,127 +642,127 @@
       "top_tip": {
         "selection": "Brooklyn Nets",
         "point": null,
-        "best_odds": 2.48,
-        "average_odds": 2.31,
-        "implied_probability_pct": 43.2,
-        "num_bookmakers": 20
+        "best_odds": 2.7,
+        "average_odds": 2.55,
+        "implied_probability_pct": 39.2,
+        "num_bookmakers": 19
       },
       "markets": {
         "h2h": [
           {
             "selection": "Brooklyn Nets",
             "point": null,
-            "best_odds": 2.48,
-            "average_odds": 2.31,
-            "implied_probability_pct": 43.2,
-            "num_bookmakers": 20
+            "best_odds": 2.7,
+            "average_odds": 2.55,
+            "implied_probability_pct": 39.2,
+            "num_bookmakers": 19
           },
           {
             "selection": "Dallas Mavericks",
             "point": null,
-            "best_odds": 1.65,
-            "average_odds": 1.61,
-            "implied_probability_pct": 62.1,
-            "num_bookmakers": 20
+            "best_odds": 1.58,
+            "average_odds": 1.52,
+            "implied_probability_pct": 65.7,
+            "num_bookmakers": 19
           }
         ],
         "totals": [
           {
+            "selection": "Over 223.5",
+            "point": 223.5,
+            "best_odds": 1.95,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.7,
+            "num_bookmakers": 6
+          },
+          {
+            "selection": "Under 223.5",
+            "point": 223.5,
+            "best_odds": 2.0,
+            "average_odds": 1.95,
+            "implied_probability_pct": 51.3,
+            "num_bookmakers": 6
+          },
+          {
             "selection": "Over 224.5",
             "point": 224.5,
-            "best_odds": 1.98,
-            "average_odds": 1.84,
-            "implied_probability_pct": 54.3,
-            "num_bookmakers": 7
+            "best_odds": 1.91,
+            "average_odds": 1.88,
+            "implied_probability_pct": 53.3,
+            "num_bookmakers": 4
           },
           {
             "selection": "Under 224.5",
             "point": 224.5,
-            "best_odds": 1.95,
-            "average_odds": 1.92,
-            "implied_probability_pct": 52.1,
-            "num_bookmakers": 7
+            "best_odds": 1.91,
+            "average_odds": 1.88,
+            "implied_probability_pct": 53.1,
+            "num_bookmakers": 4
           },
           {
-            "selection": "Under 225.5",
-            "point": 225.5,
-            "best_odds": 1.85,
-            "average_odds": 1.82,
-            "implied_probability_pct": 55.0,
-            "num_bookmakers": 3
-          },
-          {
-            "selection": "Over 225.5",
-            "point": 225.5,
-            "best_odds": 1.95,
-            "average_odds": 1.95,
-            "implied_probability_pct": 51.4,
-            "num_bookmakers": 3
-          },
-          {
-            "selection": "Over 233.5",
-            "point": 233.5,
-            "best_odds": 2.7,
-            "average_odds": 2.7,
-            "implied_probability_pct": 37.0,
+            "selection": "Over 213.5",
+            "point": 213.5,
+            "best_odds": 1.36,
+            "average_odds": 1.36,
+            "implied_probability_pct": 73.5,
             "num_bookmakers": 2
           },
           {
-            "selection": "Under 233.5",
-            "point": 233.5,
-            "best_odds": 1.44,
-            "average_odds": 1.44,
-            "implied_probability_pct": 69.4,
+            "selection": "Under 213.5",
+            "point": 213.5,
+            "best_odds": 3.1,
+            "average_odds": 3.1,
+            "implied_probability_pct": 32.3,
             "num_bookmakers": 2
           }
         ],
         "spreads": [
           {
-            "selection": "Brooklyn Nets 3.5",
-            "point": 3.5,
-            "best_odds": 1.98,
-            "average_odds": 1.9,
-            "implied_probability_pct": 52.6,
-            "num_bookmakers": 4
-          },
-          {
-            "selection": "Dallas Mavericks -3.5",
-            "point": -3.5,
-            "best_odds": 1.92,
-            "average_odds": 1.89,
-            "implied_probability_pct": 52.8,
+            "selection": "Dallas Mavericks -4.5",
+            "point": -4.5,
+            "best_odds": 1.91,
+            "average_odds": 1.87,
+            "implied_probability_pct": 53.5,
             "num_bookmakers": 4
           },
           {
             "selection": "Brooklyn Nets 4.5",
             "point": 4.5,
-            "best_odds": 1.8,
-            "average_odds": 1.8,
-            "implied_probability_pct": 55.6,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Dallas Mavericks -4.5",
-            "point": -4.5,
             "best_odds": 1.91,
-            "average_odds": 1.91,
-            "implied_probability_pct": 52.4,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.8,
+            "num_bookmakers": 4
+          },
+          {
+            "selection": "Brooklyn Nets 5.0",
+            "point": 5.0,
+            "best_odds": 1.95,
+            "average_odds": 1.95,
+            "implied_probability_pct": 51.3,
             "num_bookmakers": 1
           },
           {
-            "selection": "Brooklyn Nets -4.5",
-            "point": -4.5,
-            "best_odds": 3.2,
-            "average_odds": 3.2,
-            "implied_probability_pct": 31.2,
+            "selection": "Dallas Mavericks -5.0",
+            "point": -5.0,
+            "best_odds": 2.0,
+            "average_odds": 2.0,
+            "implied_probability_pct": 50.0,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Brooklyn Nets 14.5",
+            "point": 14.5,
+            "best_odds": 1.18,
+            "average_odds": 1.18,
+            "implied_probability_pct": 84.7,
             "num_bookmakers": 2
           },
           {
-            "selection": "Dallas Mavericks 4.5",
-            "point": 4.5,
-            "best_odds": 1.35,
-            "average_odds": 1.35,
-            "implied_probability_pct": 74.1,
+            "selection": "Dallas Mavericks -14.5",
+            "point": -14.5,
+            "best_odds": 4.6,
+            "average_odds": 4.6,
+            "implied_probability_pct": 21.7,
             "num_bookmakers": 2
           }
         ]
@@ -773,72 +773,72 @@
       "match": "Toronto Raptors vs San Antonio Spurs",
       "commence_time": "2026-12-17T00:40:00Z",
       "top_tip": {
-        "selection": "San Antonio Spurs",
+        "selection": "Toronto Raptors",
         "point": null,
-        "best_odds": 2.08,
-        "average_odds": 1.95,
-        "implied_probability_pct": 51.3,
-        "num_bookmakers": 20
+        "best_odds": 2.28,
+        "average_odds": 2.16,
+        "implied_probability_pct": 46.2,
+        "num_bookmakers": 19
       },
       "markets": {
         "h2h": [
           {
-            "selection": "San Antonio Spurs",
-            "point": null,
-            "best_odds": 2.08,
-            "average_odds": 1.95,
-            "implied_probability_pct": 51.3,
-            "num_bookmakers": 20
-          },
-          {
             "selection": "Toronto Raptors",
             "point": null,
-            "best_odds": 1.9,
-            "average_odds": 1.84,
-            "implied_probability_pct": 54.2,
-            "num_bookmakers": 20
+            "best_odds": 2.28,
+            "average_odds": 2.16,
+            "implied_probability_pct": 46.2,
+            "num_bookmakers": 19
+          },
+          {
+            "selection": "San Antonio Spurs",
+            "point": null,
+            "best_odds": 1.8,
+            "average_odds": 1.71,
+            "implied_probability_pct": 58.5,
+            "num_bookmakers": 19
           }
         ],
         "totals": [
           {
-            "selection": "Over 217.5",
-            "point": 217.5,
-            "best_odds": 1.92,
-            "average_odds": 1.86,
-            "implied_probability_pct": 53.9,
-            "num_bookmakers": 6
-          },
-          {
-            "selection": "Under 217.5",
-            "point": 217.5,
-            "best_odds": 1.99,
-            "average_odds": 1.95,
-            "implied_probability_pct": 51.3,
-            "num_bookmakers": 6
+            "selection": "Over 218.5",
+            "point": 218.5,
+            "best_odds": 2.0,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.6,
+            "num_bookmakers": 9
           },
           {
             "selection": "Under 218.5",
             "point": 218.5,
-            "best_odds": 1.9,
-            "average_odds": 1.86,
-            "implied_probability_pct": 53.7,
-            "num_bookmakers": 4
-          },
-          {
-            "selection": "Over 218.5",
-            "point": 218.5,
-            "best_odds": 1.9,
-            "average_odds": 1.87,
-            "implied_probability_pct": 53.5,
-            "num_bookmakers": 4
+            "best_odds": 1.97,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.6,
+            "num_bookmakers": 9
           },
           {
             "selection": "Over 225.5",
             "point": 225.5,
-            "best_odds": 2.6,
-            "average_odds": 2.6,
-            "implied_probability_pct": 38.5,
+            "best_odds": 2.62,
+            "average_odds": 2.61,
+            "implied_probability_pct": 38.3,
             "num_bookmakers": 2
+          },
+          {
+            "selection": "Over 217.5",
+            "point": 217.5,
+            "best_odds": 1.8,
+            "average_odds": 1.8,
+            "implied_probability_pct": 55.6,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Under 217.5",
+            "point": 217.5,
+            "best_odds": 1.95,
+            "average_odds": 1.95,
+            "implied_probability_pct": 51.3,
+            "num_bookmakers": 1
           },
           {
             "selection": "Under 225.5",
@@ -851,51 +851,51 @@
         ],
         "spreads": [
           {
-            "selection": "San Antonio Spurs 1.5",
-            "point": 1.5,
-            "best_odds": 1.95,
-            "average_odds": 1.85,
-            "implied_probability_pct": 54.1,
-            "num_bookmakers": 3
+            "selection": "Toronto Raptors 2.5",
+            "point": 2.5,
+            "best_odds": 1.91,
+            "average_odds": 1.87,
+            "implied_probability_pct": 53.5,
+            "num_bookmakers": 4
           },
           {
-            "selection": "Toronto Raptors -1.5",
-            "point": -1.5,
-            "best_odds": 1.97,
+            "selection": "San Antonio Spurs -2.5",
+            "point": -2.5,
+            "best_odds": 1.91,
             "average_odds": 1.89,
             "implied_probability_pct": 52.9,
-            "num_bookmakers": 3
+            "num_bookmakers": 4
           },
           {
-            "selection": "San Antonio Spurs -1.5",
-            "point": -1.5,
-            "best_odds": 2.0,
-            "average_odds": 2.0,
-            "implied_probability_pct": 50.0,
+            "selection": "Toronto Raptors 12.5",
+            "point": 12.5,
+            "best_odds": 1.18,
+            "average_odds": 1.17,
+            "implied_probability_pct": 85.1,
             "num_bookmakers": 2
           },
           {
-            "selection": "Toronto Raptors 1.5",
-            "point": 1.5,
-            "best_odds": 1.73,
-            "average_odds": 1.73,
-            "implied_probability_pct": 57.8,
-            "num_bookmakers": 2
+            "selection": "San Antonio Spurs -2.0",
+            "point": -2.0,
+            "best_odds": 1.89,
+            "average_odds": 1.89,
+            "implied_probability_pct": 52.9,
+            "num_bookmakers": 1
           },
           {
-            "selection": "San Antonio Spurs 10.5",
-            "point": 10.5,
-            "best_odds": 1.2,
-            "average_odds": 1.2,
-            "implied_probability_pct": 83.3,
-            "num_bookmakers": 2
+            "selection": "Toronto Raptors 2.0",
+            "point": 2.0,
+            "best_odds": 2.06,
+            "average_odds": 2.06,
+            "implied_probability_pct": 48.5,
+            "num_bookmakers": 1
           },
           {
-            "selection": "Toronto Raptors -10.5",
-            "point": -10.5,
-            "best_odds": 4.33,
-            "average_odds": 4.33,
-            "implied_probability_pct": 23.1,
+            "selection": "San Antonio Spurs -12.5",
+            "point": -12.5,
+            "best_odds": 4.8,
+            "average_odds": 4.8,
+            "implied_probability_pct": 20.8,
             "num_bookmakers": 2
           }
         ]
@@ -908,9 +908,9 @@
       "top_tip": {
         "selection": "Chicago Bulls",
         "point": null,
-        "best_odds": 2.0,
-        "average_odds": 1.86,
-        "implied_probability_pct": 53.8,
+        "best_odds": 1.98,
+        "average_odds": 1.89,
+        "implied_probability_pct": 53.0,
         "num_bookmakers": 19
       },
       "markets": {
@@ -918,118 +918,134 @@
           {
             "selection": "Chicago Bulls",
             "point": null,
-            "best_odds": 2.0,
-            "average_odds": 1.86,
-            "implied_probability_pct": 53.8,
+            "best_odds": 1.98,
+            "average_odds": 1.89,
+            "implied_probability_pct": 53.0,
             "num_bookmakers": 19
           },
           {
             "selection": "Utah Jazz",
             "point": null,
             "best_odds": 2.0,
-            "average_odds": 1.94,
-            "implied_probability_pct": 51.6,
+            "average_odds": 1.91,
+            "implied_probability_pct": 52.2,
             "num_bookmakers": 19
           }
         ],
         "totals": [
           {
-            "selection": "Under 235.5",
-            "point": 235.5,
-            "best_odds": 1.95,
-            "average_odds": 1.89,
-            "implied_probability_pct": 52.9,
-            "num_bookmakers": 6
+            "selection": "Under 236.5",
+            "point": 236.5,
+            "best_odds": 1.98,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.5,
+            "num_bookmakers": 9
           },
           {
             "selection": "Over 236.5",
             "point": 236.5,
-            "best_odds": 1.98,
-            "average_odds": 1.92,
-            "implied_probability_pct": 52.2,
-            "num_bookmakers": 4
+            "best_odds": 1.97,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.6,
+            "num_bookmakers": 9
           },
           {
-            "selection": "Over 235.5",
-            "point": 235.5,
-            "best_odds": 1.9,
-            "average_odds": 1.84,
-            "implied_probability_pct": 54.3,
-            "num_bookmakers": 6
+            "selection": "Over 237.5",
+            "point": 237.5,
+            "best_odds": 1.83,
+            "average_odds": 1.83,
+            "implied_probability_pct": 54.6,
+            "num_bookmakers": 1
           },
           {
-            "selection": "Under 236.5",
-            "point": 236.5,
-            "best_odds": 1.93,
-            "average_odds": 1.92,
-            "implied_probability_pct": 52.2,
-            "num_bookmakers": 4
+            "selection": "Under 237.5",
+            "point": 237.5,
+            "best_odds": 1.91,
+            "average_odds": 1.91,
+            "implied_probability_pct": 52.4,
+            "num_bookmakers": 1
           },
           {
             "selection": "Over 246.5",
             "point": 246.5,
-            "best_odds": 3.0,
-            "average_odds": 3.0,
-            "implied_probability_pct": 33.3,
+            "best_odds": 2.9,
+            "average_odds": 2.9,
+            "implied_probability_pct": 34.5,
             "num_bookmakers": 2
           },
           {
             "selection": "Under 246.5",
             "point": 246.5,
-            "best_odds": 1.36,
-            "average_odds": 1.36,
-            "implied_probability_pct": 73.5,
+            "best_odds": 1.4,
+            "average_odds": 1.4,
+            "implied_probability_pct": 71.4,
             "num_bookmakers": 2
           }
         ],
         "spreads": [
           {
+            "selection": "Utah Jazz -11.5",
+            "point": -11.5,
+            "best_odds": 4.5,
+            "average_odds": 4.42,
+            "implied_probability_pct": 22.7,
+            "num_bookmakers": 2
+          },
+          {
             "selection": "Utah Jazz 1.5",
             "point": 1.5,
             "best_odds": 1.91,
-            "average_odds": 1.85,
-            "implied_probability_pct": 53.9,
-            "num_bookmakers": 4
+            "average_odds": 1.86,
+            "implied_probability_pct": 53.7,
+            "num_bookmakers": 3
           },
           {
             "selection": "Chicago Bulls -1.5",
             "point": -1.5,
             "best_odds": 1.91,
-            "average_odds": 1.88,
-            "implied_probability_pct": 53.2,
-            "num_bookmakers": 4
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.6,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Chicago Bulls 11.5",
+            "point": 11.5,
+            "best_odds": 1.2,
+            "average_odds": 1.19,
+            "implied_probability_pct": 84.0,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Chicago Bulls 1.5",
+            "point": 1.5,
+            "best_odds": 1.83,
+            "average_odds": 1.83,
+            "implied_probability_pct": 54.6,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Utah Jazz -1.5",
+            "point": -1.5,
+            "best_odds": 1.91,
+            "average_odds": 1.91,
+            "implied_probability_pct": 52.4,
+            "num_bookmakers": 1
           },
           {
             "selection": "Chicago Bulls 1.0",
             "point": 1.0,
-            "best_odds": 1.92,
-            "average_odds": 1.92,
-            "implied_probability_pct": 52.1,
+            "best_odds": 1.93,
+            "average_odds": 1.93,
+            "implied_probability_pct": 51.8,
             "num_bookmakers": 1
           },
           {
             "selection": "Utah Jazz -1.0",
             "point": -1.0,
-            "best_odds": 2.0,
-            "average_odds": 2.0,
-            "implied_probability_pct": 50.0,
+            "best_odds": 2.02,
+            "average_odds": 2.02,
+            "implied_probability_pct": 49.5,
             "num_bookmakers": 1
-          },
-          {
-            "selection": "Chicago Bulls 10.5",
-            "point": 10.5,
-            "best_odds": 1.2,
-            "average_odds": 1.2,
-            "implied_probability_pct": 83.3,
-            "num_bookmakers": 2
-          },
-          {
-            "selection": "Utah Jazz -10.5",
-            "point": -10.5,
-            "best_odds": 4.4,
-            "average_odds": 4.4,
-            "implied_probability_pct": 22.7,
-            "num_bookmakers": 2
           }
         ]
       }
@@ -1041,9 +1057,9 @@
       "top_tip": {
         "selection": "Miami Heat",
         "point": null,
-        "best_odds": 1.86,
-        "average_odds": 1.76,
-        "implied_probability_pct": 56.7,
+        "best_odds": 1.88,
+        "average_odds": 1.78,
+        "implied_probability_pct": 56.3,
         "num_bookmakers": 20
       },
       "markets": {
@@ -1051,77 +1067,93 @@
           {
             "selection": "Miami Heat",
             "point": null,
-            "best_odds": 1.86,
-            "average_odds": 1.76,
-            "implied_probability_pct": 56.7,
+            "best_odds": 1.88,
+            "average_odds": 1.78,
+            "implied_probability_pct": 56.3,
             "num_bookmakers": 20
           },
           {
             "selection": "Memphis Grizzlies",
             "point": null,
             "best_odds": 2.15,
-            "average_odds": 2.07,
-            "implied_probability_pct": 48.4,
+            "average_odds": 2.06,
+            "implied_probability_pct": 48.6,
             "num_bookmakers": 20
           }
         ],
         "totals": [
           {
-            "selection": "Over 226.5",
-            "point": 226.5,
-            "best_odds": 2.0,
-            "average_odds": 1.9,
-            "implied_probability_pct": 52.7,
-            "num_bookmakers": 5
-          },
-          {
             "selection": "Under 227.5",
             "point": 227.5,
+            "best_odds": 2.02,
+            "average_odds": 1.94,
+            "implied_probability_pct": 51.7,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Over 227.5",
+            "point": 227.5,
+            "best_odds": 1.93,
+            "average_odds": 1.89,
+            "implied_probability_pct": 52.9,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Over 226.5",
+            "point": 226.5,
             "best_odds": 1.91,
             "average_odds": 1.88,
             "implied_probability_pct": 53.1,
             "num_bookmakers": 5
           },
           {
-            "selection": "Over 227.5",
-            "point": 227.5,
-            "best_odds": 1.91,
-            "average_odds": 1.89,
-            "implied_probability_pct": 52.9,
-            "num_bookmakers": 5
-          },
-          {
             "selection": "Under 226.5",
             "point": 226.5,
-            "best_odds": 1.93,
-            "average_odds": 1.91,
-            "implied_probability_pct": 52.5,
+            "best_odds": 1.91,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.7,
             "num_bookmakers": 5
           },
           {
-            "selection": "Over 216.5",
-            "point": 216.5,
+            "selection": "Over 238.5",
+            "point": 238.5,
+            "best_odds": 3.1,
+            "average_odds": 3.1,
+            "implied_probability_pct": 32.3,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Under 238.5",
+            "point": 238.5,
             "best_odds": 1.36,
             "average_odds": 1.36,
             "implied_probability_pct": 73.5,
             "num_bookmakers": 2
           },
           {
-            "selection": "Under 216.5",
-            "point": 216.5,
-            "best_odds": 3.0,
-            "average_odds": 3.0,
-            "implied_probability_pct": 33.3,
-            "num_bookmakers": 2
+            "selection": "Over 228.5",
+            "point": 228.5,
+            "best_odds": 1.93,
+            "average_odds": 1.93,
+            "implied_probability_pct": 51.8,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Under 228.5",
+            "point": 228.5,
+            "best_odds": 1.88,
+            "average_odds": 1.88,
+            "implied_probability_pct": 53.2,
+            "num_bookmakers": 3
           }
         ],
         "spreads": [
           {
             "selection": "Miami Heat -1.5",
             "point": -1.5,
-            "best_odds": 1.93,
-            "average_odds": 1.86,
-            "implied_probability_pct": 53.6,
+            "best_odds": 1.95,
+            "average_odds": 1.89,
+            "implied_probability_pct": 52.9,
             "num_bookmakers": 2
           },
           {
@@ -1135,33 +1167,33 @@
           {
             "selection": "Memphis Grizzlies 1.5",
             "point": 1.5,
-            "best_odds": 2.0,
-            "average_odds": 1.96,
-            "implied_probability_pct": 51.2,
+            "best_odds": 1.98,
+            "average_odds": 1.94,
+            "implied_probability_pct": 51.4,
             "num_bookmakers": 2
           },
           {
             "selection": "Miami Heat -2.5",
             "point": -2.5,
             "best_odds": 1.91,
-            "average_odds": 1.9,
-            "implied_probability_pct": 52.6,
+            "average_odds": 1.89,
+            "implied_probability_pct": 52.9,
             "num_bookmakers": 3
           },
           {
-            "selection": "Memphis Grizzlies 12.5",
-            "point": 12.5,
-            "best_odds": 1.17,
-            "average_odds": 1.17,
-            "implied_probability_pct": 85.5,
+            "selection": "Memphis Grizzlies 11.5",
+            "point": 11.5,
+            "best_odds": 1.18,
+            "average_odds": 1.18,
+            "implied_probability_pct": 84.7,
             "num_bookmakers": 2
           },
           {
-            "selection": "Miami Heat -12.5",
-            "point": -12.5,
-            "best_odds": 5.0,
-            "average_odds": 5.0,
-            "implied_probability_pct": 20.0,
+            "selection": "Miami Heat -11.5",
+            "point": -11.5,
+            "best_odds": 4.6,
+            "average_odds": 4.6,
+            "implied_probability_pct": 21.7,
             "num_bookmakers": 2
           }
         ]
@@ -1174,9 +1206,9 @@
       "top_tip": {
         "selection": "New Orleans Pelicans",
         "point": null,
-        "best_odds": 3.15,
-        "average_odds": 2.89,
-        "implied_probability_pct": 34.6,
+        "best_odds": 3.2,
+        "average_odds": 2.97,
+        "implied_probability_pct": 33.6,
         "num_bookmakers": 20
       },
       "markets": {
@@ -1184,48 +1216,64 @@
           {
             "selection": "New Orleans Pelicans",
             "point": null,
-            "best_odds": 3.15,
-            "average_odds": 2.89,
-            "implied_probability_pct": 34.6,
+            "best_odds": 3.2,
+            "average_odds": 2.97,
+            "implied_probability_pct": 33.6,
             "num_bookmakers": 20
           },
           {
             "selection": "New York Knicks",
             "point": null,
             "best_odds": 1.44,
-            "average_odds": 1.41,
-            "implied_probability_pct": 70.9,
+            "average_odds": 1.39,
+            "implied_probability_pct": 72.0,
             "num_bookmakers": 20
           }
         ],
         "totals": [
           {
-            "selection": "Under 223.5",
-            "point": 223.5,
-            "best_odds": 2.02,
-            "average_odds": 1.91,
-            "implied_probability_pct": 52.3,
-            "num_bookmakers": 10
+            "selection": "Over 225.5",
+            "point": 225.5,
+            "best_odds": 1.98,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.7,
+            "num_bookmakers": 8
           },
           {
-            "selection": "Over 223.5",
-            "point": 223.5,
+            "selection": "Under 225.5",
+            "point": 225.5,
             "best_odds": 1.93,
-            "average_odds": 1.88,
-            "implied_probability_pct": 53.2,
-            "num_bookmakers": 10
+            "average_odds": 1.89,
+            "implied_probability_pct": 53.0,
+            "num_bookmakers": 8
           },
           {
-            "selection": "Over 233.5",
-            "point": 233.5,
-            "best_odds": 2.9,
-            "average_odds": 2.9,
-            "implied_probability_pct": 34.5,
+            "selection": "Over 224.5",
+            "point": 224.5,
+            "best_odds": 1.9,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.6,
             "num_bookmakers": 2
           },
           {
-            "selection": "Under 233.5",
-            "point": 233.5,
+            "selection": "Under 224.5",
+            "point": 224.5,
+            "best_odds": 1.95,
+            "average_odds": 1.95,
+            "implied_probability_pct": 51.3,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Over 234.5",
+            "point": 234.5,
+            "best_odds": 2.87,
+            "average_odds": 2.87,
+            "implied_probability_pct": 34.8,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Under 234.5",
+            "point": 234.5,
             "best_odds": 1.4,
             "average_odds": 1.4,
             "implied_probability_pct": 71.4,
@@ -1234,36 +1282,20 @@
         ],
         "spreads": [
           {
-            "selection": "New Orleans Pelicans 6.5",
-            "point": 6.5,
-            "best_odds": 1.8,
-            "average_odds": 1.77,
-            "implied_probability_pct": 56.3,
-            "num_bookmakers": 2
-          },
-          {
             "selection": "New York Knicks -6.5",
             "point": -6.5,
-            "best_odds": 1.88,
-            "average_odds": 1.86,
-            "implied_probability_pct": 53.6,
-            "num_bookmakers": 2
+            "best_odds": 1.98,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.7,
+            "num_bookmakers": 5
           },
           {
-            "selection": "New Orleans Pelicans 5.5",
-            "point": 5.5,
-            "best_odds": 2.0,
-            "average_odds": 2.0,
-            "implied_probability_pct": 50.0,
-            "num_bookmakers": 2
-          },
-          {
-            "selection": "New York Knicks -5.5",
-            "point": -5.5,
-            "best_odds": 1.73,
-            "average_odds": 1.73,
-            "implied_probability_pct": 57.8,
-            "num_bookmakers": 2
+            "selection": "New Orleans Pelicans 6.5",
+            "point": 6.5,
+            "best_odds": 1.96,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.7,
+            "num_bookmakers": 5
           },
           {
             "selection": "New Orleans Pelicans 16.5",
@@ -1280,22 +1312,6 @@
             "average_odds": 4.5,
             "implied_probability_pct": 22.2,
             "num_bookmakers": 2
-          },
-          {
-            "selection": "New Orleans Pelicans 6.0",
-            "point": 6.0,
-            "best_odds": 2.0,
-            "average_odds": 2.0,
-            "implied_probability_pct": 50.0,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "New York Knicks -6.0",
-            "point": -6.0,
-            "best_odds": 1.94,
-            "average_odds": 1.94,
-            "implied_probability_pct": 51.5,
-            "num_bookmakers": 1
           }
         ]
       }
@@ -1307,9 +1323,9 @@
       "top_tip": {
         "selection": "Sacramento Kings",
         "point": null,
-        "best_odds": 7.0,
-        "average_odds": 5.89,
-        "implied_probability_pct": 17.0,
+        "best_odds": 8.0,
+        "average_odds": 6.51,
+        "implied_probability_pct": 15.4,
         "num_bookmakers": 19
       },
       "markets": {
@@ -1317,17 +1333,17 @@
           {
             "selection": "Sacramento Kings",
             "point": null,
-            "best_odds": 7.0,
-            "average_odds": 5.89,
-            "implied_probability_pct": 17.0,
+            "best_odds": 8.0,
+            "average_odds": 6.51,
+            "implied_probability_pct": 15.4,
             "num_bookmakers": 19
           },
           {
             "selection": "Oklahoma City Thunder",
             "point": null,
-            "best_odds": 1.17,
-            "average_odds": 1.13,
-            "implied_probability_pct": 88.5,
+            "best_odds": 1.15,
+            "average_odds": 1.11,
+            "implied_probability_pct": 89.7,
             "num_bookmakers": 19
           }
         ],
@@ -1335,25 +1351,25 @@
           {
             "selection": "Under 224.5",
             "point": 224.5,
-            "best_odds": 1.91,
-            "average_odds": 1.88,
-            "implied_probability_pct": 53.1,
+            "best_odds": 1.95,
+            "average_odds": 1.91,
+            "implied_probability_pct": 52.3,
             "num_bookmakers": 9
           },
           {
             "selection": "Over 224.5",
             "point": 224.5,
             "best_odds": 1.91,
-            "average_odds": 1.89,
-            "implied_probability_pct": 52.9,
+            "average_odds": 1.88,
+            "implied_probability_pct": 53.3,
             "num_bookmakers": 9
           },
           {
             "selection": "Over 225.5",
             "point": 225.5,
-            "best_odds": 1.98,
-            "average_odds": 1.98,
-            "implied_probability_pct": 50.5,
+            "best_odds": 2.0,
+            "average_odds": 2.0,
+            "implied_probability_pct": 50.0,
             "num_bookmakers": 1
           },
           {
@@ -1367,9 +1383,9 @@
           {
             "selection": "Over 214.5",
             "point": 214.5,
-            "best_odds": 1.36,
-            "average_odds": 1.36,
-            "implied_probability_pct": 73.5,
+            "best_odds": 1.35,
+            "average_odds": 1.35,
+            "implied_probability_pct": 74.1,
             "num_bookmakers": 2
           },
           {
@@ -1383,51 +1399,35 @@
         ],
         "spreads": [
           {
-            "selection": "Oklahoma City Thunder -13.5",
-            "point": -13.5,
-            "best_odds": 1.85,
-            "average_odds": 1.77,
-            "implied_probability_pct": 56.5,
-            "num_bookmakers": 4
+            "selection": "Sacramento Kings 15.5",
+            "point": 15.5,
+            "best_odds": 1.99,
+            "average_odds": 1.89,
+            "implied_probability_pct": 53.0,
+            "num_bookmakers": 5
           },
           {
-            "selection": "Sacramento Kings 13.5",
-            "point": 13.5,
-            "best_odds": 2.0,
-            "average_odds": 1.92,
-            "implied_probability_pct": 51.9,
-            "num_bookmakers": 4
+            "selection": "Oklahoma City Thunder -15.5",
+            "point": -15.5,
+            "best_odds": 1.95,
+            "average_odds": 1.91,
+            "implied_probability_pct": 52.5,
+            "num_bookmakers": 5
           },
           {
             "selection": "Oklahoma City Thunder -24.5",
             "point": -24.5,
-            "best_odds": 3.75,
-            "average_odds": 3.73,
-            "implied_probability_pct": 26.8,
+            "best_odds": 3.5,
+            "average_odds": 3.5,
+            "implied_probability_pct": 28.6,
             "num_bookmakers": 2
-          },
-          {
-            "selection": "Oklahoma City Thunder -14.0",
-            "point": -14.0,
-            "best_odds": 1.98,
-            "average_odds": 1.98,
-            "implied_probability_pct": 50.5,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Sacramento Kings 14.0",
-            "point": 14.0,
-            "best_odds": 1.95,
-            "average_odds": 1.95,
-            "implied_probability_pct": 51.3,
-            "num_bookmakers": 1
           },
           {
             "selection": "Sacramento Kings 24.5",
             "point": 24.5,
-            "best_odds": 1.25,
-            "average_odds": 1.25,
-            "implied_probability_pct": 80.0,
+            "best_odds": 1.28,
+            "average_odds": 1.28,
+            "implied_probability_pct": 78.1,
             "num_bookmakers": 2
           }
         ]
@@ -1440,9 +1440,9 @@
       "top_tip": {
         "selection": "Milwaukee Bucks",
         "point": null,
-        "best_odds": 8.0,
-        "average_odds": 6.95,
-        "implied_probability_pct": 14.4,
+        "best_odds": 8.8,
+        "average_odds": 7.13,
+        "implied_probability_pct": 14.0,
         "num_bookmakers": 19
       },
       "markets": {
@@ -1450,133 +1450,117 @@
           {
             "selection": "Milwaukee Bucks",
             "point": null,
-            "best_odds": 8.0,
-            "average_odds": 6.95,
-            "implied_probability_pct": 14.4,
+            "best_odds": 8.8,
+            "average_odds": 7.13,
+            "implied_probability_pct": 14.0,
             "num_bookmakers": 19
           },
           {
             "selection": "Houston Rockets",
             "point": null,
-            "best_odds": 1.13,
+            "best_odds": 1.12,
             "average_odds": 1.1,
-            "implied_probability_pct": 91.0,
+            "implied_probability_pct": 91.2,
             "num_bookmakers": 19
           }
         ],
         "totals": [
           {
-            "selection": "Over 228.5",
-            "point": 228.5,
-            "best_odds": 1.93,
-            "average_odds": 1.85,
-            "implied_probability_pct": 53.9,
-            "num_bookmakers": 7
+            "selection": "Under 230.5",
+            "point": 230.5,
+            "best_odds": 2.0,
+            "average_odds": 1.89,
+            "implied_probability_pct": 52.8,
+            "num_bookmakers": 5
           },
           {
-            "selection": "Under 228.5",
-            "point": 228.5,
-            "best_odds": 1.95,
-            "average_odds": 1.91,
-            "implied_probability_pct": 52.4,
-            "num_bookmakers": 7
+            "selection": "Over 230.5",
+            "point": 230.5,
+            "best_odds": 1.94,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.6,
+            "num_bookmakers": 5
           },
           {
             "selection": "Over 229.5",
             "point": 229.5,
-            "best_odds": 1.94,
-            "average_odds": 1.94,
-            "implied_probability_pct": 51.6,
-            "num_bookmakers": 3
+            "best_odds": 1.9,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.6,
+            "num_bookmakers": 2
           },
           {
             "selection": "Under 229.5",
             "point": 229.5,
-            "best_odds": 1.87,
-            "average_odds": 1.87,
-            "implied_probability_pct": 53.5,
-            "num_bookmakers": 3
-          },
-          {
-            "selection": "Over 222.5",
-            "point": 222.5,
-            "best_odds": 1.53,
-            "average_odds": 1.53,
-            "implied_probability_pct": 65.4,
+            "best_odds": 1.95,
+            "average_odds": 1.95,
+            "implied_probability_pct": 51.3,
             "num_bookmakers": 2
           },
           {
-            "selection": "Under 222.5",
-            "point": 222.5,
-            "best_odds": 2.5,
-            "average_odds": 2.5,
-            "implied_probability_pct": 40.0,
+            "selection": "Over 231.5",
+            "point": 231.5,
+            "best_odds": 1.9,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.7,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Under 231.5",
+            "point": 231.5,
+            "best_odds": 1.9,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.7,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Over 240.5",
+            "point": 240.5,
+            "best_odds": 2.9,
+            "average_odds": 2.9,
+            "implied_probability_pct": 34.5,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Under 240.5",
+            "point": 240.5,
+            "best_odds": 1.4,
+            "average_odds": 1.4,
+            "implied_probability_pct": 71.4,
             "num_bookmakers": 2
           }
         ],
         "spreads": [
           {
-            "selection": "Houston Rockets -14.5",
-            "point": -14.5,
-            "best_odds": 1.85,
-            "average_odds": 1.81,
-            "implied_probability_pct": 55.2,
-            "num_bookmakers": 2
-          },
-          {
-            "selection": "Milwaukee Bucks 14.5",
-            "point": 14.5,
-            "best_odds": 1.88,
-            "average_odds": 1.85,
-            "implied_probability_pct": 53.9,
-            "num_bookmakers": 2
-          },
-          {
             "selection": "Houston Rockets -15.5",
             "point": -15.5,
-            "best_odds": 1.91,
+            "best_odds": 2.0,
             "average_odds": 1.91,
-            "implied_probability_pct": 52.4,
-            "num_bookmakers": 2
+            "implied_probability_pct": 52.3,
+            "num_bookmakers": 5
           },
           {
             "selection": "Milwaukee Bucks 15.5",
             "point": 15.5,
-            "best_odds": 1.91,
-            "average_odds": 1.91,
-            "implied_probability_pct": 52.4,
+            "best_odds": 1.93,
+            "average_odds": 1.88,
+            "implied_probability_pct": 53.2,
+            "num_bookmakers": 5
+          },
+          {
+            "selection": "Houston Rockets -25.5",
+            "point": -25.5,
+            "best_odds": 3.7,
+            "average_odds": 3.7,
+            "implied_probability_pct": 27.0,
             "num_bookmakers": 2
           },
           {
-            "selection": "Houston Rockets -15.0",
-            "point": -15.0,
-            "best_odds": 1.97,
-            "average_odds": 1.97,
-            "implied_probability_pct": 50.8,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Milwaukee Bucks 15.0",
-            "point": 15.0,
-            "best_odds": 1.94,
-            "average_odds": 1.94,
-            "implied_probability_pct": 51.5,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Houston Rockets -5.5",
-            "point": -5.5,
-            "best_odds": 1.2,
-            "average_odds": 1.2,
-            "implied_probability_pct": 83.3,
-            "num_bookmakers": 2
-          },
-          {
-            "selection": "Milwaukee Bucks 5.5",
-            "point": 5.5,
-            "best_odds": 4.33,
-            "average_odds": 4.33,
-            "implied_probability_pct": 23.1,
+            "selection": "Milwaukee Bucks 25.5",
+            "point": 25.5,
+            "best_odds": 1.25,
+            "average_odds": 1.25,
+            "implied_probability_pct": 80.0,
             "num_bookmakers": 2
           }
         ]
@@ -1587,56 +1571,72 @@
       "match": "Minnesota Timberwolves vs Los Angeles Lakers",
       "commence_time": "2026-12-17T02:40:00Z",
       "top_tip": {
-        "selection": "Los Angeles Lakers",
+        "selection": "Minnesota Timberwolves",
         "point": null,
-        "best_odds": 2.38,
-        "average_odds": 2.26,
-        "implied_probability_pct": 44.3,
+        "best_odds": 1.83,
+        "average_odds": 1.67,
+        "implied_probability_pct": 59.7,
         "num_bookmakers": 19
       },
       "markets": {
         "h2h": [
           {
-            "selection": "Los Angeles Lakers",
+            "selection": "Minnesota Timberwolves",
             "point": null,
-            "best_odds": 2.38,
-            "average_odds": 2.26,
-            "implied_probability_pct": 44.3,
+            "best_odds": 1.83,
+            "average_odds": 1.67,
+            "implied_probability_pct": 59.7,
             "num_bookmakers": 19
           },
           {
-            "selection": "Minnesota Timberwolves",
+            "selection": "Los Angeles Lakers",
             "point": null,
-            "best_odds": 1.71,
-            "average_odds": 1.64,
-            "implied_probability_pct": 61.0,
+            "best_odds": 2.32,
+            "average_odds": 2.2,
+            "implied_probability_pct": 45.5,
             "num_bookmakers": 19
           }
         ],
         "totals": [
           {
-            "selection": "Over 224.5",
-            "point": 224.5,
-            "best_odds": 1.94,
-            "average_odds": 1.89,
-            "implied_probability_pct": 53.0,
-            "num_bookmakers": 10
-          },
-          {
             "selection": "Under 224.5",
             "point": 224.5,
-            "best_odds": 1.91,
+            "best_odds": 1.93,
             "average_odds": 1.89,
-            "implied_probability_pct": 52.9,
-            "num_bookmakers": 10
+            "implied_probability_pct": 52.8,
+            "num_bookmakers": 7
+          },
+          {
+            "selection": "Over 224.5",
+            "point": 224.5,
+            "best_odds": 1.91,
+            "average_odds": 1.88,
+            "implied_probability_pct": 53.3,
+            "num_bookmakers": 7
+          },
+          {
+            "selection": "Under 223.5",
+            "point": 223.5,
+            "best_odds": 2.0,
+            "average_odds": 1.97,
+            "implied_probability_pct": 50.8,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Over 223.5",
+            "point": 223.5,
+            "best_odds": 1.93,
+            "average_odds": 1.91,
+            "implied_probability_pct": 52.4,
+            "num_bookmakers": 3
           },
           {
             "selection": "Over 214.5",
             "point": 214.5,
-            "best_odds": 1.36,
-            "average_odds": 1.36,
-            "implied_probability_pct": 73.5,
-            "num_bookmakers": 2
+            "best_odds": 1.4,
+            "average_odds": 1.4,
+            "implied_probability_pct": 71.4,
+            "num_bookmakers": 1
           },
           {
             "selection": "Under 214.5",
@@ -1644,40 +1644,72 @@
             "best_odds": 3.0,
             "average_odds": 3.0,
             "implied_probability_pct": 33.3,
-            "num_bookmakers": 2
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Over 213.5",
+            "point": 213.5,
+            "best_odds": 1.35,
+            "average_odds": 1.35,
+            "implied_probability_pct": 74.1,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Under 213.5",
+            "point": 213.5,
+            "best_odds": 3.1,
+            "average_odds": 3.1,
+            "implied_probability_pct": 32.3,
+            "num_bookmakers": 1
           }
         ],
         "spreads": [
           {
+            "selection": "Minnesota Timberwolves -13.5",
+            "point": -13.5,
+            "best_odds": 5.0,
+            "average_odds": 4.9,
+            "implied_probability_pct": 20.4,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Minnesota Timberwolves -2.5",
+            "point": -2.5,
+            "best_odds": 1.94,
+            "average_odds": 1.88,
+            "implied_probability_pct": 53.1,
+            "num_bookmakers": 4
+          },
+          {
+            "selection": "Los Angeles Lakers 2.5",
+            "point": 2.5,
+            "best_odds": 1.97,
+            "average_odds": 1.92,
+            "implied_probability_pct": 52.2,
+            "num_bookmakers": 4
+          },
+          {
             "selection": "Los Angeles Lakers 3.5",
             "point": 3.5,
-            "best_odds": 1.97,
-            "average_odds": 1.81,
-            "implied_probability_pct": 55.4,
-            "num_bookmakers": 5
+            "best_odds": 1.85,
+            "average_odds": 1.85,
+            "implied_probability_pct": 54.1,
+            "num_bookmakers": 1
           },
           {
             "selection": "Minnesota Timberwolves -3.5",
             "point": -3.5,
-            "best_odds": 2.0,
-            "average_odds": 1.94,
-            "implied_probability_pct": 51.7,
-            "num_bookmakers": 5
+            "best_odds": 1.85,
+            "average_odds": 1.85,
+            "implied_probability_pct": 54.1,
+            "num_bookmakers": 1
           },
           {
             "selection": "Los Angeles Lakers 13.5",
             "point": 13.5,
-            "best_odds": 1.18,
-            "average_odds": 1.18,
-            "implied_probability_pct": 84.7,
-            "num_bookmakers": 2
-          },
-          {
-            "selection": "Minnesota Timberwolves -13.5",
-            "point": -13.5,
-            "best_odds": 4.8,
-            "average_odds": 4.8,
-            "implied_probability_pct": 20.8,
+            "best_odds": 1.17,
+            "average_odds": 1.17,
+            "implied_probability_pct": 85.5,
             "num_bookmakers": 2
           }
         ]
@@ -1690,9 +1722,9 @@
       "top_tip": {
         "selection": "Newcastle United",
         "point": null,
-        "best_odds": 3.9,
-        "average_odds": 3.57,
-        "implied_probability_pct": 28.0,
+        "best_odds": 3.85,
+        "average_odds": 3.56,
+        "implied_probability_pct": 28.1,
         "num_bookmakers": 21
       },
       "markets": {
@@ -1700,9 +1732,9 @@
           {
             "selection": "Newcastle United",
             "point": null,
-            "best_odds": 3.9,
-            "average_odds": 3.57,
-            "implied_probability_pct": 28.0,
+            "best_odds": 3.85,
+            "average_odds": 3.56,
+            "implied_probability_pct": 28.1,
             "num_bookmakers": 21
           },
           {
@@ -1726,17 +1758,17 @@
           {
             "selection": "Under 2.5",
             "point": 2.5,
-            "best_odds": 2.46,
+            "best_odds": 2.44,
             "average_odds": 2.35,
-            "implied_probability_pct": 42.5,
+            "implied_probability_pct": 42.6,
             "num_bookmakers": 3
           },
           {
             "selection": "Over 2.5",
             "point": 2.5,
-            "best_odds": 1.68,
-            "average_odds": 1.62,
-            "implied_probability_pct": 61.9,
+            "best_odds": 1.67,
+            "average_odds": 1.61,
+            "implied_probability_pct": 62.0,
             "num_bookmakers": 3
           },
           {
@@ -1783,9 +1815,9 @@
       "top_tip": {
         "selection": "Coventry City",
         "point": null,
-        "best_odds": 9.0,
-        "average_odds": 7.57,
-        "implied_probability_pct": 13.2,
+        "best_odds": 8.8,
+        "average_odds": 7.55,
+        "implied_probability_pct": 13.3,
         "num_bookmakers": 21
       },
       "markets": {
@@ -1793,17 +1825,17 @@
           {
             "selection": "Coventry City",
             "point": null,
-            "best_odds": 9.0,
-            "average_odds": 7.57,
-            "implied_probability_pct": 13.2,
+            "best_odds": 8.8,
+            "average_odds": 7.55,
+            "implied_probability_pct": 13.3,
             "num_bookmakers": 21
           },
           {
             "selection": "Draw",
             "point": null,
-            "best_odds": 5.3,
-            "average_odds": 4.98,
-            "implied_probability_pct": 20.1,
+            "best_odds": 5.25,
+            "average_odds": 4.95,
+            "implied_probability_pct": 20.2,
             "num_bookmakers": 21
           },
           {
@@ -1811,7 +1843,7 @@
             "point": null,
             "best_odds": 1.43,
             "average_odds": 1.37,
-            "implied_probability_pct": 73.0,
+            "implied_probability_pct": 72.9,
             "num_bookmakers": 21
           }
         ],
@@ -1853,9 +1885,9 @@
           {
             "selection": "Bournemouth -1.25",
             "point": -1.25,
-            "best_odds": 1.88,
-            "average_odds": 1.88,
-            "implied_probability_pct": 53.2,
+            "best_odds": 1.9,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.6,
             "num_bookmakers": 1
           },
           {
@@ -1895,14 +1927,14 @@
             "selection": "Draw",
             "point": null,
             "best_odds": 3.85,
-            "average_odds": 3.63,
-            "implied_probability_pct": 27.5,
+            "average_odds": 3.62,
+            "implied_probability_pct": 27.6,
             "num_bookmakers": 21
           },
           {
             "selection": "Leeds United",
             "point": null,
-            "best_odds": 1.85,
+            "best_odds": 1.84,
             "average_odds": 1.79,
             "implied_probability_pct": 56.0,
             "num_bookmakers": 21
@@ -1912,9 +1944,9 @@
           {
             "selection": "Over 2.5",
             "point": 2.5,
-            "best_odds": 2.06,
-            "average_odds": 1.96,
-            "implied_probability_pct": 50.9,
+            "best_odds": 2.08,
+            "average_odds": 1.97,
+            "implied_probability_pct": 50.8,
             "num_bookmakers": 4
           },
           {
@@ -1930,9 +1962,9 @@
           {
             "selection": "Fulham 0.75",
             "point": 0.75,
-            "best_odds": 1.84,
-            "average_odds": 1.84,
-            "implied_probability_pct": 54.3,
+            "best_odds": 1.88,
+            "average_odds": 1.88,
+            "implied_probability_pct": 53.2,
             "num_bookmakers": 1
           },
           {
@@ -1979,9 +2011,9 @@
           {
             "selection": "Manchester City",
             "point": null,
-            "best_odds": 1.27,
+            "best_odds": 1.26,
             "average_odds": 1.23,
-            "implied_probability_pct": 81.4,
+            "implied_probability_pct": 81.5,
             "num_bookmakers": 21
           }
         ],
@@ -2007,17 +2039,17 @@
           {
             "selection": "Hull City 1.75",
             "point": 1.75,
-            "best_odds": 2.04,
-            "average_odds": 2.04,
-            "implied_probability_pct": 49.0,
+            "best_odds": 2.06,
+            "average_odds": 2.06,
+            "implied_probability_pct": 48.5,
             "num_bookmakers": 1
           },
           {
             "selection": "Manchester City -1.75",
             "point": -1.75,
-            "best_odds": 1.89,
-            "average_odds": 1.89,
-            "implied_probability_pct": 52.9,
+            "best_odds": 1.91,
+            "average_odds": 1.91,
+            "implied_probability_pct": 52.4,
             "num_bookmakers": 1
           }
         ]
@@ -2030,9 +2062,9 @@
       "top_tip": {
         "selection": "Tottenham Hotspur",
         "point": null,
-        "best_odds": 4.1,
-        "average_odds": 3.75,
-        "implied_probability_pct": 26.7,
+        "best_odds": 4.4,
+        "average_odds": 3.95,
+        "implied_probability_pct": 25.3,
         "num_bookmakers": 21
       },
       "markets": {
@@ -2040,25 +2072,25 @@
           {
             "selection": "Tottenham Hotspur",
             "point": null,
-            "best_odds": 4.1,
-            "average_odds": 3.75,
-            "implied_probability_pct": 26.7,
+            "best_odds": 4.4,
+            "average_odds": 3.95,
+            "implied_probability_pct": 25.3,
             "num_bookmakers": 21
           },
           {
             "selection": "Draw",
             "point": null,
             "best_odds": 4.0,
-            "average_odds": 3.77,
-            "implied_probability_pct": 26.5,
+            "average_odds": 3.81,
+            "implied_probability_pct": 26.2,
             "num_bookmakers": 21
           },
           {
             "selection": "Liverpool",
             "point": null,
-            "best_odds": 1.95,
-            "average_odds": 1.87,
-            "implied_probability_pct": 53.4,
+            "best_odds": 1.89,
+            "average_odds": 1.82,
+            "implied_probability_pct": 54.9,
             "num_bookmakers": 21
           }
         ],
@@ -2066,17 +2098,17 @@
           {
             "selection": "Under 2.5",
             "point": 2.5,
-            "best_odds": 2.34,
-            "average_odds": 2.24,
-            "implied_probability_pct": 44.6,
+            "best_odds": 2.38,
+            "average_odds": 2.27,
+            "implied_probability_pct": 44.1,
             "num_bookmakers": 3
           },
           {
             "selection": "Over 2.5",
             "point": 2.5,
-            "best_odds": 1.72,
-            "average_odds": 1.67,
-            "implied_probability_pct": 59.9,
+            "best_odds": 1.71,
+            "average_odds": 1.66,
+            "implied_probability_pct": 60.2,
             "num_bookmakers": 3
           },
           {
@@ -2090,9 +2122,9 @@
           {
             "selection": "Under 2.75",
             "point": 2.75,
-            "best_odds": 1.91,
-            "average_odds": 1.91,
-            "implied_probability_pct": 52.4,
+            "best_odds": 1.95,
+            "average_odds": 1.95,
+            "implied_probability_pct": 51.3,
             "num_bookmakers": 1
           }
         ],
@@ -2100,17 +2132,17 @@
           {
             "selection": "Liverpool -0.5",
             "point": -0.5,
-            "best_odds": 1.95,
-            "average_odds": 1.95,
-            "implied_probability_pct": 51.3,
+            "best_odds": 1.89,
+            "average_odds": 1.89,
+            "implied_probability_pct": 52.9,
             "num_bookmakers": 1
           },
           {
             "selection": "Tottenham Hotspur 0.5",
             "point": 0.5,
-            "best_odds": 2.04,
-            "average_odds": 2.04,
-            "implied_probability_pct": 49.0,
+            "best_odds": 2.08,
+            "average_odds": 2.08,
+            "implied_probability_pct": 48.1,
             "num_bookmakers": 1
           }
         ]
@@ -2124,7 +2156,7 @@
         "selection": "Ipswich Town",
         "point": null,
         "best_odds": 10.5,
-        "average_odds": 8.83,
+        "average_odds": 8.86,
         "implied_probability_pct": 11.3,
         "num_bookmakers": 21
       },
@@ -2134,7 +2166,7 @@
             "selection": "Ipswich Town",
             "point": null,
             "best_odds": 10.5,
-            "average_odds": 8.83,
+            "average_odds": 8.86,
             "implied_probability_pct": 11.3,
             "num_bookmakers": 21
           },
@@ -2151,7 +2183,7 @@
             "point": null,
             "best_odds": 1.34,
             "average_odds": 1.3,
-            "implied_probability_pct": 76.7,
+            "implied_probability_pct": 76.8,
             "num_bookmakers": 21
           }
         ],
@@ -2193,17 +2225,17 @@
           {
             "selection": "Brighton and Hove Albion -1.5",
             "point": -1.5,
-            "best_odds": 1.94,
-            "average_odds": 1.94,
-            "implied_probability_pct": 51.5,
+            "best_odds": 1.95,
+            "average_odds": 1.95,
+            "implied_probability_pct": 51.3,
             "num_bookmakers": 1
           },
           {
             "selection": "Ipswich Town 1.5",
             "point": 1.5,
-            "best_odds": 2.0,
-            "average_odds": 2.0,
-            "implied_probability_pct": 50.0,
+            "best_odds": 2.04,
+            "average_odds": 2.04,
+            "implied_probability_pct": 49.0,
             "num_bookmakers": 1
           }
         ]
@@ -2217,8 +2249,8 @@
         "selection": "Crystal Palace",
         "point": null,
         "best_odds": 3.3,
-        "average_odds": 3.04,
-        "implied_probability_pct": 32.9,
+        "average_odds": 3.05,
+        "implied_probability_pct": 32.8,
         "num_bookmakers": 21
       },
       "markets": {
@@ -2227,15 +2259,15 @@
             "selection": "Crystal Palace",
             "point": null,
             "best_odds": 3.3,
-            "average_odds": 3.04,
-            "implied_probability_pct": 32.9,
+            "average_odds": 3.05,
+            "implied_probability_pct": 32.8,
             "num_bookmakers": 21
           },
           {
             "selection": "Sunderland",
             "point": null,
-            "best_odds": 2.4,
-            "average_odds": 2.28,
+            "best_odds": 2.44,
+            "average_odds": 2.29,
             "implied_probability_pct": 43.8,
             "num_bookmakers": 21
           },
@@ -2243,8 +2275,8 @@
             "selection": "Draw",
             "point": null,
             "best_odds": 3.4,
-            "average_odds": 3.3,
-            "implied_probability_pct": 30.3,
+            "average_odds": 3.29,
+            "implied_probability_pct": 30.4,
             "num_bookmakers": 21
           }
         ],
@@ -2270,9 +2302,9 @@
           {
             "selection": "Crystal Palace 0.25",
             "point": 0.25,
-            "best_odds": 1.89,
-            "average_odds": 1.89,
-            "implied_probability_pct": 52.9,
+            "best_odds": 1.92,
+            "average_odds": 1.92,
+            "implied_probability_pct": 52.1,
             "num_bookmakers": 1
           },
           {
@@ -2294,8 +2326,8 @@
         "selection": "Everton",
         "point": null,
         "best_odds": 3.85,
-        "average_odds": 3.45,
-        "implied_probability_pct": 29.0,
+        "average_odds": 3.46,
+        "implied_probability_pct": 28.9,
         "num_bookmakers": 21
       },
       "markets": {
@@ -2304,16 +2336,16 @@
             "selection": "Everton",
             "point": null,
             "best_odds": 3.85,
-            "average_odds": 3.45,
-            "implied_probability_pct": 29.0,
+            "average_odds": 3.46,
+            "implied_probability_pct": 28.9,
             "num_bookmakers": 21
           },
           {
             "selection": "Draw",
             "point": null,
             "best_odds": 3.45,
-            "average_odds": 3.32,
-            "implied_probability_pct": 30.1,
+            "average_odds": 3.31,
+            "implied_probability_pct": 30.2,
             "num_bookmakers": 21
           },
           {
@@ -2329,17 +2361,17 @@
           {
             "selection": "Over 2.5",
             "point": 2.5,
-            "best_odds": 2.14,
+            "best_odds": 2.16,
             "average_odds": 2.07,
-            "implied_probability_pct": 48.4,
+            "implied_probability_pct": 48.2,
             "num_bookmakers": 3
           },
           {
             "selection": "Under 2.5",
             "point": 2.5,
-            "best_odds": 1.83,
+            "best_odds": 1.84,
             "average_odds": 1.78,
-            "implied_probability_pct": 56.3,
+            "implied_probability_pct": 56.2,
             "num_bookmakers": 3
           },
           {
@@ -2363,17 +2395,17 @@
           {
             "selection": "Everton 0.25",
             "point": 0.25,
-            "best_odds": 2.1,
-            "average_odds": 2.1,
-            "implied_probability_pct": 47.6,
+            "best_odds": 2.08,
+            "average_odds": 2.08,
+            "implied_probability_pct": 48.1,
             "num_bookmakers": 1
           },
           {
             "selection": "Nottingham Forest -0.25",
             "point": -0.25,
-            "best_odds": 1.88,
-            "average_odds": 1.88,
-            "implied_probability_pct": 53.2,
+            "best_odds": 1.9,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.6,
             "num_bookmakers": 1
           }
         ]
@@ -2386,9 +2418,9 @@
       "top_tip": {
         "selection": "Manchester United",
         "point": null,
-        "best_odds": 8.4,
-        "average_odds": 7.43,
-        "implied_probability_pct": 13.5,
+        "best_odds": 8.2,
+        "average_odds": 7.38,
+        "implied_probability_pct": 13.6,
         "num_bookmakers": 21
       },
       "markets": {
@@ -2396,25 +2428,25 @@
           {
             "selection": "Manchester United",
             "point": null,
-            "best_odds": 8.4,
-            "average_odds": 7.43,
-            "implied_probability_pct": 13.5,
+            "best_odds": 8.2,
+            "average_odds": 7.38,
+            "implied_probability_pct": 13.6,
             "num_bookmakers": 21
           },
           {
             "selection": "Draw",
             "point": null,
             "best_odds": 5.8,
-            "average_odds": 5.39,
+            "average_odds": 5.38,
             "implied_probability_pct": 18.6,
             "num_bookmakers": 21
           },
           {
             "selection": "Arsenal",
             "point": null,
-            "best_odds": 1.4,
+            "best_odds": 1.41,
             "average_odds": 1.34,
-            "implied_probability_pct": 74.5,
+            "implied_probability_pct": 74.4,
             "num_bookmakers": 21
           }
         ],
@@ -2479,7 +2511,7 @@
       "top_tip": {
         "selection": "Aston Villa",
         "point": null,
-        "best_odds": 3.65,
+        "best_odds": 3.6,
         "average_odds": 3.37,
         "implied_probability_pct": 29.7,
         "num_bookmakers": 20
@@ -2489,7 +2521,7 @@
           {
             "selection": "Aston Villa",
             "point": null,
-            "best_odds": 3.65,
+            "best_odds": 3.6,
             "average_odds": 3.37,
             "implied_probability_pct": 29.7,
             "num_bookmakers": 20
@@ -2498,7 +2530,7 @@
             "selection": "Draw",
             "point": null,
             "best_odds": 3.95,
-            "average_odds": 3.76,
+            "average_odds": 3.75,
             "implied_probability_pct": 26.6,
             "num_bookmakers": 20
           },
@@ -2506,8 +2538,8 @@
             "selection": "Chelsea",
             "point": null,
             "best_odds": 2.1,
-            "average_odds": 1.97,
-            "implied_probability_pct": 50.7,
+            "average_odds": 1.98,
+            "implied_probability_pct": 50.5,
             "num_bookmakers": 20
           }
         ],
@@ -2531,17 +2563,17 @@
           {
             "selection": "Over 3.0",
             "point": 3.0,
-            "best_odds": 1.85,
-            "average_odds": 1.85,
-            "implied_probability_pct": 54.1,
+            "best_odds": 1.83,
+            "average_odds": 1.83,
+            "implied_probability_pct": 54.6,
             "num_bookmakers": 1
           },
           {
             "selection": "Under 3.0",
             "point": 3.0,
-            "best_odds": 1.8,
-            "average_odds": 1.8,
-            "implied_probability_pct": 55.6,
+            "best_odds": 1.83,
+            "average_odds": 1.83,
+            "implied_probability_pct": 54.6,
             "num_bookmakers": 1
           }
         ],
@@ -2549,9 +2581,9 @@
           {
             "selection": "Aston Villa 0.5",
             "point": 0.5,
-            "best_odds": 1.88,
-            "average_odds": 1.88,
-            "implied_probability_pct": 53.2,
+            "best_odds": 1.89,
+            "average_odds": 1.89,
+            "implied_probability_pct": 52.9,
             "num_bookmakers": 1
           },
           {
@@ -2591,8 +2623,8 @@
             "selection": "Draw",
             "point": null,
             "best_odds": 3.5,
-            "average_odds": 3.39,
-            "implied_probability_pct": 29.5,
+            "average_odds": 3.4,
+            "implied_probability_pct": 29.4,
             "num_bookmakers": 17
           },
           {
@@ -2718,7 +2750,7 @@
             "point": null,
             "best_odds": 1.84,
             "average_odds": 1.79,
-            "implied_probability_pct": 55.9,
+            "implied_probability_pct": 56.0,
             "num_bookmakers": 17
           }
         ],
@@ -2766,8 +2798,8 @@
         "selection": "Fulham",
         "point": null,
         "best_odds": 3.8,
-        "average_odds": 3.47,
-        "implied_probability_pct": 28.8,
+        "average_odds": 3.48,
+        "implied_probability_pct": 28.7,
         "num_bookmakers": 17
       },
       "markets": {
@@ -2776,8 +2808,8 @@
             "selection": "Fulham",
             "point": null,
             "best_odds": 3.8,
-            "average_odds": 3.47,
-            "implied_probability_pct": 28.8,
+            "average_odds": 3.48,
+            "implied_probability_pct": 28.7,
             "num_bookmakers": 17
           },
           {
@@ -2868,7 +2900,7 @@
             "point": null,
             "best_odds": 1.97,
             "average_odds": 1.91,
-            "implied_probability_pct": 52.3,
+            "implied_probability_pct": 52.4,
             "num_bookmakers": 17
           }
         ],
@@ -2877,8 +2909,8 @@
             "selection": "Over 2.5",
             "point": 2.5,
             "best_odds": 2.1,
-            "average_odds": 2.08,
-            "implied_probability_pct": 48.2,
+            "average_odds": 2.06,
+            "implied_probability_pct": 48.5,
             "num_bookmakers": 2
           },
           {
@@ -2886,7 +2918,7 @@
             "point": 2.5,
             "best_odds": 1.71,
             "average_odds": 1.69,
-            "implied_probability_pct": 59.2,
+            "implied_probability_pct": 59.0,
             "num_bookmakers": 2
           },
           {
@@ -2915,9 +2947,9 @@
       "top_tip": {
         "selection": "Hull City",
         "point": null,
-        "best_odds": 5.4,
-        "average_odds": 4.9,
-        "implied_probability_pct": 20.4,
+        "best_odds": 5.7,
+        "average_odds": 4.95,
+        "implied_probability_pct": 20.2,
         "num_bookmakers": 17
       },
       "markets": {
@@ -2925,25 +2957,25 @@
           {
             "selection": "Hull City",
             "point": null,
-            "best_odds": 5.4,
-            "average_odds": 4.9,
-            "implied_probability_pct": 20.4,
+            "best_odds": 5.7,
+            "average_odds": 4.95,
+            "implied_probability_pct": 20.2,
             "num_bookmakers": 17
           },
           {
             "selection": "Draw",
             "point": null,
-            "best_odds": 4.5,
-            "average_odds": 4.23,
-            "implied_probability_pct": 23.6,
+            "best_odds": 4.6,
+            "average_odds": 4.26,
+            "implied_probability_pct": 23.5,
             "num_bookmakers": 17
           },
           {
             "selection": "Liverpool",
             "point": null,
-            "best_odds": 1.64,
-            "average_odds": 1.57,
-            "implied_probability_pct": 63.7,
+            "best_odds": 1.61,
+            "average_odds": 1.56,
+            "implied_probability_pct": 64.0,
             "num_bookmakers": 17
           }
         ],
@@ -2992,7 +3024,7 @@
         "point": null,
         "best_odds": 4.0,
         "average_odds": 3.75,
-        "implied_probability_pct": 26.6,
+        "implied_probability_pct": 26.7,
         "num_bookmakers": 17
       },
       "markets": {
@@ -3002,7 +3034,7 @@
             "point": null,
             "best_odds": 4.0,
             "average_odds": 3.75,
-            "implied_probability_pct": 26.6,
+            "implied_probability_pct": 26.7,
             "num_bookmakers": 17
           },
           {
@@ -3066,8 +3098,8 @@
         "selection": "Coventry City",
         "point": null,
         "best_odds": 4.4,
-        "average_odds": 4.08,
-        "implied_probability_pct": 24.5,
+        "average_odds": 4.07,
+        "implied_probability_pct": 24.6,
         "num_bookmakers": 19
       },
       "markets": {
@@ -3076,16 +3108,16 @@
             "selection": "Coventry City",
             "point": null,
             "best_odds": 4.4,
-            "average_odds": 4.08,
-            "implied_probability_pct": 24.5,
+            "average_odds": 4.07,
+            "implied_probability_pct": 24.6,
             "num_bookmakers": 19
           },
           {
             "selection": "Draw",
             "point": null,
             "best_odds": 4.3,
-            "average_odds": 4.06,
-            "implied_probability_pct": 24.6,
+            "average_odds": 4.05,
+            "implied_probability_pct": 24.7,
             "num_bookmakers": 19
           },
           {
@@ -3093,7 +3125,7 @@
             "point": null,
             "best_odds": 1.76,
             "average_odds": 1.71,
-            "implied_probability_pct": 58.3,
+            "implied_probability_pct": 58.4,
             "num_bookmakers": 19
           }
         ],
@@ -3175,7 +3207,7 @@
             "selection": "Draw",
             "point": null,
             "best_odds": 3.7,
-            "average_odds": 3.54,
+            "average_odds": 3.53,
             "implied_probability_pct": 28.3,
             "num_bookmakers": 19
           },
@@ -3232,7 +3264,7 @@
         "selection": "Crystal Palace",
         "point": null,
         "best_odds": 7.0,
-        "average_odds": 6.32,
+        "average_odds": 6.34,
         "implied_probability_pct": 15.8,
         "num_bookmakers": 19
       },
@@ -3242,7 +3274,7 @@
             "selection": "Crystal Palace",
             "point": null,
             "best_odds": 7.0,
-            "average_odds": 6.32,
+            "average_odds": 6.34,
             "implied_probability_pct": 15.8,
             "num_bookmakers": 19
           },
@@ -3250,8 +3282,8 @@
             "selection": "Draw",
             "point": null,
             "best_odds": 4.8,
-            "average_odds": 4.6,
-            "implied_probability_pct": 21.7,
+            "average_odds": 4.59,
+            "implied_probability_pct": 21.8,
             "num_bookmakers": 19
           },
           {
@@ -3259,7 +3291,7 @@
             "point": null,
             "best_odds": 1.48,
             "average_odds": 1.42,
-            "implied_probability_pct": 70.2,
+            "implied_probability_pct": 70.3,
             "num_bookmakers": 19
           }
         ],
