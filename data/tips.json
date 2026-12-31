@@ -1,557 +1,119 @@
 {
-  "generated_at": "2026-12-30T21:07:13.741267+00:00",
-  "tip_count": 23,
+  "generated_at": "2026-12-31T05:37:05.362339+00:00",
+  "tip_count": 29,
   "tips": [
     {
-      "sport": "Football (Premier League)",
-      "match": "Fulham vs Arsenal",
-      "commence_time": "2026-12-30T19:30:00Z",
+      "sport": "Basketball (NBA)",
+      "match": "Golden State Warriors vs Houston Rockets",
+      "commence_time": "2026-12-31T03:11:00Z",
       "top_tip": {
-        "selection": "Fulham",
+        "selection": "Houston Rockets",
         "point": null,
-        "best_odds": 111.0,
-        "average_odds": 59.94,
-        "implied_probability_pct": 1.7,
-        "num_bookmakers": 20
+        "best_odds": 10.5,
+        "average_odds": 4.49,
+        "implied_probability_pct": 22.3,
+        "num_bookmakers": 16
       },
       "markets": {
         "h2h": [
           {
-            "selection": "Fulham",
+            "selection": "Houston Rockets",
             "point": null,
-            "best_odds": 111.0,
-            "average_odds": 59.94,
-            "implied_probability_pct": 1.7,
-            "num_bookmakers": 20
-          },
-          {
-            "selection": "Draw",
-            "point": null,
-            "best_odds": 8.2,
-            "average_odds": 7.28,
-            "implied_probability_pct": 13.7,
-            "num_bookmakers": 20
-          },
-          {
-            "selection": "Arsenal",
-            "point": null,
-            "best_odds": 1.17,
-            "average_odds": 1.11,
-            "implied_probability_pct": 90.3,
-            "num_bookmakers": 20
-          }
-        ],
-        "totals": [
-          {
-            "selection": "Over 3.5",
-            "point": 3.5,
-            "best_odds": 2.48,
-            "average_odds": 2.21,
-            "implied_probability_pct": 45.2,
-            "num_bookmakers": 4
-          },
-          {
-            "selection": "Under 3.5",
-            "point": 3.5,
-            "best_odds": 1.64,
-            "average_odds": 1.61,
-            "implied_probability_pct": 62.2,
-            "num_bookmakers": 4
-          }
-        ],
-        "spreads": [
-          {
-            "selection": "Arsenal -1.5",
-            "point": -1.5,
-            "best_odds": 3.85,
-            "average_odds": 3.85,
-            "implied_probability_pct": 26.0,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Fulham 1.5",
-            "point": 1.5,
-            "best_odds": 1.3,
-            "average_odds": 1.3,
-            "implied_probability_pct": 76.9,
-            "num_bookmakers": 1
-          }
-        ]
-      }
-    },
-    {
-      "sport": "Football (Premier League)",
-      "match": "Crystal Palace vs Bournemouth",
-      "commence_time": "2026-12-30T19:30:00Z",
-      "top_tip": {
-        "selection": "Crystal Palace",
-        "point": null,
-        "best_odds": 36.0,
-        "average_odds": 22.63,
-        "implied_probability_pct": 4.4,
-        "num_bookmakers": 20
-      },
-      "markets": {
-        "h2h": [
-          {
-            "selection": "Crystal Palace",
-            "point": null,
-            "best_odds": 36.0,
-            "average_odds": 22.63,
-            "implied_probability_pct": 4.4,
-            "num_bookmakers": 20
-          },
-          {
-            "selection": "Draw",
-            "point": null,
-            "best_odds": 6.0,
-            "average_odds": 4.48,
+            "best_odds": 10.5,
+            "average_odds": 4.49,
             "implied_probability_pct": 22.3,
-            "num_bookmakers": 20
+            "num_bookmakers": 16
           },
           {
-            "selection": "Bournemouth",
+            "selection": "Golden State Warriors",
             "point": null,
-            "best_odds": 2.9,
-            "average_odds": 1.48,
-            "implied_probability_pct": 67.6,
-            "num_bookmakers": 20
+            "best_odds": 2.35,
+            "average_odds": 1.29,
+            "implied_probability_pct": 77.4,
+            "num_bookmakers": 16
           }
         ],
         "totals": [
           {
-            "selection": "Over 1.5",
-            "point": 1.5,
-            "best_odds": 1.93,
-            "average_odds": 1.79,
-            "implied_probability_pct": 55.9,
-            "num_bookmakers": 4
+            "selection": "Under 216.5",
+            "point": 216.5,
+            "best_odds": 1.34,
+            "average_odds": 1.33,
+            "implied_probability_pct": 75.2,
+            "num_bookmakers": 2
           },
           {
-            "selection": "Under 1.5",
-            "point": 1.5,
-            "best_odds": 2.04,
-            "average_odds": 1.94,
-            "implied_probability_pct": 51.5,
-            "num_bookmakers": 4
-          }
-        ],
-        "spreads": [
-          {
-            "selection": "Bournemouth -1.5",
-            "point": -1.5,
-            "best_odds": 3.6,
-            "average_odds": 3.6,
-            "implied_probability_pct": 27.8,
+            "selection": "Over 217.5",
+            "point": 217.5,
+            "best_odds": 3.1,
+            "average_odds": 3.1,
+            "implied_probability_pct": 32.3,
             "num_bookmakers": 1
           },
           {
-            "selection": "Crystal Palace 1.5",
-            "point": 1.5,
+            "selection": "Under 217.5",
+            "point": 217.5,
             "best_odds": 1.33,
             "average_odds": 1.33,
             "implied_probability_pct": 75.2,
             "num_bookmakers": 1
-          }
-        ]
-      }
-    },
-    {
-      "sport": "Football (Premier League)",
-      "match": "Coventry City vs Brentford",
-      "commence_time": "2026-12-30T19:30:00Z",
-      "top_tip": {
-        "selection": "Coventry City",
-        "point": null,
-        "best_odds": 201.0,
-        "average_odds": 76.34,
-        "implied_probability_pct": 1.3,
-        "num_bookmakers": 20
-      },
-      "markets": {
-        "h2h": [
-          {
-            "selection": "Coventry City",
-            "point": null,
-            "best_odds": 201.0,
-            "average_odds": 76.34,
-            "implied_probability_pct": 1.3,
-            "num_bookmakers": 20
           },
           {
-            "selection": "Draw",
-            "point": null,
-            "best_odds": 11.0,
-            "average_odds": 8.92,
-            "implied_probability_pct": 11.2,
-            "num_bookmakers": 20
+            "selection": "Over 216.5",
+            "point": 216.5,
+            "best_odds": 3.05,
+            "average_odds": 3.05,
+            "implied_probability_pct": 32.8,
+            "num_bookmakers": 2
           },
           {
-            "selection": "Brentford",
-            "point": null,
-            "best_odds": 1.29,
-            "average_odds": 1.09,
-            "implied_probability_pct": 91.9,
-            "num_bookmakers": 20
-          }
-        ],
-        "totals": [
-          {
-            "selection": "Under 3.5",
-            "point": 3.5,
-            "best_odds": 2.07,
-            "average_odds": 1.94,
-            "implied_probability_pct": 51.6,
-            "num_bookmakers": 3
+            "selection": "Over 210.5",
+            "point": 210.5,
+            "best_odds": 1.02,
+            "average_odds": 1.02,
+            "implied_probability_pct": 98.0,
+            "num_bookmakers": 1
           },
           {
-            "selection": "Over 3.5",
-            "point": 3.5,
-            "best_odds": 1.85,
-            "average_odds": 1.74,
-            "implied_probability_pct": 57.5,
-            "num_bookmakers": 3
+            "selection": "Under 210.5",
+            "point": 210.5,
+            "best_odds": 1.02,
+            "average_odds": 1.02,
+            "implied_probability_pct": 98.0,
+            "num_bookmakers": 1
           }
         ],
         "spreads": [
           {
-            "selection": "Brentford -1.5",
-            "point": -1.5,
-            "best_odds": 2.52,
-            "average_odds": 2.52,
-            "implied_probability_pct": 39.7,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Coventry City 1.5",
-            "point": 1.5,
-            "best_odds": 1.52,
-            "average_odds": 1.52,
-            "implied_probability_pct": 65.8,
-            "num_bookmakers": 1
-          }
-        ]
-      }
-    },
-    {
-      "sport": "Football (Premier League)",
-      "match": "Manchester United vs Sunderland",
-      "commence_time": "2026-12-30T19:30:00Z",
-      "top_tip": {
-        "selection": "Sunderland",
-        "point": null,
-        "best_odds": 501.0,
-        "average_odds": 212.21,
-        "implied_probability_pct": 0.5,
-        "num_bookmakers": 15
-      },
-      "markets": {
-        "h2h": [
-          {
-            "selection": "Sunderland",
-            "point": null,
-            "best_odds": 501.0,
-            "average_odds": 212.21,
-            "implied_probability_pct": 0.5,
-            "num_bookmakers": 15
-          },
-          {
-            "selection": "Draw",
-            "point": null,
-            "best_odds": 85.0,
-            "average_odds": 45.03,
-            "implied_probability_pct": 2.2,
-            "num_bookmakers": 15
-          },
-          {
-            "selection": "Manchester United",
-            "point": null,
-            "best_odds": 1.17,
-            "average_odds": 1.03,
-            "implied_probability_pct": 97.1,
-            "num_bookmakers": 15
-          }
-        ],
-        "totals": [
-          {
-            "selection": "Over 2.5",
-            "point": 2.5,
-            "best_odds": 2.52,
-            "average_odds": 2.22,
-            "implied_probability_pct": 45.0,
-            "num_bookmakers": 4
-          },
-          {
-            "selection": "Under 2.5",
-            "point": 2.5,
-            "best_odds": 1.67,
-            "average_odds": 1.61,
-            "implied_probability_pct": 62.2,
-            "num_bookmakers": 4
-          }
-        ],
-        "spreads": [
-          {
-            "selection": "Manchester United -1.5",
-            "point": -1.5,
-            "best_odds": 1.14,
-            "average_odds": 1.14,
-            "implied_probability_pct": 87.7,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Sunderland 1.5",
-            "point": 1.5,
-            "best_odds": 6.4,
-            "average_odds": 6.4,
-            "implied_probability_pct": 15.6,
-            "num_bookmakers": 1
-          }
-        ]
-      }
-    },
-    {
-      "sport": "Football (Premier League)",
-      "match": "Newcastle United vs Nottingham Forest",
-      "commence_time": "2026-12-30T19:30:00Z",
-      "top_tip": {
-        "selection": "Nottingham Forest",
-        "point": null,
-        "best_odds": 10.0,
-        "average_odds": 5.4,
-        "implied_probability_pct": 18.5,
-        "num_bookmakers": 20
-      },
-      "markets": {
-        "h2h": [
-          {
-            "selection": "Nottingham Forest",
-            "point": null,
-            "best_odds": 10.0,
-            "average_odds": 5.4,
-            "implied_probability_pct": 18.5,
-            "num_bookmakers": 20
-          },
-          {
-            "selection": "Draw",
-            "point": null,
-            "best_odds": 4.75,
-            "average_odds": 1.86,
-            "implied_probability_pct": 53.9,
-            "num_bookmakers": 20
-          },
-          {
-            "selection": "Newcastle United",
-            "point": null,
-            "best_odds": 4.1,
-            "average_odds": 3.32,
-            "implied_probability_pct": 30.1,
-            "num_bookmakers": 20
-          }
-        ],
-        "totals": [
-          {
-            "selection": "Over 4.5",
-            "point": 4.5,
-            "best_odds": 2.2,
-            "average_odds": 1.95,
-            "implied_probability_pct": 51.3,
-            "num_bookmakers": 4
-          },
-          {
-            "selection": "Under 4.5",
-            "point": 4.5,
+            "selection": "Golden State Warriors -2.5",
+            "point": -2.5,
             "best_odds": 1.91,
-            "average_odds": 1.8,
-            "implied_probability_pct": 55.6,
-            "num_bookmakers": 4
-          }
-        ],
-        "spreads": [
-          {
-            "selection": "Newcastle United -0.5",
-            "point": -0.5,
-            "best_odds": 4.0,
-            "average_odds": 4.0,
-            "implied_probability_pct": 25.0,
+            "average_odds": 1.91,
+            "implied_probability_pct": 52.4,
             "num_bookmakers": 1
           },
           {
-            "selection": "Nottingham Forest 0.5",
-            "point": 0.5,
-            "best_odds": 1.3,
-            "average_odds": 1.3,
-            "implied_probability_pct": 76.9,
+            "selection": "Houston Rockets 2.5",
+            "point": 2.5,
+            "best_odds": 1.82,
+            "average_odds": 1.82,
+            "implied_probability_pct": 54.9,
             "num_bookmakers": 1
-          }
-        ]
-      }
-    },
-    {
-      "sport": "Football (Premier League)",
-      "match": "Ipswich Town vs Chelsea",
-      "commence_time": "2026-12-30T20:15:00Z",
-      "top_tip": {
-        "selection": "Ipswich Town",
-        "point": null,
-        "best_odds": 23.0,
-        "average_odds": 16.61,
-        "implied_probability_pct": 6.0,
-        "num_bookmakers": 19
-      },
-      "markets": {
-        "h2h": [
-          {
-            "selection": "Ipswich Town",
-            "point": null,
-            "best_odds": 23.0,
-            "average_odds": 16.61,
-            "implied_probability_pct": 6.0,
-            "num_bookmakers": 19
           },
           {
-            "selection": "Draw",
-            "point": null,
-            "best_odds": 6.2,
-            "average_odds": 5.44,
-            "implied_probability_pct": 18.4,
-            "num_bookmakers": 19
-          },
-          {
-            "selection": "Chelsea",
-            "point": null,
-            "best_odds": 1.73,
-            "average_odds": 1.23,
-            "implied_probability_pct": 81.1,
-            "num_bookmakers": 19
-          }
-        ],
-        "totals": [
-          {
-            "selection": "Over 2.5",
-            "point": 2.5,
-            "best_odds": 2.08,
-            "average_odds": 1.94,
-            "implied_probability_pct": 51.6,
-            "num_bookmakers": 4
-          },
-          {
-            "selection": "Under 2.5",
-            "point": 2.5,
-            "best_odds": 1.92,
-            "average_odds": 1.81,
-            "implied_probability_pct": 55.3,
-            "num_bookmakers": 4
-          }
-        ],
-        "spreads": [
-          {
-            "selection": "Chelsea -1.5",
+            "selection": "Golden State Warriors -1.5",
             "point": -1.5,
-            "best_odds": 2.12,
-            "average_odds": 2.12,
-            "implied_probability_pct": 47.2,
+            "best_odds": 2.08,
+            "average_odds": 2.08,
+            "implied_probability_pct": 48.1,
             "num_bookmakers": 1
           },
           {
-            "selection": "Ipswich Town 1.5",
+            "selection": "Houston Rockets 1.5",
             "point": 1.5,
-            "best_odds": 1.85,
-            "average_odds": 1.85,
-            "implied_probability_pct": 54.1,
-            "num_bookmakers": 1
-          }
-        ]
-      }
-    },
-    {
-      "sport": "Football (Premier League)",
-      "match": "Aston Villa vs Liverpool",
-      "commence_time": "2026-12-30T20:16:00Z",
-      "top_tip": {
-        "selection": "Liverpool",
-        "point": null,
-        "best_odds": 12.0,
-        "average_odds": 5.59,
-        "implied_probability_pct": 17.9,
-        "num_bookmakers": 19
-      },
-      "markets": {
-        "h2h": [
-          {
-            "selection": "Liverpool",
-            "point": null,
-            "best_odds": 12.0,
-            "average_odds": 5.59,
-            "implied_probability_pct": 17.9,
-            "num_bookmakers": 19
-          },
-          {
-            "selection": "Draw",
-            "point": null,
-            "best_odds": 6.0,
-            "average_odds": 4.21,
-            "implied_probability_pct": 23.8,
-            "num_bookmakers": 19
-          },
-          {
-            "selection": "Aston Villa",
-            "point": null,
-            "best_odds": 1.65,
-            "average_odds": 1.55,
-            "implied_probability_pct": 64.5,
-            "num_bookmakers": 19
-          }
-        ],
-        "totals": [
-          {
-            "selection": "Over 4.5",
-            "point": 4.5,
-            "best_odds": 2.18,
-            "average_odds": 2.13,
-            "implied_probability_pct": 46.9,
-            "num_bookmakers": 2
-          },
-          {
-            "selection": "Under 4.5",
-            "point": 4.5,
-            "best_odds": 1.61,
-            "average_odds": 1.58,
-            "implied_probability_pct": 63.3,
-            "num_bookmakers": 2
-          },
-          {
-            "selection": "Over 4.25",
-            "point": 4.25,
-            "best_odds": 1.95,
-            "average_odds": 1.95,
-            "implied_probability_pct": 51.3,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Under 4.25",
-            "point": 4.25,
-            "best_odds": 1.8,
-            "average_odds": 1.8,
-            "implied_probability_pct": 55.6,
-            "num_bookmakers": 1
-          }
-        ],
-        "spreads": [
-          {
-            "selection": "Aston Villa -0.5",
-            "point": -0.5,
-            "best_odds": 1.66,
-            "average_odds": 1.66,
-            "implied_probability_pct": 60.2,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Liverpool 0.5",
-            "point": 0.5,
-            "best_odds": 2.5,
-            "average_odds": 2.5,
-            "implied_probability_pct": 40.0,
+            "best_odds": 1.68,
+            "average_odds": 1.68,
+            "implied_probability_pct": 59.5,
             "num_bookmakers": 1
           }
         ]
@@ -559,63 +121,281 @@
     },
     {
       "sport": "Basketball (NBA)",
-      "match": "Detroit Pistons vs New Orleans Pelicans",
-      "commence_time": "2026-12-31T00:10:00Z",
+      "match": "Charlotte Hornets vs San Antonio Spurs",
+      "commence_time": "2026-12-31T18:10:00Z",
       "top_tip": {
-        "selection": "New Orleans Pelicans",
+        "selection": "Charlotte Hornets",
         "point": null,
-        "best_odds": 4.5,
-        "average_odds": 4.03,
-        "implied_probability_pct": 24.8,
-        "num_bookmakers": 19
+        "best_odds": 4.3,
+        "average_odds": 3.83,
+        "implied_probability_pct": 26.1,
+        "num_bookmakers": 20
       },
       "markets": {
         "h2h": [
           {
-            "selection": "New Orleans Pelicans",
+            "selection": "Charlotte Hornets",
             "point": null,
-            "best_odds": 4.5,
-            "average_odds": 4.03,
-            "implied_probability_pct": 24.8,
-            "num_bookmakers": 19
+            "best_odds": 4.3,
+            "average_odds": 3.83,
+            "implied_probability_pct": 26.1,
+            "num_bookmakers": 20
           },
           {
-            "selection": "Detroit Pistons",
+            "selection": "San Antonio Spurs",
             "point": null,
-            "best_odds": 1.27,
-            "average_odds": 1.24,
-            "implied_probability_pct": 80.3,
-            "num_bookmakers": 19
+            "best_odds": 1.28,
+            "average_odds": 1.25,
+            "implied_probability_pct": 79.7,
+            "num_bookmakers": 20
           }
         ],
         "totals": [
           {
-            "selection": "Over 217.5",
-            "point": 217.5,
-            "best_odds": 1.96,
+            "selection": "Over 208.5",
+            "point": 208.5,
+            "best_odds": 1.97,
+            "average_odds": 1.86,
+            "implied_probability_pct": 53.8,
+            "num_bookmakers": 5
+          },
+          {
+            "selection": "Under 209.5",
+            "point": 209.5,
+            "best_odds": 1.89,
             "average_odds": 1.85,
-            "implied_probability_pct": 54.1,
+            "implied_probability_pct": 54.0,
             "num_bookmakers": 5
           },
           {
-            "selection": "Under 217.5",
-            "point": 217.5,
+            "selection": "Under 208.5",
+            "point": 208.5,
+            "best_odds": 1.91,
+            "average_odds": 1.89,
+            "implied_probability_pct": 53.0,
+            "num_bookmakers": 5
+          },
+          {
+            "selection": "Over 209.5",
+            "point": 209.5,
+            "best_odds": 1.95,
+            "average_odds": 1.93,
+            "implied_probability_pct": 51.9,
+            "num_bookmakers": 5
+          }
+        ],
+        "spreads": [
+          {
+            "selection": "Charlotte Hornets 9.5",
+            "point": 9.5,
+            "best_odds": 1.91,
+            "average_odds": 1.86,
+            "implied_probability_pct": 53.7,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Charlotte Hornets 8.5",
+            "point": 8.5,
+            "best_odds": 1.95,
+            "average_odds": 1.92,
+            "implied_probability_pct": 52.2,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "San Antonio Spurs -9.5",
+            "point": -9.5,
+            "best_odds": 1.91,
+            "average_odds": 1.89,
+            "implied_probability_pct": 52.9,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "San Antonio Spurs -8.5",
+            "point": -8.5,
+            "best_odds": 1.83,
+            "average_odds": 1.82,
+            "implied_probability_pct": 54.9,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Charlotte Hornets 9.0",
+            "point": 9.0,
             "best_odds": 1.98,
+            "average_odds": 1.98,
+            "implied_probability_pct": 50.5,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "San Antonio Spurs -9.0",
+            "point": -9.0,
+            "best_odds": 1.9,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.6,
+            "num_bookmakers": 1
+          }
+        ]
+      }
+    },
+    {
+      "sport": "Basketball (NBA)",
+      "match": "Atlanta Hawks vs Milwaukee Bucks",
+      "commence_time": "2026-12-31T20:10:00Z",
+      "top_tip": {
+        "selection": "Milwaukee Bucks",
+        "point": null,
+        "best_odds": 4.8,
+        "average_odds": 4.15,
+        "implied_probability_pct": 24.1,
+        "num_bookmakers": 20
+      },
+      "markets": {
+        "h2h": [
+          {
+            "selection": "Milwaukee Bucks",
+            "point": null,
+            "best_odds": 4.8,
+            "average_odds": 4.15,
+            "implied_probability_pct": 24.1,
+            "num_bookmakers": 20
+          },
+          {
+            "selection": "Atlanta Hawks",
+            "point": null,
+            "best_odds": 1.25,
+            "average_odds": 1.23,
+            "implied_probability_pct": 81.5,
+            "num_bookmakers": 20
+          }
+        ],
+        "totals": [
+          {
+            "selection": "Under 229.5",
+            "point": 229.5,
+            "best_odds": 1.91,
+            "average_odds": 1.87,
+            "implied_probability_pct": 53.6,
+            "num_bookmakers": 4
+          },
+          {
+            "selection": "Over 228.5",
+            "point": 228.5,
+            "best_odds": 1.91,
+            "average_odds": 1.88,
+            "implied_probability_pct": 53.2,
+            "num_bookmakers": 6
+          },
+          {
+            "selection": "Over 229.5",
+            "point": 229.5,
+            "best_odds": 1.94,
             "average_odds": 1.91,
-            "implied_probability_pct": 52.3,
+            "implied_probability_pct": 52.4,
+            "num_bookmakers": 4
+          },
+          {
+            "selection": "Under 228.5",
+            "point": 228.5,
+            "best_odds": 1.91,
+            "average_odds": 1.89,
+            "implied_probability_pct": 53.0,
+            "num_bookmakers": 6
+          }
+        ],
+        "spreads": [
+          {
+            "selection": "Atlanta Hawks -9.5",
+            "point": -9.5,
+            "best_odds": 1.91,
+            "average_odds": 1.85,
+            "implied_probability_pct": 53.9,
+            "num_bookmakers": 4
+          },
+          {
+            "selection": "Atlanta Hawks -10.5",
+            "point": -10.5,
+            "best_odds": 2.0,
+            "average_odds": 1.97,
+            "implied_probability_pct": 50.8,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Milwaukee Bucks 10.5",
+            "point": 10.5,
+            "best_odds": 1.88,
+            "average_odds": 1.85,
+            "implied_probability_pct": 54.2,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Milwaukee Bucks 9.5",
+            "point": 9.5,
+            "best_odds": 1.91,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.8,
+            "num_bookmakers": 4
+          }
+        ]
+      }
+    },
+    {
+      "sport": "Basketball (NBA)",
+      "match": "Cleveland Cavaliers vs Los Angeles Clippers",
+      "commence_time": "2026-12-31T20:10:00Z",
+      "top_tip": {
+        "selection": "Los Angeles Clippers",
+        "point": null,
+        "best_odds": 5.6,
+        "average_odds": 4.9,
+        "implied_probability_pct": 20.4,
+        "num_bookmakers": 20
+      },
+      "markets": {
+        "h2h": [
+          {
+            "selection": "Los Angeles Clippers",
+            "point": null,
+            "best_odds": 5.6,
+            "average_odds": 4.9,
+            "implied_probability_pct": 20.4,
+            "num_bookmakers": 20
+          },
+          {
+            "selection": "Cleveland Cavaliers",
+            "point": null,
+            "best_odds": 1.2,
+            "average_odds": 1.18,
+            "implied_probability_pct": 84.9,
+            "num_bookmakers": 20
+          }
+        ],
+        "totals": [
+          {
+            "selection": "Under 229.5",
+            "point": 229.5,
+            "best_odds": 1.95,
+            "average_odds": 1.89,
+            "implied_probability_pct": 53.0,
             "num_bookmakers": 5
           },
           {
-            "selection": "Over 218.5",
-            "point": 218.5,
+            "selection": "Over 229.5",
+            "point": 229.5,
+            "best_odds": 1.92,
+            "average_odds": 1.88,
+            "implied_probability_pct": 53.2,
+            "num_bookmakers": 5
+          },
+          {
+            "selection": "Over 230.5",
+            "point": 230.5,
             "best_odds": 1.93,
             "average_odds": 1.92,
             "implied_probability_pct": 52.0,
             "num_bookmakers": 5
           },
           {
-            "selection": "Under 218.5",
-            "point": 218.5,
+            "selection": "Under 230.5",
+            "point": 230.5,
             "best_odds": 1.88,
             "average_odds": 1.87,
             "implied_probability_pct": 53.5,
@@ -624,19 +404,237 @@
         ],
         "spreads": [
           {
-            "selection": "Detroit Pistons -9.5",
-            "point": -9.5,
-            "best_odds": 1.96,
+            "selection": "Los Angeles Clippers 11.5",
+            "point": 11.5,
+            "best_odds": 1.98,
+            "average_odds": 1.91,
+            "implied_probability_pct": 52.4,
+            "num_bookmakers": 9
+          },
+          {
+            "selection": "Cleveland Cavaliers -11.5",
+            "point": -11.5,
+            "best_odds": 1.91,
             "average_odds": 1.88,
             "implied_probability_pct": 53.3,
+            "num_bookmakers": 9
+          }
+        ]
+      }
+    },
+    {
+      "sport": "Basketball (NBA)",
+      "match": "Indiana Pacers vs Orlando Magic",
+      "commence_time": "2026-12-31T20:10:00Z",
+      "top_tip": {
+        "selection": "Orlando Magic",
+        "point": null,
+        "best_odds": 2.28,
+        "average_odds": 2.19,
+        "implied_probability_pct": 45.6,
+        "num_bookmakers": 20
+      },
+      "markets": {
+        "h2h": [
+          {
+            "selection": "Orlando Magic",
+            "point": null,
+            "best_odds": 2.28,
+            "average_odds": 2.19,
+            "implied_probability_pct": 45.6,
+            "num_bookmakers": 20
+          },
+          {
+            "selection": "Indiana Pacers",
+            "point": null,
+            "best_odds": 1.75,
+            "average_odds": 1.67,
+            "implied_probability_pct": 59.8,
+            "num_bookmakers": 20
+          }
+        ],
+        "totals": [
+          {
+            "selection": "Under 217.5",
+            "point": 217.5,
+            "best_odds": 1.94,
+            "average_odds": 1.89,
+            "implied_probability_pct": 52.9,
             "num_bookmakers": 7
           },
           {
-            "selection": "New Orleans Pelicans 9.5",
-            "point": 9.5,
+            "selection": "Over 217.5",
+            "point": 217.5,
+            "best_odds": 1.91,
+            "average_odds": 1.87,
+            "implied_probability_pct": 53.6,
+            "num_bookmakers": 7
+          },
+          {
+            "selection": "Over 218.5",
+            "point": 218.5,
+            "best_odds": 1.9,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.7,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Under 218.5",
+            "point": 218.5,
+            "best_odds": 1.9,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.7,
+            "num_bookmakers": 3
+          }
+        ],
+        "spreads": [
+          {
+            "selection": "Orlando Magic 3.5",
+            "point": 3.5,
+            "best_odds": 1.83,
+            "average_odds": 1.76,
+            "implied_probability_pct": 56.7,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Indiana Pacers -3.5",
+            "point": -3.5,
+            "best_odds": 2.0,
+            "average_odds": 1.95,
+            "implied_probability_pct": 51.3,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Indiana Pacers -2.5",
+            "point": -2.5,
+            "best_odds": 1.85,
+            "average_odds": 1.82,
+            "implied_probability_pct": 55.0,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Orlando Magic 2.5",
+            "point": 2.5,
+            "best_odds": 1.91,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.6,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Indiana Pacers -3.0",
+            "point": -3.0,
+            "best_odds": 1.95,
+            "average_odds": 1.95,
+            "implied_probability_pct": 51.3,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Orlando Magic 3.0",
+            "point": 3.0,
+            "best_odds": 1.92,
+            "average_odds": 1.92,
+            "implied_probability_pct": 52.1,
+            "num_bookmakers": 1
+          }
+        ]
+      }
+    },
+    {
+      "sport": "Basketball (NBA)",
+      "match": "Minnesota Timberwolves vs Denver Nuggets",
+      "commence_time": "2026-12-31T21:10:00Z",
+      "top_tip": {
+        "selection": "Minnesota Timberwolves",
+        "point": null,
+        "best_odds": 2.22,
+        "average_odds": 2.08,
+        "implied_probability_pct": 48.1,
+        "num_bookmakers": 20
+      },
+      "markets": {
+        "h2h": [
+          {
+            "selection": "Minnesota Timberwolves",
+            "point": null,
+            "best_odds": 2.22,
+            "average_odds": 2.08,
+            "implied_probability_pct": 48.1,
+            "num_bookmakers": 20
+          },
+          {
+            "selection": "Denver Nuggets",
+            "point": null,
+            "best_odds": 1.81,
+            "average_odds": 1.74,
+            "implied_probability_pct": 57.4,
+            "num_bookmakers": 20
+          }
+        ],
+        "totals": [
+          {
+            "selection": "Under 230.5",
+            "point": 230.5,
             "best_odds": 1.98,
-            "average_odds": 1.91,
-            "implied_probability_pct": 52.3,
+            "average_odds": 1.88,
+            "implied_probability_pct": 53.3,
+            "num_bookmakers": 6
+          },
+          {
+            "selection": "Over 230.5",
+            "point": 230.5,
+            "best_odds": 1.95,
+            "average_odds": 1.89,
+            "implied_probability_pct": 53.0,
+            "num_bookmakers": 6
+          },
+          {
+            "selection": "Over 229.5",
+            "point": 229.5,
+            "best_odds": 1.77,
+            "average_odds": 1.77,
+            "implied_probability_pct": 56.5,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Under 229.5",
+            "point": 229.5,
+            "best_odds": 1.85,
+            "average_odds": 1.85,
+            "implied_probability_pct": 54.1,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Over 231.5",
+            "point": 231.5,
+            "best_odds": 1.87,
+            "average_odds": 1.87,
+            "implied_probability_pct": 53.5,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Under 231.5",
+            "point": 231.5,
+            "best_odds": 1.88,
+            "average_odds": 1.88,
+            "implied_probability_pct": 53.2,
+            "num_bookmakers": 3
+          }
+        ],
+        "spreads": [
+          {
+            "selection": "Denver Nuggets -2.5",
+            "point": -2.5,
+            "best_odds": 1.97,
+            "average_odds": 1.92,
+            "implied_probability_pct": 52.1,
+            "num_bookmakers": 7
+          },
+          {
+            "selection": "Minnesota Timberwolves 2.5",
+            "point": 2.5,
+            "best_odds": 1.91,
+            "average_odds": 1.86,
+            "implied_probability_pct": 53.7,
             "num_bookmakers": 7
           }
         ]
@@ -644,387 +642,334 @@
     },
     {
       "sport": "Basketball (NBA)",
-      "match": "Toronto Raptors vs Washington Wizards",
-      "commence_time": "2026-12-31T00:40:00Z",
+      "match": "Sacramento Kings vs Brooklyn Nets",
+      "commence_time": "2026-12-31T23:10:00Z",
       "top_tip": {
-        "selection": "Washington Wizards",
+        "selection": "Sacramento Kings",
         "point": null,
-        "best_odds": 3.75,
-        "average_odds": 3.46,
-        "implied_probability_pct": 28.9,
-        "num_bookmakers": 19
+        "best_odds": 2.6,
+        "average_odds": 2.44,
+        "implied_probability_pct": 41.0,
+        "num_bookmakers": 20
       },
       "markets": {
         "h2h": [
           {
-            "selection": "Washington Wizards",
+            "selection": "Sacramento Kings",
             "point": null,
-            "best_odds": 3.75,
-            "average_odds": 3.46,
-            "implied_probability_pct": 28.9,
-            "num_bookmakers": 19
+            "best_odds": 2.6,
+            "average_odds": 2.44,
+            "implied_probability_pct": 41.0,
+            "num_bookmakers": 20
           },
           {
-            "selection": "Toronto Raptors",
+            "selection": "Brooklyn Nets",
             "point": null,
-            "best_odds": 1.35,
-            "average_odds": 1.31,
-            "implied_probability_pct": 76.4,
-            "num_bookmakers": 19
+            "best_odds": 1.6,
+            "average_odds": 1.55,
+            "implied_probability_pct": 64.7,
+            "num_bookmakers": 20
           }
         ],
         "totals": [
           {
-            "selection": "Under 218.5",
-            "point": 218.5,
-            "best_odds": 1.95,
+            "selection": "Under 225.5",
+            "point": 225.5,
+            "best_odds": 1.91,
             "average_odds": 1.86,
             "implied_probability_pct": 53.7,
-            "num_bookmakers": 4
-          },
-          {
-            "selection": "Over 218.5",
-            "point": 218.5,
-            "best_odds": 1.98,
-            "average_odds": 1.91,
-            "implied_probability_pct": 52.3,
-            "num_bookmakers": 4
-          },
-          {
-            "selection": "Over 217.5",
-            "point": 217.5,
-            "best_odds": 1.89,
-            "average_odds": 1.85,
-            "implied_probability_pct": 54.0,
             "num_bookmakers": 6
           },
           {
-            "selection": "Under 217.5",
-            "point": 217.5,
-            "best_odds": 1.95,
-            "average_odds": 1.92,
-            "implied_probability_pct": 52.1,
+            "selection": "Over 225.5",
+            "point": 225.5,
+            "best_odds": 1.91,
+            "average_odds": 1.88,
+            "implied_probability_pct": 53.1,
             "num_bookmakers": 6
+          },
+          {
+            "selection": "Over 224.5",
+            "point": 224.5,
+            "best_odds": 1.9,
+            "average_odds": 1.87,
+            "implied_probability_pct": 53.5,
+            "num_bookmakers": 4
+          },
+          {
+            "selection": "Under 224.5",
+            "point": 224.5,
+            "best_odds": 1.9,
+            "average_odds": 1.87,
+            "implied_probability_pct": 53.5,
+            "num_bookmakers": 4
           }
         ],
         "spreads": [
           {
-            "selection": "Toronto Raptors -8.5",
-            "point": -8.5,
-            "best_odds": 2.0,
+            "selection": "Sacramento Kings 4.5",
+            "point": 4.5,
+            "best_odds": 1.91,
+            "average_odds": 1.86,
+            "implied_probability_pct": 53.9,
+            "num_bookmakers": 8
+          },
+          {
+            "selection": "Brooklyn Nets -4.5",
+            "point": -4.5,
+            "best_odds": 1.95,
+            "average_odds": 1.91,
+            "implied_probability_pct": 52.4,
+            "num_bookmakers": 8
+          },
+          {
+            "selection": "Brooklyn Nets -3.5",
+            "point": -3.5,
+            "best_odds": 1.61,
+            "average_odds": 1.61,
+            "implied_probability_pct": 62.1,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Sacramento Kings 3.5",
+            "point": 3.5,
+            "best_odds": 1.83,
+            "average_odds": 1.83,
+            "implied_probability_pct": 54.6,
+            "num_bookmakers": 1
+          }
+        ]
+      }
+    },
+    {
+      "sport": "Basketball (NBA)",
+      "match": "New Orleans Pelicans vs Los Angeles Lakers",
+      "commence_time": "2027-01-01T01:10:00Z",
+      "top_tip": {
+        "selection": "New Orleans Pelicans",
+        "point": null,
+        "best_odds": 6.6,
+        "average_odds": 5.51,
+        "implied_probability_pct": 18.2,
+        "num_bookmakers": 20
+      },
+      "markets": {
+        "h2h": [
+          {
+            "selection": "New Orleans Pelicans",
+            "point": null,
+            "best_odds": 6.6,
+            "average_odds": 5.51,
+            "implied_probability_pct": 18.2,
+            "num_bookmakers": 20
+          },
+          {
+            "selection": "Los Angeles Lakers",
+            "point": null,
+            "best_odds": 1.16,
+            "average_odds": 1.14,
+            "implied_probability_pct": 87.8,
+            "num_bookmakers": 20
+          }
+        ],
+        "totals": [
+          {
+            "selection": "Over 226.5",
+            "point": 226.5,
+            "best_odds": 1.91,
+            "average_odds": 1.84,
+            "implied_probability_pct": 54.4,
+            "num_bookmakers": 7
+          },
+          {
+            "selection": "Under 226.5",
+            "point": 226.5,
+            "best_odds": 1.95,
             "average_odds": 1.9,
             "implied_probability_pct": 52.6,
             "num_bookmakers": 7
           },
           {
-            "selection": "Washington Wizards 8.5",
-            "point": 8.5,
-            "best_odds": 1.93,
-            "average_odds": 1.87,
-            "implied_probability_pct": 53.4,
-            "num_bookmakers": 7
-          }
-        ]
-      }
-    },
-    {
-      "sport": "Basketball (NBA)",
-      "match": "Chicago Bulls vs Boston Celtics",
-      "commence_time": "2026-12-31T01:10:00Z",
-      "top_tip": {
-        "selection": "Chicago Bulls",
-        "point": null,
-        "best_odds": 6.2,
-        "average_odds": 5.36,
-        "implied_probability_pct": 18.7,
-        "num_bookmakers": 19
-      },
-      "markets": {
-        "h2h": [
-          {
-            "selection": "Chicago Bulls",
-            "point": null,
-            "best_odds": 6.2,
-            "average_odds": 5.36,
-            "implied_probability_pct": 18.7,
-            "num_bookmakers": 19
-          },
-          {
-            "selection": "Boston Celtics",
-            "point": null,
-            "best_odds": 1.18,
-            "average_odds": 1.15,
-            "implied_probability_pct": 86.8,
-            "num_bookmakers": 19
-          }
-        ],
-        "totals": [
-          {
-            "selection": "Under 226.5",
-            "point": 226.5,
-            "best_odds": 1.98,
-            "average_odds": 1.88,
-            "implied_probability_pct": 53.1,
-            "num_bookmakers": 10
-          },
-          {
-            "selection": "Over 226.5",
-            "point": 226.5,
-            "best_odds": 1.96,
-            "average_odds": 1.91,
-            "implied_probability_pct": 52.4,
-            "num_bookmakers": 10
-          }
-        ],
-        "spreads": [
-          {
-            "selection": "Chicago Bulls 12.5",
-            "point": 12.5,
-            "best_odds": 2.0,
-            "average_odds": 1.91,
-            "implied_probability_pct": 52.5,
-            "num_bookmakers": 7
-          },
-          {
-            "selection": "Boston Celtics -12.5",
-            "point": -12.5,
-            "best_odds": 1.93,
-            "average_odds": 1.87,
-            "implied_probability_pct": 53.4,
-            "num_bookmakers": 7
-          }
-        ]
-      }
-    },
-    {
-      "sport": "Basketball (NBA)",
-      "match": "Utah Jazz vs New York Knicks",
-      "commence_time": "2026-12-31T02:10:00Z",
-      "top_tip": {
-        "selection": "Utah Jazz",
-        "point": null,
-        "best_odds": 2.9,
-        "average_odds": 2.66,
-        "implied_probability_pct": 37.6,
-        "num_bookmakers": 19
-      },
-      "markets": {
-        "h2h": [
-          {
-            "selection": "Utah Jazz",
-            "point": null,
-            "best_odds": 2.9,
-            "average_odds": 2.66,
-            "implied_probability_pct": 37.6,
-            "num_bookmakers": 19
-          },
-          {
-            "selection": "New York Knicks",
-            "point": null,
-            "best_odds": 1.52,
-            "average_odds": 1.48,
-            "implied_probability_pct": 67.4,
-            "num_bookmakers": 19
-          }
-        ],
-        "totals": [
-          {
-            "selection": "Under 224.5",
-            "point": 224.5,
-            "best_odds": 1.99,
-            "average_odds": 1.94,
-            "implied_probability_pct": 51.6,
-            "num_bookmakers": 3
-          },
-          {
-            "selection": "Over 224.5",
-            "point": 224.5,
+            "selection": "Over 227.5",
+            "point": 227.5,
             "best_odds": 1.92,
-            "average_odds": 1.87,
-            "implied_probability_pct": 53.4,
+            "average_odds": 1.92,
+            "implied_probability_pct": 52.1,
             "num_bookmakers": 3
           },
           {
-            "selection": "Under 225.5",
-            "point": 225.5,
+            "selection": "Under 227.5",
+            "point": 227.5,
+            "best_odds": 1.89,
+            "average_odds": 1.89,
+            "implied_probability_pct": 53.0,
+            "num_bookmakers": 3
+          }
+        ],
+        "spreads": [
+          {
+            "selection": "New Orleans Pelicans 12.5",
+            "point": 12.5,
             "best_odds": 1.91,
-            "average_odds": 1.87,
-            "implied_probability_pct": 53.4,
-            "num_bookmakers": 7
-          },
-          {
-            "selection": "Over 225.5",
-            "point": 225.5,
-            "best_odds": 1.93,
-            "average_odds": 1.9,
-            "implied_probability_pct": 52.7,
-            "num_bookmakers": 7
-          }
-        ],
-        "spreads": [
-          {
-            "selection": "Utah Jazz 4.5",
-            "point": 4.5,
-            "best_odds": 2.0,
-            "average_odds": 1.96,
-            "implied_probability_pct": 51.0,
-            "num_bookmakers": 3
-          },
-          {
-            "selection": "New York Knicks -5.5",
-            "point": -5.5,
-            "best_odds": 1.95,
-            "average_odds": 1.94,
-            "implied_probability_pct": 51.6,
-            "num_bookmakers": 3
-          },
-          {
-            "selection": "Utah Jazz 5.5",
-            "point": 5.5,
-            "best_odds": 1.85,
-            "average_odds": 1.84,
-            "implied_probability_pct": 54.4,
-            "num_bookmakers": 3
-          },
-          {
-            "selection": "New York Knicks -4.5",
-            "point": -4.5,
-            "best_odds": 1.75,
-            "average_odds": 1.74,
-            "implied_probability_pct": 57.6,
-            "num_bookmakers": 3
-          },
-          {
-            "selection": "New York Knicks -5.0",
-            "point": -5.0,
-            "best_odds": 1.96,
-            "average_odds": 1.96,
-            "implied_probability_pct": 51.0,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Utah Jazz 5.0",
-            "point": 5.0,
-            "best_odds": 1.97,
-            "average_odds": 1.97,
-            "implied_probability_pct": 50.8,
-            "num_bookmakers": 1
-          }
-        ]
-      }
-    },
-    {
-      "sport": "Basketball (NBA)",
-      "match": "Phoenix Suns vs Philadelphia 76ers",
-      "commence_time": "2026-12-31T02:10:00Z",
-      "top_tip": {
-        "selection": "Philadelphia 76ers",
-        "point": null,
-        "best_odds": 2.54,
-        "average_odds": 2.38,
-        "implied_probability_pct": 42.0,
-        "num_bookmakers": 19
-      },
-      "markets": {
-        "h2h": [
-          {
-            "selection": "Philadelphia 76ers",
-            "point": null,
-            "best_odds": 2.54,
-            "average_odds": 2.38,
-            "implied_probability_pct": 42.0,
-            "num_bookmakers": 19
-          },
-          {
-            "selection": "Phoenix Suns",
-            "point": null,
-            "best_odds": 1.67,
-            "average_odds": 1.59,
-            "implied_probability_pct": 62.9,
-            "num_bookmakers": 19
-          }
-        ],
-        "totals": [
-          {
-            "selection": "Under 221.5",
-            "point": 221.5,
-            "best_odds": 1.96,
-            "average_odds": 1.86,
-            "implied_probability_pct": 53.7,
-            "num_bookmakers": 6
-          },
-          {
-            "selection": "Over 221.5",
-            "point": 221.5,
-            "best_odds": 1.98,
-            "average_odds": 1.93,
-            "implied_probability_pct": 51.9,
-            "num_bookmakers": 6
-          },
-          {
-            "selection": "Over 220.5",
-            "point": 220.5,
-            "best_odds": 1.87,
-            "average_odds": 1.85,
-            "implied_probability_pct": 54.2,
-            "num_bookmakers": 4
-          },
-          {
-            "selection": "Under 220.5",
-            "point": 220.5,
-            "best_odds": 1.93,
-            "average_odds": 1.91,
-            "implied_probability_pct": 52.4,
-            "num_bookmakers": 4
-          }
-        ],
-        "spreads": [
-          {
-            "selection": "Philadelphia 76ers 4.5",
-            "point": 4.5,
-            "best_odds": 1.85,
             "average_odds": 1.83,
             "implied_probability_pct": 54.6,
             "num_bookmakers": 4
           },
           {
-            "selection": "Phoenix Suns -4.5",
-            "point": -4.5,
-            "best_odds": 1.91,
+            "selection": "Los Angeles Lakers -11.5",
+            "point": -11.5,
+            "best_odds": 1.87,
+            "average_odds": 1.8,
+            "implied_probability_pct": 55.6,
+            "num_bookmakers": 4
+          },
+          {
+            "selection": "Los Angeles Lakers -12.5",
+            "point": -12.5,
+            "best_odds": 1.95,
             "average_odds": 1.9,
             "implied_probability_pct": 52.8,
             "num_bookmakers": 4
           },
           {
-            "selection": "Philadelphia 76ers 3.5",
-            "point": 3.5,
+            "selection": "New Orleans Pelicans 11.5",
+            "point": 11.5,
+            "best_odds": 2.0,
+            "average_odds": 1.97,
+            "implied_probability_pct": 50.8,
+            "num_bookmakers": 4
+          },
+          {
+            "selection": "Los Angeles Lakers -12.0",
+            "point": -12.0,
+            "best_odds": 1.9,
+            "average_odds": 1.9,
+            "implied_probability_pct": 52.6,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "New Orleans Pelicans 12.0",
+            "point": 12.0,
+            "best_odds": 1.96,
+            "average_odds": 1.96,
+            "implied_probability_pct": 51.0,
+            "num_bookmakers": 1
+          }
+        ]
+      }
+    },
+    {
+      "sport": "Basketball (NBA)",
+      "match": "Oklahoma City Thunder vs Miami Heat",
+      "commence_time": "2027-01-01T01:10:00Z",
+      "top_tip": {
+        "selection": "Miami Heat",
+        "point": null,
+        "best_odds": 2.22,
+        "average_odds": 2.1,
+        "implied_probability_pct": 47.6,
+        "num_bookmakers": 20
+      },
+      "markets": {
+        "h2h": [
+          {
+            "selection": "Miami Heat",
+            "point": null,
+            "best_odds": 2.22,
+            "average_odds": 2.1,
+            "implied_probability_pct": 47.6,
+            "num_bookmakers": 20
+          },
+          {
+            "selection": "Oklahoma City Thunder",
+            "point": null,
+            "best_odds": 1.8,
+            "average_odds": 1.73,
+            "implied_probability_pct": 57.9,
+            "num_bookmakers": 20
+          }
+        ],
+        "totals": [
+          {
+            "selection": "Over 229.5",
+            "point": 229.5,
+            "best_odds": 1.93,
+            "average_odds": 1.89,
+            "implied_probability_pct": 52.9,
+            "num_bookmakers": 7
+          },
+          {
+            "selection": "Under 229.5",
+            "point": 229.5,
             "best_odds": 1.91,
-            "average_odds": 1.91,
-            "implied_probability_pct": 52.4,
+            "average_odds": 1.87,
+            "implied_probability_pct": 53.4,
+            "num_bookmakers": 7
+          },
+          {
+            "selection": "Over 230.5",
+            "point": 230.5,
+            "best_odds": 1.94,
+            "average_odds": 1.94,
+            "implied_probability_pct": 51.6,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Under 230.5",
+            "point": 230.5,
+            "best_odds": 1.87,
+            "average_odds": 1.87,
+            "implied_probability_pct": 53.5,
+            "num_bookmakers": 3
+          }
+        ],
+        "spreads": [
+          {
+            "selection": "Miami Heat 2.5",
+            "point": 2.5,
+            "best_odds": 1.91,
+            "average_odds": 1.86,
+            "implied_probability_pct": 53.7,
+            "num_bookmakers": 6
+          },
+          {
+            "selection": "Oklahoma City Thunder -2.5",
+            "point": -2.5,
+            "best_odds": 1.91,
+            "average_odds": 1.89,
+            "implied_probability_pct": 53.0,
+            "num_bookmakers": 6
+          },
+          {
+            "selection": "Miami Heat 1.5",
+            "point": 1.5,
+            "best_odds": 1.98,
+            "average_odds": 1.98,
+            "implied_probability_pct": 50.5,
             "num_bookmakers": 2
           },
           {
-            "selection": "Phoenix Suns -3.5",
-            "point": -3.5,
-            "best_odds": 1.91,
-            "average_odds": 1.91,
-            "implied_probability_pct": 52.4,
+            "selection": "Oklahoma City Thunder -1.5",
+            "point": -1.5,
+            "best_odds": 1.83,
+            "average_odds": 1.83,
+            "implied_probability_pct": 54.6,
             "num_bookmakers": 2
           },
           {
-            "selection": "Philadelphia 76ers 4.0",
-            "point": 4.0,
+            "selection": "Miami Heat 2.0",
+            "point": 2.0,
             "best_odds": 2.0,
             "average_odds": 2.0,
             "implied_probability_pct": 50.0,
             "num_bookmakers": 1
           },
           {
-            "selection": "Phoenix Suns -4.0",
-            "point": -4.0,
-            "best_odds": 1.95,
-            "average_odds": 1.95,
-            "implied_probability_pct": 51.3,
+            "selection": "Oklahoma City Thunder -2.0",
+            "point": -2.0,
+            "best_odds": 1.87,
+            "average_odds": 1.87,
+            "implied_probability_pct": 53.5,
             "num_bookmakers": 1
           }
         ]
@@ -1032,101 +977,101 @@
     },
     {
       "sport": "Basketball (NBA)",
-      "match": "Golden State Warriors vs Houston Rockets",
-      "commence_time": "2026-12-31T03:10:00Z",
+      "match": "Phoenix Suns vs New York Knicks",
+      "commence_time": "2027-01-01T02:10:00Z",
       "top_tip": {
-        "selection": "Golden State Warriors",
+        "selection": "New York Knicks",
         "point": null,
-        "best_odds": 3.65,
-        "average_odds": 3.33,
-        "implied_probability_pct": 30.0,
-        "num_bookmakers": 19
+        "best_odds": 1.84,
+        "average_odds": 1.72,
+        "implied_probability_pct": 58.0,
+        "num_bookmakers": 12
       },
       "markets": {
         "h2h": [
           {
-            "selection": "Golden State Warriors",
+            "selection": "New York Knicks",
             "point": null,
-            "best_odds": 3.65,
-            "average_odds": 3.33,
-            "implied_probability_pct": 30.0,
-            "num_bookmakers": 19
+            "best_odds": 1.84,
+            "average_odds": 1.72,
+            "implied_probability_pct": 58.0,
+            "num_bookmakers": 12
           },
           {
-            "selection": "Houston Rockets",
+            "selection": "Phoenix Suns",
             "point": null,
-            "best_odds": 1.37,
-            "average_odds": 1.33,
-            "implied_probability_pct": 75.1,
-            "num_bookmakers": 19
+            "best_odds": 2.16,
+            "average_odds": 2.1,
+            "implied_probability_pct": 47.6,
+            "num_bookmakers": 12
           }
         ],
         "totals": [
           {
-            "selection": "Under 221.5",
-            "point": 221.5,
-            "best_odds": 1.99,
-            "average_odds": 1.9,
-            "implied_probability_pct": 52.7,
-            "num_bookmakers": 10
+            "selection": "Over 212.5",
+            "point": 212.5,
+            "best_odds": 1.8,
+            "average_odds": 1.8,
+            "implied_probability_pct": 55.6,
+            "num_bookmakers": 2
           },
           {
-            "selection": "Over 221.5",
-            "point": 221.5,
-            "best_odds": 1.93,
-            "average_odds": 1.89,
-            "implied_probability_pct": 52.9,
-            "num_bookmakers": 10
-          }
-        ],
-        "spreads": [
-          {
-            "selection": "Houston Rockets -7.5",
-            "point": -7.5,
-            "best_odds": 1.91,
-            "average_odds": 1.86,
-            "implied_probability_pct": 53.6,
-            "num_bookmakers": 5
+            "selection": "Under 212.5",
+            "point": 212.5,
+            "best_odds": 1.95,
+            "average_odds": 1.95,
+            "implied_probability_pct": 51.3,
+            "num_bookmakers": 2
           },
           {
-            "selection": "Golden State Warriors 7.5",
-            "point": 7.5,
-            "best_odds": 1.91,
-            "average_odds": 1.9,
-            "implied_probability_pct": 52.7,
-            "num_bookmakers": 5
+            "selection": "Over 213.5",
+            "point": 213.5,
+            "best_odds": 1.85,
+            "average_odds": 1.85,
+            "implied_probability_pct": 54.1,
+            "num_bookmakers": 1
           },
           {
-            "selection": "Golden State Warriors 8.5",
-            "point": 8.5,
+            "selection": "Under 213.5",
+            "point": 213.5,
             "best_odds": 1.83,
             "average_odds": 1.83,
             "implied_probability_pct": 54.6,
             "num_bookmakers": 1
           },
           {
-            "selection": "Houston Rockets -8.5",
-            "point": -8.5,
+            "selection": "Over 214.5",
+            "point": 214.5,
+            "best_odds": 1.86,
+            "average_odds": 1.86,
+            "implied_probability_pct": 53.8,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Under 214.5",
+            "point": 214.5,
+            "best_odds": 1.6,
+            "average_odds": 1.6,
+            "implied_probability_pct": 62.5,
+            "num_bookmakers": 1
+          }
+        ],
+        "spreads": [
+          {
+            "selection": "Phoenix Suns 2.5",
+            "point": 2.5,
             "best_odds": 1.91,
-            "average_odds": 1.91,
-            "implied_probability_pct": 52.4,
-            "num_bookmakers": 1
+            "average_odds": 1.84,
+            "implied_probability_pct": 54.3,
+            "num_bookmakers": 4
           },
           {
-            "selection": "Golden State Warriors 8.0",
-            "point": 8.0,
-            "best_odds": 1.93,
-            "average_odds": 1.93,
-            "implied_probability_pct": 51.8,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Houston Rockets -8.0",
-            "point": -8.0,
-            "best_odds": 2.0,
-            "average_odds": 2.0,
-            "implied_probability_pct": 50.0,
-            "num_bookmakers": 1
+            "selection": "New York Knicks -2.5",
+            "point": -2.5,
+            "best_odds": 1.91,
+            "average_odds": 1.86,
+            "implied_probability_pct": 53.8,
+            "num_bookmakers": 4
           }
         ]
       }
@@ -1138,9 +1083,9 @@
       "top_tip": {
         "selection": "Everton",
         "point": null,
-        "best_odds": 5.0,
-        "average_odds": 4.51,
-        "implied_probability_pct": 22.2,
+        "best_odds": 5.2,
+        "average_odds": 4.53,
+        "implied_probability_pct": 22.1,
         "num_bookmakers": 21
       },
       "markets": {
@@ -1148,23 +1093,23 @@
           {
             "selection": "Everton",
             "point": null,
-            "best_odds": 5.0,
-            "average_odds": 4.51,
-            "implied_probability_pct": 22.2,
+            "best_odds": 5.2,
+            "average_odds": 4.53,
+            "implied_probability_pct": 22.1,
             "num_bookmakers": 21
           },
           {
             "selection": "Draw",
             "point": null,
-            "best_odds": 3.75,
+            "best_odds": 3.7,
             "average_odds": 3.55,
-            "implied_probability_pct": 28.1,
+            "implied_probability_pct": 28.2,
             "num_bookmakers": 21
           },
           {
             "selection": "Leeds United",
             "point": null,
-            "best_odds": 1.86,
+            "best_odds": 1.85,
             "average_odds": 1.78,
             "implied_probability_pct": 56.1,
             "num_bookmakers": 21
@@ -1175,16 +1120,16 @@
             "selection": "Over 2.5",
             "point": 2.5,
             "best_odds": 2.02,
-            "average_odds": 2.0,
-            "implied_probability_pct": 50.1,
+            "average_odds": 1.99,
+            "implied_probability_pct": 50.3,
             "num_bookmakers": 2
           },
           {
             "selection": "Under 2.5",
             "point": 2.5,
-            "best_odds": 1.79,
-            "average_odds": 1.77,
-            "implied_probability_pct": 56.5,
+            "best_odds": 1.81,
+            "average_odds": 1.78,
+            "implied_probability_pct": 56.2,
             "num_bookmakers": 2
           },
           {
@@ -1198,9 +1143,9 @@
           {
             "selection": "Under 2.25",
             "point": 2.25,
-            "best_odds": 1.95,
-            "average_odds": 1.95,
-            "implied_probability_pct": 51.3,
+            "best_odds": 1.91,
+            "average_odds": 1.91,
+            "implied_probability_pct": 52.4,
             "num_bookmakers": 1
           }
         ],
@@ -1208,9 +1153,9 @@
           {
             "selection": "Everton 0.75",
             "point": 0.75,
-            "best_odds": 1.86,
-            "average_odds": 1.86,
-            "implied_probability_pct": 53.8,
+            "best_odds": 1.87,
+            "average_odds": 1.87,
+            "implied_probability_pct": 53.5,
             "num_bookmakers": 1
           },
           {
@@ -1229,37 +1174,37 @@
       "match": "Brighton and Hove Albion vs Manchester United",
       "commence_time": "2027-01-02T12:30:00Z",
       "top_tip": {
-        "selection": "Manchester United",
+        "selection": "Draw",
         "point": null,
-        "best_odds": 4.7,
-        "average_odds": 4.26,
-        "implied_probability_pct": 23.4,
+        "best_odds": 4.3,
+        "average_odds": 3.98,
+        "implied_probability_pct": 25.1,
         "num_bookmakers": 21
       },
       "markets": {
         "h2h": [
           {
-            "selection": "Manchester United",
-            "point": null,
-            "best_odds": 4.7,
-            "average_odds": 4.26,
-            "implied_probability_pct": 23.4,
-            "num_bookmakers": 21
-          },
-          {
             "selection": "Draw",
             "point": null,
             "best_odds": 4.3,
-            "average_odds": 4.04,
-            "implied_probability_pct": 24.8,
+            "average_odds": 3.98,
+            "implied_probability_pct": 25.1,
+            "num_bookmakers": 21
+          },
+          {
+            "selection": "Manchester United",
+            "point": null,
+            "best_odds": 4.1,
+            "average_odds": 3.82,
+            "implied_probability_pct": 26.2,
             "num_bookmakers": 21
           },
           {
             "selection": "Brighton and Hove Albion",
             "point": null,
-            "best_odds": 1.81,
-            "average_odds": 1.71,
-            "implied_probability_pct": 58.3,
+            "best_odds": 1.89,
+            "average_odds": 1.81,
+            "implied_probability_pct": 55.3,
             "num_bookmakers": 21
           }
         ],
@@ -1267,25 +1212,25 @@
           {
             "selection": "Over 3.5",
             "point": 3.5,
-            "best_odds": 2.44,
-            "average_odds": 2.32,
-            "implied_probability_pct": 43.1,
-            "num_bookmakers": 2
+            "best_odds": 2.42,
+            "average_odds": 2.34,
+            "implied_probability_pct": 42.7,
+            "num_bookmakers": 3
           },
           {
             "selection": "Under 3.5",
             "point": 3.5,
-            "best_odds": 1.66,
-            "average_odds": 1.64,
-            "implied_probability_pct": 61.0,
-            "num_bookmakers": 2
+            "best_odds": 1.67,
+            "average_odds": 1.61,
+            "implied_probability_pct": 62.0,
+            "num_bookmakers": 3
           },
           {
             "selection": "Over 3.0",
             "point": 3.0,
-            "best_odds": 1.8,
-            "average_odds": 1.8,
-            "implied_probability_pct": 55.6,
+            "best_odds": 1.75,
+            "average_odds": 1.75,
+            "implied_probability_pct": 57.1,
             "num_bookmakers": 1
           },
           {
@@ -1295,39 +1240,23 @@
             "average_odds": 1.91,
             "implied_probability_pct": 52.4,
             "num_bookmakers": 1
-          },
-          {
-            "selection": "Over 2.5",
-            "point": 2.5,
-            "best_odds": 1.53,
-            "average_odds": 1.53,
-            "implied_probability_pct": 65.4,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Under 2.5",
-            "point": 2.5,
-            "best_odds": 2.43,
-            "average_odds": 2.43,
-            "implied_probability_pct": 41.2,
-            "num_bookmakers": 1
           }
         ],
         "spreads": [
           {
-            "selection": "Brighton and Hove Albion -0.75",
-            "point": -0.75,
-            "best_odds": 2.0,
-            "average_odds": 2.0,
-            "implied_probability_pct": 50.0,
+            "selection": "Brighton and Hove Albion -0.5",
+            "point": -0.5,
+            "best_odds": 1.89,
+            "average_odds": 1.89,
+            "implied_probability_pct": 52.9,
             "num_bookmakers": 1
           },
           {
-            "selection": "Manchester United 0.75",
-            "point": 0.75,
-            "best_odds": 1.97,
-            "average_odds": 1.97,
-            "implied_probability_pct": 50.8,
+            "selection": "Manchester United 0.5",
+            "point": 0.5,
+            "best_odds": 2.08,
+            "average_odds": 2.08,
+            "implied_probability_pct": 48.1,
             "num_bookmakers": 1
           }
         ]
@@ -1340,69 +1269,69 @@
       "top_tip": {
         "selection": "Ipswich Town",
         "point": null,
-        "best_odds": 16.0,
-        "average_odds": 13.12,
-        "implied_probability_pct": 7.6,
-        "num_bookmakers": 20
+        "best_odds": 18.5,
+        "average_odds": 14.5,
+        "implied_probability_pct": 6.9,
+        "num_bookmakers": 21
       },
       "markets": {
         "h2h": [
           {
             "selection": "Ipswich Town",
             "point": null,
-            "best_odds": 16.0,
-            "average_odds": 13.12,
-            "implied_probability_pct": 7.6,
-            "num_bookmakers": 20
+            "best_odds": 18.5,
+            "average_odds": 14.5,
+            "implied_probability_pct": 6.9,
+            "num_bookmakers": 21
           },
           {
             "selection": "Draw",
             "point": null,
-            "best_odds": 8.0,
-            "average_odds": 7.14,
-            "implied_probability_pct": 14.0,
-            "num_bookmakers": 20
+            "best_odds": 8.6,
+            "average_odds": 7.53,
+            "implied_probability_pct": 13.3,
+            "num_bookmakers": 21
           },
           {
             "selection": "Arsenal",
             "point": null,
-            "best_odds": 1.22,
-            "average_odds": 1.18,
-            "implied_probability_pct": 84.4,
-            "num_bookmakers": 20
+            "best_odds": 1.2,
+            "average_odds": 1.17,
+            "implied_probability_pct": 85.6,
+            "num_bookmakers": 21
           }
         ],
         "totals": [
           {
             "selection": "Over 3.5",
             "point": 3.5,
-            "best_odds": 2.24,
-            "average_odds": 2.14,
-            "implied_probability_pct": 46.7,
+            "best_odds": 2.18,
+            "average_odds": 2.11,
+            "implied_probability_pct": 47.3,
             "num_bookmakers": 3
           },
           {
             "selection": "Under 3.5",
             "point": 3.5,
-            "best_odds": 1.74,
-            "average_odds": 1.72,
-            "implied_probability_pct": 58.1,
+            "best_odds": 1.79,
+            "average_odds": 1.74,
+            "implied_probability_pct": 57.6,
             "num_bookmakers": 3
           },
           {
             "selection": "Over 3.25",
             "point": 3.25,
-            "best_odds": 1.85,
-            "average_odds": 1.85,
-            "implied_probability_pct": 54.1,
+            "best_odds": 1.83,
+            "average_odds": 1.83,
+            "implied_probability_pct": 54.6,
             "num_bookmakers": 1
           },
           {
             "selection": "Under 3.25",
             "point": 3.25,
-            "best_odds": 1.83,
-            "average_odds": 1.83,
-            "implied_probability_pct": 54.6,
+            "best_odds": 1.85,
+            "average_odds": 1.85,
+            "implied_probability_pct": 54.1,
             "num_bookmakers": 1
           }
         ],
@@ -1410,17 +1339,17 @@
           {
             "selection": "Arsenal -2.0",
             "point": -2.0,
-            "best_odds": 1.98,
-            "average_odds": 1.98,
-            "implied_probability_pct": 50.5,
+            "best_odds": 1.84,
+            "average_odds": 1.84,
+            "implied_probability_pct": 54.3,
             "num_bookmakers": 1
           },
           {
             "selection": "Ipswich Town 2.0",
             "point": 2.0,
-            "best_odds": 1.92,
-            "average_odds": 1.92,
-            "implied_probability_pct": 52.1,
+            "best_odds": 2.06,
+            "average_odds": 2.06,
+            "implied_probability_pct": 48.5,
             "num_bookmakers": 1
           }
         ]
@@ -1433,54 +1362,54 @@
       "top_tip": {
         "selection": "Crystal Palace",
         "point": null,
-        "best_odds": 5.3,
-        "average_odds": 4.8,
-        "implied_probability_pct": 20.8,
-        "num_bookmakers": 20
+        "best_odds": 5.5,
+        "average_odds": 4.91,
+        "implied_probability_pct": 20.4,
+        "num_bookmakers": 21
       },
       "markets": {
         "h2h": [
           {
             "selection": "Crystal Palace",
             "point": null,
-            "best_odds": 5.3,
-            "average_odds": 4.8,
-            "implied_probability_pct": 20.8,
-            "num_bookmakers": 20
+            "best_odds": 5.5,
+            "average_odds": 4.91,
+            "implied_probability_pct": 20.4,
+            "num_bookmakers": 21
           },
           {
             "selection": "Draw",
             "point": null,
-            "best_odds": 4.3,
-            "average_odds": 4.15,
-            "implied_probability_pct": 24.1,
-            "num_bookmakers": 20
+            "best_odds": 4.4,
+            "average_odds": 4.18,
+            "implied_probability_pct": 24.0,
+            "num_bookmakers": 21
           },
           {
             "selection": "Brentford",
             "point": null,
-            "best_odds": 1.72,
-            "average_odds": 1.63,
-            "implied_probability_pct": 61.5,
-            "num_bookmakers": 20
+            "best_odds": 1.66,
+            "average_odds": 1.61,
+            "implied_probability_pct": 62.2,
+            "num_bookmakers": 21
           }
         ],
         "totals": [
           {
             "selection": "Under 2.5",
             "point": 2.5,
-            "best_odds": 2.46,
-            "average_odds": 2.38,
-            "implied_probability_pct": 42.1,
-            "num_bookmakers": 3
+            "best_odds": 2.52,
+            "average_odds": 2.42,
+            "implied_probability_pct": 41.3,
+            "num_bookmakers": 2
           },
           {
             "selection": "Over 2.5",
             "point": 2.5,
-            "best_odds": 1.66,
-            "average_odds": 1.59,
-            "implied_probability_pct": 62.8,
-            "num_bookmakers": 3
+            "best_odds": 1.65,
+            "average_odds": 1.61,
+            "implied_probability_pct": 62.1,
+            "num_bookmakers": 2
           },
           {
             "selection": "Over 3.0",
@@ -1493,27 +1422,43 @@
           {
             "selection": "Under 3.0",
             "point": 3.0,
-            "best_odds": 1.85,
-            "average_odds": 1.85,
-            "implied_probability_pct": 54.1,
-            "num_bookmakers": 1
-          }
-        ],
-        "spreads": [
-          {
-            "selection": "Brentford -0.75",
-            "point": -0.75,
             "best_odds": 1.83,
             "average_odds": 1.83,
             "implied_probability_pct": 54.6,
             "num_bookmakers": 1
           },
           {
-            "selection": "Crystal Palace 0.75",
-            "point": 0.75,
-            "best_odds": 2.06,
-            "average_odds": 2.06,
-            "implied_probability_pct": 48.5,
+            "selection": "Over 3.5",
+            "point": 3.5,
+            "best_odds": 2.3,
+            "average_odds": 2.3,
+            "implied_probability_pct": 43.5,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Under 3.5",
+            "point": 3.5,
+            "best_odds": 1.57,
+            "average_odds": 1.57,
+            "implied_probability_pct": 63.7,
+            "num_bookmakers": 1
+          }
+        ],
+        "spreads": [
+          {
+            "selection": "Brentford -1.0",
+            "point": -1.0,
+            "best_odds": 2.08,
+            "average_odds": 2.08,
+            "implied_probability_pct": 48.1,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Crystal Palace 1.0",
+            "point": 1.0,
+            "best_odds": 1.87,
+            "average_odds": 1.87,
+            "implied_probability_pct": 53.5,
             "num_bookmakers": 1
           }
         ]
@@ -1526,71 +1471,71 @@
       "top_tip": {
         "selection": "Coventry City",
         "point": null,
-        "best_odds": 11.0,
-        "average_odds": 9.45,
-        "implied_probability_pct": 10.6,
-        "num_bookmakers": 20
+        "best_odds": 12.0,
+        "average_odds": 10.12,
+        "implied_probability_pct": 9.9,
+        "num_bookmakers": 21
       },
       "markets": {
         "h2h": [
           {
             "selection": "Coventry City",
             "point": null,
-            "best_odds": 11.0,
-            "average_odds": 9.45,
-            "implied_probability_pct": 10.6,
-            "num_bookmakers": 20
+            "best_odds": 12.0,
+            "average_odds": 10.12,
+            "implied_probability_pct": 9.9,
+            "num_bookmakers": 21
           },
           {
             "selection": "Draw",
             "point": null,
             "best_odds": 7.4,
-            "average_odds": 6.52,
-            "implied_probability_pct": 15.3,
-            "num_bookmakers": 20
+            "average_odds": 6.59,
+            "implied_probability_pct": 15.2,
+            "num_bookmakers": 21
           },
           {
             "selection": "Liverpool",
             "point": null,
-            "best_odds": 1.28,
-            "average_odds": 1.24,
-            "implied_probability_pct": 80.5,
-            "num_bookmakers": 20
+            "best_odds": 1.27,
+            "average_odds": 1.23,
+            "implied_probability_pct": 81.3,
+            "num_bookmakers": 21
           }
         ],
         "totals": [
           {
-            "selection": "Over 3.5",
+            "selection": "Under 3.5",
             "point": 3.5,
-            "best_odds": 2.0,
-            "average_odds": 1.89,
-            "implied_probability_pct": 53.1,
+            "best_odds": 2.06,
+            "average_odds": 1.95,
+            "implied_probability_pct": 51.2,
             "num_bookmakers": 4
           },
           {
-            "selection": "Under 3.5",
+            "selection": "Over 3.5",
             "point": 3.5,
-            "best_odds": 1.95,
-            "average_odds": 1.9,
-            "implied_probability_pct": 52.6,
+            "best_odds": 1.9,
+            "average_odds": 1.84,
+            "implied_probability_pct": 54.3,
             "num_bookmakers": 4
           }
         ],
         "spreads": [
           {
-            "selection": "Coventry City 1.75",
-            "point": 1.75,
-            "best_odds": 2.06,
-            "average_odds": 2.06,
-            "implied_probability_pct": 48.5,
+            "selection": "Coventry City 2.0",
+            "point": 2.0,
+            "best_odds": 1.89,
+            "average_odds": 1.89,
+            "implied_probability_pct": 52.9,
             "num_bookmakers": 1
           },
           {
-            "selection": "Liverpool -1.75",
-            "point": -1.75,
-            "best_odds": 1.9,
-            "average_odds": 1.9,
-            "implied_probability_pct": 52.6,
+            "selection": "Liverpool -2.0",
+            "point": -2.0,
+            "best_odds": 2.04,
+            "average_odds": 2.04,
+            "implied_probability_pct": 49.0,
             "num_bookmakers": 1
           }
         ]
@@ -1603,87 +1548,71 @@
       "top_tip": {
         "selection": "Fulham",
         "point": null,
-        "best_odds": 4.4,
-        "average_odds": 4.04,
-        "implied_probability_pct": 24.7,
-        "num_bookmakers": 20
+        "best_odds": 4.6,
+        "average_odds": 4.09,
+        "implied_probability_pct": 24.4,
+        "num_bookmakers": 21
       },
       "markets": {
         "h2h": [
           {
             "selection": "Fulham",
             "point": null,
-            "best_odds": 4.4,
-            "average_odds": 4.04,
-            "implied_probability_pct": 24.7,
-            "num_bookmakers": 20
+            "best_odds": 4.6,
+            "average_odds": 4.09,
+            "implied_probability_pct": 24.4,
+            "num_bookmakers": 21
           },
           {
             "selection": "Draw",
             "point": null,
-            "best_odds": 3.6,
-            "average_odds": 3.44,
-            "implied_probability_pct": 29.1,
-            "num_bookmakers": 20
+            "best_odds": 3.65,
+            "average_odds": 3.49,
+            "implied_probability_pct": 28.6,
+            "num_bookmakers": 21
           },
           {
             "selection": "Nottingham Forest",
             "point": null,
-            "best_odds": 1.98,
-            "average_odds": 1.9,
-            "implied_probability_pct": 52.6,
-            "num_bookmakers": 20
+            "best_odds": 1.95,
+            "average_odds": 1.87,
+            "implied_probability_pct": 53.4,
+            "num_bookmakers": 21
           }
         ],
         "totals": [
           {
-            "selection": "Over 2.5",
-            "point": 2.5,
-            "best_odds": 2.12,
-            "average_odds": 2.02,
-            "implied_probability_pct": 49.4,
-            "num_bookmakers": 3
-          },
-          {
             "selection": "Under 2.5",
             "point": 2.5,
-            "best_odds": 1.86,
-            "average_odds": 1.81,
-            "implied_probability_pct": 55.2,
-            "num_bookmakers": 3
+            "best_odds": 1.92,
+            "average_odds": 1.82,
+            "implied_probability_pct": 55.0,
+            "num_bookmakers": 4
           },
           {
-            "selection": "Over 2.25",
-            "point": 2.25,
-            "best_odds": 1.75,
-            "average_odds": 1.75,
-            "implied_probability_pct": 57.1,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Under 2.25",
-            "point": 2.25,
-            "best_odds": 1.95,
-            "average_odds": 1.95,
-            "implied_probability_pct": 51.3,
-            "num_bookmakers": 1
+            "selection": "Over 2.5",
+            "point": 2.5,
+            "best_odds": 2.04,
+            "average_odds": 1.98,
+            "implied_probability_pct": 50.6,
+            "num_bookmakers": 4
           }
         ],
         "spreads": [
           {
             "selection": "Fulham 0.5",
             "point": 0.5,
-            "best_odds": 2.0,
-            "average_odds": 2.0,
-            "implied_probability_pct": 50.0,
+            "best_odds": 2.04,
+            "average_odds": 2.04,
+            "implied_probability_pct": 49.0,
             "num_bookmakers": 1
           },
           {
             "selection": "Nottingham Forest -0.5",
             "point": -0.5,
-            "best_odds": 1.96,
-            "average_odds": 1.96,
-            "implied_probability_pct": 51.0,
+            "best_odds": 1.95,
+            "average_odds": 1.95,
+            "implied_probability_pct": 51.3,
             "num_bookmakers": 1
           }
         ]
@@ -1696,53 +1625,53 @@
       "top_tip": {
         "selection": "Hull City",
         "point": null,
-        "best_odds": 4.2,
-        "average_odds": 3.85,
-        "implied_probability_pct": 26.0,
-        "num_bookmakers": 20
+        "best_odds": 4.3,
+        "average_odds": 3.89,
+        "implied_probability_pct": 25.7,
+        "num_bookmakers": 21
       },
       "markets": {
         "h2h": [
           {
             "selection": "Hull City",
             "point": null,
-            "best_odds": 4.2,
-            "average_odds": 3.85,
-            "implied_probability_pct": 26.0,
-            "num_bookmakers": 20
+            "best_odds": 4.3,
+            "average_odds": 3.89,
+            "implied_probability_pct": 25.7,
+            "num_bookmakers": 21
           },
           {
             "selection": "Draw",
             "point": null,
             "best_odds": 3.5,
-            "average_odds": 3.3,
-            "implied_probability_pct": 30.3,
-            "num_bookmakers": 20
+            "average_odds": 3.31,
+            "implied_probability_pct": 30.2,
+            "num_bookmakers": 21
           },
           {
             "selection": "Sunderland",
             "point": null,
-            "best_odds": 2.05,
+            "best_odds": 2.06,
             "average_odds": 1.98,
             "implied_probability_pct": 50.5,
-            "num_bookmakers": 20
+            "num_bookmakers": 21
           }
         ],
         "totals": [
           {
             "selection": "Over 2.5",
             "point": 2.5,
-            "best_odds": 2.32,
-            "average_odds": 2.21,
-            "implied_probability_pct": 45.2,
+            "best_odds": 2.34,
+            "average_odds": 2.23,
+            "implied_probability_pct": 44.8,
             "num_bookmakers": 3
           },
           {
             "selection": "Under 2.5",
             "point": 2.5,
-            "best_odds": 1.7,
+            "best_odds": 1.72,
             "average_odds": 1.68,
-            "implied_probability_pct": 59.6,
+            "implied_probability_pct": 59.5,
             "num_bookmakers": 3
           },
           {
@@ -1774,99 +1703,6 @@
           {
             "selection": "Sunderland -0.5",
             "point": -0.5,
-            "best_odds": 2.04,
-            "average_odds": 2.04,
-            "implied_probability_pct": 49.0,
-            "num_bookmakers": 1
-          }
-        ]
-      }
-    },
-    {
-      "sport": "Football (Premier League)",
-      "match": "Bournemouth vs Aston Villa",
-      "commence_time": "2027-01-02T17:30:00Z",
-      "top_tip": {
-        "selection": "Draw",
-        "point": null,
-        "best_odds": 3.85,
-        "average_odds": 3.59,
-        "implied_probability_pct": 27.9,
-        "num_bookmakers": 20
-      },
-      "markets": {
-        "h2h": [
-          {
-            "selection": "Draw",
-            "point": null,
-            "best_odds": 3.85,
-            "average_odds": 3.59,
-            "implied_probability_pct": 27.9,
-            "num_bookmakers": 20
-          },
-          {
-            "selection": "Bournemouth",
-            "point": null,
-            "best_odds": 2.42,
-            "average_odds": 2.24,
-            "implied_probability_pct": 44.7,
-            "num_bookmakers": 20
-          },
-          {
-            "selection": "Aston Villa",
-            "point": null,
-            "best_odds": 3.1,
-            "average_odds": 2.93,
-            "implied_probability_pct": 34.1,
-            "num_bookmakers": 20
-          }
-        ],
-        "totals": [
-          {
-            "selection": "Under 2.5",
-            "point": 2.5,
-            "best_odds": 2.38,
-            "average_odds": 2.3,
-            "implied_probability_pct": 43.4,
-            "num_bookmakers": 3
-          },
-          {
-            "selection": "Over 2.5",
-            "point": 2.5,
-            "best_odds": 1.7,
-            "average_odds": 1.63,
-            "implied_probability_pct": 61.2,
-            "num_bookmakers": 3
-          },
-          {
-            "selection": "Over 2.75",
-            "point": 2.75,
-            "best_odds": 1.73,
-            "average_odds": 1.73,
-            "implied_probability_pct": 57.8,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Under 2.75",
-            "point": 2.75,
-            "best_odds": 1.95,
-            "average_odds": 1.95,
-            "implied_probability_pct": 51.3,
-            "num_bookmakers": 1
-          }
-        ],
-        "spreads": [
-          {
-            "selection": "Aston Villa 0.25",
-            "point": 0.25,
-            "best_odds": 1.85,
-            "average_odds": 1.85,
-            "implied_probability_pct": 54.1,
-            "num_bookmakers": 1
-          },
-          {
-            "selection": "Bournemouth -0.25",
-            "point": -0.25,
             "best_odds": 2.06,
             "average_odds": 2.06,
             "implied_probability_pct": 48.5,
@@ -1877,41 +1713,134 @@
     },
     {
       "sport": "Football (Premier League)",
-      "match": "Chelsea vs Newcastle United",
-      "commence_time": "2027-01-03T14:00:00Z",
+      "match": "Bournemouth vs Aston Villa",
+      "commence_time": "2027-01-02T17:30:00Z",
       "top_tip": {
-        "selection": "Newcastle United",
+        "selection": "Aston Villa",
         "point": null,
-        "best_odds": 4.0,
-        "average_odds": 3.71,
-        "implied_probability_pct": 27.0,
-        "num_bookmakers": 20
+        "best_odds": 3.1,
+        "average_odds": 2.87,
+        "implied_probability_pct": 34.9,
+        "num_bookmakers": 21
       },
       "markets": {
         "h2h": [
           {
-            "selection": "Newcastle United",
+            "selection": "Aston Villa",
             "point": null,
-            "best_odds": 4.0,
-            "average_odds": 3.71,
-            "implied_probability_pct": 27.0,
-            "num_bookmakers": 20
+            "best_odds": 3.1,
+            "average_odds": 2.87,
+            "implied_probability_pct": 34.9,
+            "num_bookmakers": 21
           },
           {
             "selection": "Draw",
             "point": null,
-            "best_odds": 4.1,
-            "average_odds": 3.88,
-            "implied_probability_pct": 25.8,
-            "num_bookmakers": 20
+            "best_odds": 3.8,
+            "average_odds": 3.61,
+            "implied_probability_pct": 27.7,
+            "num_bookmakers": 21
+          },
+          {
+            "selection": "Bournemouth",
+            "point": null,
+            "best_odds": 2.36,
+            "average_odds": 2.27,
+            "implied_probability_pct": 44.1,
+            "num_bookmakers": 21
+          }
+        ],
+        "totals": [
+          {
+            "selection": "Under 2.5",
+            "point": 2.5,
+            "best_odds": 2.48,
+            "average_odds": 2.35,
+            "implied_probability_pct": 42.5,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Over 2.5",
+            "point": 2.5,
+            "best_odds": 1.65,
+            "average_odds": 1.61,
+            "implied_probability_pct": 62.0,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Over 3.0",
+            "point": 3.0,
+            "best_odds": 1.95,
+            "average_odds": 1.95,
+            "implied_probability_pct": 51.3,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Under 3.0",
+            "point": 3.0,
+            "best_odds": 1.73,
+            "average_odds": 1.73,
+            "implied_probability_pct": 57.8,
+            "num_bookmakers": 1
+          }
+        ],
+        "spreads": [
+          {
+            "selection": "Aston Villa 0.25",
+            "point": 0.25,
+            "best_odds": 1.93,
+            "average_odds": 1.93,
+            "implied_probability_pct": 51.8,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Bournemouth -0.25",
+            "point": -0.25,
+            "best_odds": 2.04,
+            "average_odds": 2.04,
+            "implied_probability_pct": 49.0,
+            "num_bookmakers": 1
+          }
+        ]
+      }
+    },
+    {
+      "sport": "Football (Premier League)",
+      "match": "Chelsea vs Newcastle United",
+      "commence_time": "2027-01-03T14:00:00Z",
+      "top_tip": {
+        "selection": "Draw",
+        "point": null,
+        "best_odds": 4.3,
+        "average_odds": 3.99,
+        "implied_probability_pct": 25.0,
+        "num_bookmakers": 21
+      },
+      "markets": {
+        "h2h": [
+          {
+            "selection": "Draw",
+            "point": null,
+            "best_odds": 4.3,
+            "average_odds": 3.99,
+            "implied_probability_pct": 25.0,
+            "num_bookmakers": 21
+          },
+          {
+            "selection": "Newcastle United",
+            "point": null,
+            "best_odds": 4.3,
+            "average_odds": 4.03,
+            "implied_probability_pct": 24.8,
+            "num_bookmakers": 21
           },
           {
             "selection": "Chelsea",
             "point": null,
-            "best_odds": 1.93,
-            "average_odds": 1.84,
-            "implied_probability_pct": 54.2,
-            "num_bookmakers": 20
+            "best_odds": 1.84,
+            "average_odds": 1.76,
+            "implied_probability_pct": 56.9,
+            "num_bookmakers": 21
           }
         ],
         "totals": [
@@ -1919,16 +1848,16 @@
             "selection": "Over 3.5",
             "point": 3.5,
             "best_odds": 2.38,
-            "average_odds": 2.34,
-            "implied_probability_pct": 42.7,
+            "average_odds": 2.31,
+            "implied_probability_pct": 43.2,
             "num_bookmakers": 2
           },
           {
             "selection": "Under 3.5",
             "point": 3.5,
-            "best_odds": 1.57,
-            "average_odds": 1.56,
-            "implied_probability_pct": 63.9,
+            "best_odds": 1.6,
+            "average_odds": 1.58,
+            "implied_probability_pct": 63.1,
             "num_bookmakers": 2
           },
           {
@@ -1958,27 +1887,27 @@
           {
             "selection": "Under 2.5",
             "point": 2.5,
-            "best_odds": 2.35,
-            "average_odds": 2.35,
-            "implied_probability_pct": 42.6,
+            "best_odds": 2.38,
+            "average_odds": 2.38,
+            "implied_probability_pct": 42.0,
             "num_bookmakers": 1
           }
         ],
         "spreads": [
           {
-            "selection": "Chelsea -0.5",
-            "point": -0.5,
-            "best_odds": 1.93,
-            "average_odds": 1.93,
-            "implied_probability_pct": 51.8,
+            "selection": "Chelsea -0.75",
+            "point": -0.75,
+            "best_odds": 2.04,
+            "average_odds": 2.04,
+            "implied_probability_pct": 49.0,
             "num_bookmakers": 1
           },
           {
-            "selection": "Newcastle United 0.5",
-            "point": 0.5,
-            "best_odds": 2.02,
-            "average_odds": 2.02,
-            "implied_probability_pct": 49.5,
+            "selection": "Newcastle United 0.75",
+            "point": 0.75,
+            "best_odds": 1.91,
+            "average_odds": 1.91,
+            "implied_probability_pct": 52.4,
             "num_bookmakers": 1
           }
         ]
@@ -1991,9 +1920,9 @@
       "top_tip": {
         "selection": "Tottenham Hotspur",
         "point": null,
-        "best_odds": 5.0,
-        "average_odds": 4.47,
-        "implied_probability_pct": 22.4,
+        "best_odds": 4.9,
+        "average_odds": 4.51,
+        "implied_probability_pct": 22.2,
         "num_bookmakers": 20
       },
       "markets": {
@@ -2001,25 +1930,25 @@
           {
             "selection": "Tottenham Hotspur",
             "point": null,
-            "best_odds": 5.0,
-            "average_odds": 4.47,
-            "implied_probability_pct": 22.4,
+            "best_odds": 4.9,
+            "average_odds": 4.51,
+            "implied_probability_pct": 22.2,
             "num_bookmakers": 20
           },
           {
             "selection": "Draw",
             "point": null,
             "best_odds": 4.5,
-            "average_odds": 4.16,
-            "implied_probability_pct": 24.0,
+            "average_odds": 4.14,
+            "implied_probability_pct": 24.1,
             "num_bookmakers": 20
           },
           {
             "selection": "Manchester City",
             "point": null,
             "best_odds": 1.73,
-            "average_odds": 1.67,
-            "implied_probability_pct": 60.0,
+            "average_odds": 1.66,
+            "implied_probability_pct": 60.4,
             "num_bookmakers": 20
           }
         ],
@@ -2027,33 +1956,33 @@
           {
             "selection": "Under 2.5",
             "point": 2.5,
-            "best_odds": 2.48,
+            "best_odds": 2.5,
             "average_odds": 2.42,
-            "implied_probability_pct": 41.4,
+            "implied_probability_pct": 41.2,
             "num_bookmakers": 2
           },
           {
             "selection": "Over 2.5",
             "point": 2.5,
-            "best_odds": 1.66,
+            "best_odds": 1.65,
             "average_odds": 1.6,
-            "implied_probability_pct": 62.3,
+            "implied_probability_pct": 62.5,
             "num_bookmakers": 2
           },
           {
             "selection": "Over 3.0",
             "point": 3.0,
-            "best_odds": 1.85,
-            "average_odds": 1.85,
-            "implied_probability_pct": 54.1,
+            "best_odds": 1.8,
+            "average_odds": 1.8,
+            "implied_probability_pct": 55.6,
             "num_bookmakers": 1
           },
           {
             "selection": "Under 3.0",
             "point": 3.0,
-            "best_odds": 1.8,
-            "average_odds": 1.8,
-            "implied_probability_pct": 55.6,
+            "best_odds": 1.85,
+            "average_odds": 1.85,
+            "implied_probability_pct": 54.1,
             "num_bookmakers": 1
           },
           {
@@ -2088,6 +2017,827 @@
             "best_odds": 2.04,
             "average_odds": 2.04,
             "implied_probability_pct": 49.0,
+            "num_bookmakers": 1
+          }
+        ]
+      }
+    },
+    {
+      "sport": "Football (Premier League)",
+      "match": "Arsenal vs Brentford",
+      "commence_time": "2027-01-05T19:30:00Z",
+      "top_tip": {
+        "selection": "Brentford",
+        "point": null,
+        "best_odds": 6.2,
+        "average_odds": 5.53,
+        "implied_probability_pct": 18.1,
+        "num_bookmakers": 14
+      },
+      "markets": {
+        "h2h": [
+          {
+            "selection": "Brentford",
+            "point": null,
+            "best_odds": 6.2,
+            "average_odds": 5.53,
+            "implied_probability_pct": 18.1,
+            "num_bookmakers": 14
+          },
+          {
+            "selection": "Draw",
+            "point": null,
+            "best_odds": 4.6,
+            "average_odds": 4.45,
+            "implied_probability_pct": 22.5,
+            "num_bookmakers": 14
+          },
+          {
+            "selection": "Arsenal",
+            "point": null,
+            "best_odds": 1.53,
+            "average_odds": 1.5,
+            "implied_probability_pct": 66.8,
+            "num_bookmakers": 14
+          }
+        ],
+        "totals": [
+          {
+            "selection": "Under 2.5",
+            "point": 2.5,
+            "best_odds": 2.44,
+            "average_odds": 2.4,
+            "implied_probability_pct": 41.8,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Over 2.5",
+            "point": 2.5,
+            "best_odds": 1.6,
+            "average_odds": 1.58,
+            "implied_probability_pct": 63.5,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Over 3.0",
+            "point": 3.0,
+            "best_odds": 1.83,
+            "average_odds": 1.83,
+            "implied_probability_pct": 54.6,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Under 3.0",
+            "point": 3.0,
+            "best_odds": 1.83,
+            "average_odds": 1.83,
+            "implied_probability_pct": 54.6,
+            "num_bookmakers": 1
+          }
+        ],
+        "spreads": [
+          {
+            "selection": "Arsenal -1.0",
+            "point": -1.0,
+            "best_odds": 1.82,
+            "average_odds": 1.82,
+            "implied_probability_pct": 54.9,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Brentford 1.0",
+            "point": 1.0,
+            "best_odds": 1.99,
+            "average_odds": 1.99,
+            "implied_probability_pct": 50.3,
+            "num_bookmakers": 1
+          }
+        ]
+      }
+    },
+    {
+      "sport": "Football (Premier League)",
+      "match": "Everton vs Aston Villa",
+      "commence_time": "2027-01-05T19:30:00Z",
+      "top_tip": {
+        "selection": "Draw",
+        "point": null,
+        "best_odds": 3.7,
+        "average_odds": 3.49,
+        "implied_probability_pct": 28.6,
+        "num_bookmakers": 14
+      },
+      "markets": {
+        "h2h": [
+          {
+            "selection": "Draw",
+            "point": null,
+            "best_odds": 3.7,
+            "average_odds": 3.49,
+            "implied_probability_pct": 28.6,
+            "num_bookmakers": 14
+          },
+          {
+            "selection": "Everton",
+            "point": null,
+            "best_odds": 2.88,
+            "average_odds": 2.74,
+            "implied_probability_pct": 36.5,
+            "num_bookmakers": 14
+          },
+          {
+            "selection": "Aston Villa",
+            "point": null,
+            "best_odds": 2.4,
+            "average_odds": 2.35,
+            "implied_probability_pct": 42.5,
+            "num_bookmakers": 14
+          }
+        ],
+        "totals": [
+          {
+            "selection": "Under 2.5",
+            "point": 2.5,
+            "best_odds": 2.12,
+            "average_odds": 2.07,
+            "implied_probability_pct": 48.3,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Over 2.5",
+            "point": 2.5,
+            "best_odds": 1.79,
+            "average_odds": 1.76,
+            "implied_probability_pct": 56.8,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Over 2.75",
+            "point": 2.75,
+            "best_odds": 1.85,
+            "average_odds": 1.85,
+            "implied_probability_pct": 54.1,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Under 2.75",
+            "point": 2.75,
+            "best_odds": 1.8,
+            "average_odds": 1.8,
+            "implied_probability_pct": 55.6,
+            "num_bookmakers": 1
+          }
+        ],
+        "spreads": [
+          {
+            "selection": "Aston Villa -0.25",
+            "point": -0.25,
+            "best_odds": 2.08,
+            "average_odds": 2.08,
+            "implied_probability_pct": 48.1,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Everton 0.25",
+            "point": 0.25,
+            "best_odds": 1.8,
+            "average_odds": 1.8,
+            "implied_probability_pct": 55.6,
+            "num_bookmakers": 1
+          }
+        ]
+      }
+    },
+    {
+      "sport": "Football (Premier League)",
+      "match": "Brighton and Hove Albion vs Bournemouth",
+      "commence_time": "2027-01-05T19:30:00Z",
+      "top_tip": {
+        "selection": "Bournemouth",
+        "point": null,
+        "best_odds": 4.8,
+        "average_odds": 4.28,
+        "implied_probability_pct": 23.4,
+        "num_bookmakers": 14
+      },
+      "markets": {
+        "h2h": [
+          {
+            "selection": "Bournemouth",
+            "point": null,
+            "best_odds": 4.8,
+            "average_odds": 4.28,
+            "implied_probability_pct": 23.4,
+            "num_bookmakers": 14
+          },
+          {
+            "selection": "Draw",
+            "point": null,
+            "best_odds": 4.2,
+            "average_odds": 4.04,
+            "implied_probability_pct": 24.8,
+            "num_bookmakers": 14
+          },
+          {
+            "selection": "Brighton and Hove Albion",
+            "point": null,
+            "best_odds": 1.74,
+            "average_odds": 1.68,
+            "implied_probability_pct": 59.3,
+            "num_bookmakers": 14
+          }
+        ],
+        "totals": [
+          {
+            "selection": "Over 2.5",
+            "point": 2.5,
+            "best_odds": 1.67,
+            "average_odds": 1.64,
+            "implied_probability_pct": 61.2,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Under 2.5",
+            "point": 2.5,
+            "best_odds": 2.32,
+            "average_odds": 2.29,
+            "implied_probability_pct": 43.8,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Over 3.0",
+            "point": 3.0,
+            "best_odds": 1.95,
+            "average_odds": 1.95,
+            "implied_probability_pct": 51.3,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Under 3.0",
+            "point": 3.0,
+            "best_odds": 1.73,
+            "average_odds": 1.73,
+            "implied_probability_pct": 57.8,
+            "num_bookmakers": 1
+          }
+        ],
+        "spreads": [
+          {
+            "selection": "Bournemouth 0.75",
+            "point": 0.75,
+            "best_odds": 1.91,
+            "average_odds": 1.91,
+            "implied_probability_pct": 52.4,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Brighton and Hove Albion -0.75",
+            "point": -0.75,
+            "best_odds": 1.91,
+            "average_odds": 1.91,
+            "implied_probability_pct": 52.4,
+            "num_bookmakers": 1
+          }
+        ]
+      }
+    },
+    {
+      "sport": "Football (Premier League)",
+      "match": "Nottingham Forest vs Hull City",
+      "commence_time": "2027-01-05T19:30:00Z",
+      "top_tip": {
+        "selection": "Hull City",
+        "point": null,
+        "best_odds": 5.6,
+        "average_odds": 5.01,
+        "implied_probability_pct": 19.9,
+        "num_bookmakers": 14
+      },
+      "markets": {
+        "h2h": [
+          {
+            "selection": "Hull City",
+            "point": null,
+            "best_odds": 5.6,
+            "average_odds": 5.01,
+            "implied_probability_pct": 19.9,
+            "num_bookmakers": 14
+          },
+          {
+            "selection": "Draw",
+            "point": null,
+            "best_odds": 4.0,
+            "average_odds": 3.87,
+            "implied_probability_pct": 25.9,
+            "num_bookmakers": 14
+          },
+          {
+            "selection": "Nottingham Forest",
+            "point": null,
+            "best_odds": 1.67,
+            "average_odds": 1.63,
+            "implied_probability_pct": 61.3,
+            "num_bookmakers": 14
+          }
+        ],
+        "totals": [
+          {
+            "selection": "Under 2.5",
+            "point": 2.5,
+            "best_odds": 1.98,
+            "average_odds": 1.91,
+            "implied_probability_pct": 52.4,
+            "num_bookmakers": 3
+          },
+          {
+            "selection": "Over 2.5",
+            "point": 2.5,
+            "best_odds": 1.9,
+            "average_odds": 1.84,
+            "implied_probability_pct": 54.2,
+            "num_bookmakers": 3
+          }
+        ],
+        "spreads": [
+          {
+            "selection": "Hull City 0.75",
+            "point": 0.75,
+            "best_odds": 2.04,
+            "average_odds": 2.04,
+            "implied_probability_pct": 49.0,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Nottingham Forest -0.75",
+            "point": -0.75,
+            "best_odds": 1.85,
+            "average_odds": 1.85,
+            "implied_probability_pct": 54.1,
+            "num_bookmakers": 1
+          }
+        ]
+      }
+    },
+    {
+      "sport": "Football (Premier League)",
+      "match": "Sunderland vs Liverpool",
+      "commence_time": "2027-01-05T20:15:00Z",
+      "top_tip": {
+        "selection": "Sunderland",
+        "point": null,
+        "best_odds": 4.9,
+        "average_odds": 4.5,
+        "implied_probability_pct": 22.2,
+        "num_bookmakers": 14
+      },
+      "markets": {
+        "h2h": [
+          {
+            "selection": "Sunderland",
+            "point": null,
+            "best_odds": 4.9,
+            "average_odds": 4.5,
+            "implied_probability_pct": 22.2,
+            "num_bookmakers": 14
+          },
+          {
+            "selection": "Draw",
+            "point": null,
+            "best_odds": 4.0,
+            "average_odds": 3.92,
+            "implied_probability_pct": 25.5,
+            "num_bookmakers": 14
+          },
+          {
+            "selection": "Liverpool",
+            "point": null,
+            "best_odds": 1.72,
+            "average_odds": 1.67,
+            "implied_probability_pct": 59.8,
+            "num_bookmakers": 14
+          }
+        ],
+        "totals": [
+          {
+            "selection": "Under 2.5",
+            "point": 2.5,
+            "best_odds": 2.2,
+            "average_odds": 2.15,
+            "implied_probability_pct": 46.5,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Over 2.5",
+            "point": 2.5,
+            "best_odds": 1.72,
+            "average_odds": 1.7,
+            "implied_probability_pct": 58.8,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Over 2.75",
+            "point": 2.75,
+            "best_odds": 1.8,
+            "average_odds": 1.8,
+            "implied_probability_pct": 55.6,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Under 2.75",
+            "point": 2.75,
+            "best_odds": 1.85,
+            "average_odds": 1.85,
+            "implied_probability_pct": 54.1,
+            "num_bookmakers": 1
+          }
+        ],
+        "spreads": [
+          {
+            "selection": "Liverpool -0.75",
+            "point": -0.75,
+            "best_odds": 1.89,
+            "average_odds": 1.89,
+            "implied_probability_pct": 52.9,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Sunderland 0.75",
+            "point": 0.75,
+            "best_odds": 1.97,
+            "average_odds": 1.97,
+            "implied_probability_pct": 50.8,
+            "num_bookmakers": 1
+          }
+        ]
+      }
+    },
+    {
+      "sport": "Football (Premier League)",
+      "match": "Crystal Palace vs Chelsea",
+      "commence_time": "2027-01-06T19:30:00Z",
+      "top_tip": {
+        "selection": "Crystal Palace",
+        "point": null,
+        "best_odds": 4.0,
+        "average_odds": 3.73,
+        "implied_probability_pct": 26.8,
+        "num_bookmakers": 13
+      },
+      "markets": {
+        "h2h": [
+          {
+            "selection": "Crystal Palace",
+            "point": null,
+            "best_odds": 4.0,
+            "average_odds": 3.73,
+            "implied_probability_pct": 26.8,
+            "num_bookmakers": 13
+          },
+          {
+            "selection": "Chelsea",
+            "point": null,
+            "best_odds": 1.93,
+            "average_odds": 1.85,
+            "implied_probability_pct": 54.0,
+            "num_bookmakers": 13
+          },
+          {
+            "selection": "Draw",
+            "point": null,
+            "best_odds": 3.8,
+            "average_odds": 3.72,
+            "implied_probability_pct": 26.9,
+            "num_bookmakers": 13
+          }
+        ],
+        "totals": [
+          {
+            "selection": "Under 2.5",
+            "point": 2.5,
+            "best_odds": 2.18,
+            "average_odds": 2.15,
+            "implied_probability_pct": 46.5,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Over 2.5",
+            "point": 2.5,
+            "best_odds": 1.72,
+            "average_odds": 1.69,
+            "implied_probability_pct": 59.0,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Over 2.75",
+            "point": 2.75,
+            "best_odds": 1.8,
+            "average_odds": 1.8,
+            "implied_probability_pct": 55.6,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Under 2.75",
+            "point": 2.75,
+            "best_odds": 1.85,
+            "average_odds": 1.85,
+            "implied_probability_pct": 54.1,
+            "num_bookmakers": 1
+          }
+        ],
+        "spreads": [
+          {
+            "selection": "Chelsea -0.5",
+            "point": -0.5,
+            "best_odds": 1.93,
+            "average_odds": 1.93,
+            "implied_probability_pct": 51.8,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Crystal Palace 0.5",
+            "point": 0.5,
+            "best_odds": 1.96,
+            "average_odds": 1.96,
+            "implied_probability_pct": 51.0,
+            "num_bookmakers": 1
+          }
+        ]
+      }
+    },
+    {
+      "sport": "Football (Premier League)",
+      "match": "Ipswich Town vs Coventry City",
+      "commence_time": "2027-01-06T19:30:00Z",
+      "top_tip": {
+        "selection": "Coventry City",
+        "point": null,
+        "best_odds": 3.35,
+        "average_odds": 3.18,
+        "implied_probability_pct": 31.4,
+        "num_bookmakers": 14
+      },
+      "markets": {
+        "h2h": [
+          {
+            "selection": "Coventry City",
+            "point": null,
+            "best_odds": 3.35,
+            "average_odds": 3.18,
+            "implied_probability_pct": 31.4,
+            "num_bookmakers": 14
+          },
+          {
+            "selection": "Draw",
+            "point": null,
+            "best_odds": 3.65,
+            "average_odds": 3.52,
+            "implied_probability_pct": 28.4,
+            "num_bookmakers": 14
+          },
+          {
+            "selection": "Ipswich Town",
+            "point": null,
+            "best_odds": 2.16,
+            "average_odds": 2.1,
+            "implied_probability_pct": 47.6,
+            "num_bookmakers": 14
+          }
+        ],
+        "totals": [
+          {
+            "selection": "Over 2.5",
+            "point": 2.5,
+            "best_odds": 1.77,
+            "average_odds": 1.73,
+            "implied_probability_pct": 57.6,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Under 2.5",
+            "point": 2.5,
+            "best_odds": 2.14,
+            "average_odds": 2.11,
+            "implied_probability_pct": 47.4,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Over 2.75",
+            "point": 2.75,
+            "best_odds": 1.85,
+            "average_odds": 1.85,
+            "implied_probability_pct": 54.1,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Under 2.75",
+            "point": 2.75,
+            "best_odds": 1.8,
+            "average_odds": 1.8,
+            "implied_probability_pct": 55.6,
+            "num_bookmakers": 1
+          }
+        ],
+        "spreads": [
+          {
+            "selection": "Coventry City 0.25",
+            "point": 0.25,
+            "best_odds": 1.99,
+            "average_odds": 1.99,
+            "implied_probability_pct": 50.3,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Ipswich Town -0.25",
+            "point": -0.25,
+            "best_odds": 1.87,
+            "average_odds": 1.87,
+            "implied_probability_pct": 53.5,
+            "num_bookmakers": 1
+          }
+        ]
+      }
+    },
+    {
+      "sport": "Football (Premier League)",
+      "match": "Fulham vs Tottenham Hotspur",
+      "commence_time": "2027-01-06T19:30:00Z",
+      "top_tip": {
+        "selection": "Fulham",
+        "point": null,
+        "best_odds": 3.4,
+        "average_odds": 3.19,
+        "implied_probability_pct": 31.4,
+        "num_bookmakers": 14
+      },
+      "markets": {
+        "h2h": [
+          {
+            "selection": "Fulham",
+            "point": null,
+            "best_odds": 3.4,
+            "average_odds": 3.19,
+            "implied_probability_pct": 31.4,
+            "num_bookmakers": 14
+          },
+          {
+            "selection": "Draw",
+            "point": null,
+            "best_odds": 3.65,
+            "average_odds": 3.54,
+            "implied_probability_pct": 28.3,
+            "num_bookmakers": 14
+          },
+          {
+            "selection": "Tottenham Hotspur",
+            "point": null,
+            "best_odds": 2.1,
+            "average_odds": 2.0,
+            "implied_probability_pct": 50.1,
+            "num_bookmakers": 14
+          }
+        ],
+        "totals": [
+          {
+            "selection": "Under 2.5",
+            "point": 2.5,
+            "best_odds": 2.06,
+            "average_odds": 2.03,
+            "implied_probability_pct": 49.3,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Over 2.5",
+            "point": 2.5,
+            "best_odds": 1.77,
+            "average_odds": 1.76,
+            "implied_probability_pct": 56.8,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Over 2.75",
+            "point": 2.75,
+            "best_odds": 1.91,
+            "average_odds": 1.91,
+            "implied_probability_pct": 52.4,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Under 2.75",
+            "point": 2.75,
+            "best_odds": 1.75,
+            "average_odds": 1.75,
+            "implied_probability_pct": 57.1,
+            "num_bookmakers": 1
+          }
+        ],
+        "spreads": [
+          {
+            "selection": "Fulham 0.25",
+            "point": 0.25,
+            "best_odds": 2.02,
+            "average_odds": 2.02,
+            "implied_probability_pct": 49.5,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Tottenham Hotspur -0.25",
+            "point": -0.25,
+            "best_odds": 1.79,
+            "average_odds": 1.79,
+            "implied_probability_pct": 55.9,
+            "num_bookmakers": 1
+          }
+        ]
+      }
+    },
+    {
+      "sport": "Football (Premier League)",
+      "match": "Leeds United vs Manchester City",
+      "commence_time": "2027-01-06T20:15:00Z",
+      "top_tip": {
+        "selection": "Leeds United",
+        "point": null,
+        "best_odds": 3.1,
+        "average_odds": 2.94,
+        "implied_probability_pct": 34.0,
+        "num_bookmakers": 14
+      },
+      "markets": {
+        "h2h": [
+          {
+            "selection": "Leeds United",
+            "point": null,
+            "best_odds": 3.1,
+            "average_odds": 2.94,
+            "implied_probability_pct": 34.0,
+            "num_bookmakers": 14
+          },
+          {
+            "selection": "Draw",
+            "point": null,
+            "best_odds": 3.7,
+            "average_odds": 3.56,
+            "implied_probability_pct": 28.1,
+            "num_bookmakers": 14
+          },
+          {
+            "selection": "Manchester City",
+            "point": null,
+            "best_odds": 2.26,
+            "average_odds": 2.18,
+            "implied_probability_pct": 45.8,
+            "num_bookmakers": 14
+          }
+        ],
+        "totals": [
+          {
+            "selection": "Over 2.5",
+            "point": 2.5,
+            "best_odds": 1.77,
+            "average_odds": 1.73,
+            "implied_probability_pct": 57.6,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Under 2.5",
+            "point": 2.5,
+            "best_odds": 2.16,
+            "average_odds": 2.12,
+            "implied_probability_pct": 47.2,
+            "num_bookmakers": 2
+          },
+          {
+            "selection": "Over 2.75",
+            "point": 2.75,
+            "best_odds": 1.85,
+            "average_odds": 1.85,
+            "implied_probability_pct": 54.1,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Under 2.75",
+            "point": 2.75,
+            "best_odds": 1.8,
+            "average_odds": 1.8,
+            "implied_probability_pct": 55.6,
+            "num_bookmakers": 1
+          }
+        ],
+        "spreads": [
+          {
+            "selection": "Leeds United 0.25",
+            "point": 0.25,
+            "best_odds": 1.91,
+            "average_odds": 1.91,
+            "implied_probability_pct": 52.4,
+            "num_bookmakers": 1
+          },
+          {
+            "selection": "Manchester City -0.25",
+            "point": -0.25,
+            "best_odds": 1.98,
+            "average_odds": 1.98,
+            "implied_probability_pct": 50.5,
             "num_bookmakers": 1
           }
         ]
